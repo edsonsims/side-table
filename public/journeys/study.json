@@ -1,0 +1,451 @@
+{
+  "projectId": "side-table-montreal",
+  "request": "Burgers for three under $60 total",
+  "before": {
+    "bundle": "87396fe0a9cb72dfd5c44c14589e542b4657b03e4e366bd8b346a4ae9d3b05df",
+    "catalog": "00693b8748772f8b873465d35da0fc91ac396d89fab69c17bb78416291a38534",
+    "request": "Burgers for three under $60 total",
+    "batchId": "4c26df7d-a123-4ce6-ba16-c09f134bd36a",
+    "entries": [
+      {
+        "id": "lea",
+        "name": "Léa",
+        "segment": "Quick decision",
+        "goal": "Find one burger, its restaurant and its individual price.",
+        "title": "One priced burger is easy to find",
+        "interpretation": "Keep the dish, branch and item price together.",
+        "steps": [
+          {
+            "frame": "start",
+            "label": "Map",
+            "mood": "Curious",
+            "score": 0,
+            "observation": "The Centre-ville map opens with an empty concierge field.",
+            "reaction": "I need a quick suggestion between classes.",
+            "action": {
+              "type": "type",
+              "text": "Burgers for three under $60 total",
+              "label": "Type the lunch request"
+            },
+            "at": "2026-12-15T19:00:09.927Z",
+            "sha": "5856ebee317b90fbe5a6a5f472ee7b40788d586f4cff0a17563ed3b2eb98746c",
+            "image": "before-lea-start.jpg"
+          },
+          {
+            "frame": "intent",
+            "label": "Ask",
+            "mood": "Hopeful",
+            "score": 1,
+            "observation": "The field contains the dish, party size and total budget.",
+            "reaction": "One answer I can send to my friends would be enough.",
+            "action": {
+              "type": "press",
+              "key": "Enter",
+              "label": "Submit the request"
+            },
+            "at": "2026-12-15T19:00:17.192Z",
+            "sha": "80af3d19cce3656b8d7e410c020d4e98ee00570680933bd1c81a92c8f80700dd",
+            "image": "before-lea-intent.jpg"
+          },
+          {
+            "frame": "list",
+            "label": "Shortlist",
+            "mood": "Ready",
+            "score": 2,
+            "observation": "The first row pairs the Classic Double Smash at Burger Bar Crescent with $18.",
+            "reaction": "I can send that to the group right away.",
+            "at": "2026-12-15T19:00:22.884Z",
+            "sha": "b26e2f26748fc25f4306978a03229636a8e9d469e808d2408f3248c8f6872993",
+            "image": "before-lea-list.jpg"
+          }
+        ],
+        "versions": [
+          "fdfcf357-a60c-4796-b912-b53224359401",
+          "3bf7ba9b-7406-4d09-9927-7fa1bd2da867",
+          "fa089a2d-9cb8-4271-bf89-0556ba4d15c4",
+          "8dabebb9-ef31-411e-b4ab-10e4ad48b5b3"
+        ],
+        "run": "d9c103d8-ce8d-4ee8-8f3d-f75455aefa68"
+      },
+      {
+        "id": "marc",
+        "name": "Marc",
+        "segment": "Group budget",
+        "goal": "Check a subtotal for three, then compare the next choice.",
+        "title": "Only the selected table subtotal is visible",
+        "interpretation": "The first choice already answers the basic budget question. Comparing alternatives takes a selection and a glance back across the map.",
+        "steps": [
+          {
+            "frame": "start",
+            "label": "Map",
+            "mood": "Curious",
+            "score": 0,
+            "observation": "The Centre-ville map opens with an empty concierge field.",
+            "reaction": "Lunch is on me. What can I cover?",
+            "action": {
+              "type": "type",
+              "text": "Burgers for three under $60 total",
+              "label": "Type the lunch request"
+            },
+            "at": "2026-12-15T19:00:30.014Z",
+            "sha": "22f737a6870342fe417839be53ef05ae61becda483d05021cc55f81771086676",
+            "image": "before-marc-start.jpg"
+          },
+          {
+            "frame": "intent",
+            "label": "Ask",
+            "mood": "Hopeful",
+            "score": 1,
+            "observation": "The field contains the dish, party size and total budget.",
+            "reaction": "I’ve given the whole table’s budget. Can I compare two options?",
+            "action": {
+              "type": "press",
+              "key": "Enter",
+              "label": "Submit the request"
+            },
+            "at": "2026-12-15T19:00:30.675Z",
+            "sha": "c70491815454de4b668152407eeadedc8dda6d10c437675ead51b7567434237f",
+            "image": "before-marc-intent.jpg"
+          },
+          {
+            "frame": "list",
+            "label": "Shortlist",
+            "mood": "Hesitant",
+            "score": -1,
+            "observation": "The concierge shows $54 before tax and tip for the first choice. The second row shows only $19.25 on Uber Eats.",
+            "reaction": "The first fits. What does the other one come to for three?",
+            "action": {
+              "type": "click",
+              "label": "Highlight Mini burger trio"
+            },
+            "at": "2026-12-15T19:00:37.491Z",
+            "sha": "d4ad11102f5b15b1431076d3ae1204661d0335928923c3708a171e58d2aee12a",
+            "image": "before-marc-list.jpg"
+          },
+          {
+            "frame": "detail",
+            "label": "Select",
+            "mood": "Relieved",
+            "score": 1,
+            "observation": "Selecting the Mini burger trio replaces $54 with $57.75 on Uber Eats in the concierge panel.",
+            "reaction": "Both fit before extras, but I have to remember the first amount.",
+            "at": "2026-12-15T19:00:42.438Z",
+            "sha": "59b573cd1f728403fbd632ab97061c3792969f62345133b278546ad880991392",
+            "image": "before-marc-detail.jpg"
+          }
+        ],
+        "versions": [
+          "fdfcf357-a60c-4796-b912-b53224359401",
+          "87c133d1-0560-47a7-a876-d5ef36576181",
+          "fa089a2d-9cb8-4271-bf89-0556ba4d15c4",
+          "8dabebb9-ef31-411e-b4ab-10e4ad48b5b3"
+        ],
+        "run": "6912a87e-64ee-4e3f-90e5-059d927daa27"
+      },
+      {
+        "id": "ines",
+        "name": "Inès",
+        "segment": "Dine-in evidence",
+        "goal": "Find a restaurant menu price among delivery listings.",
+        "title": "The $18 price has no source beside it",
+        "interpretation": "A restaurant photo credit doesn’t establish the source of a price. Show the menu channel where diners compare options.",
+        "steps": [
+          {
+            "frame": "start",
+            "label": "Map",
+            "mood": "Curious",
+            "score": 0,
+            "observation": "The Centre-ville map opens with an empty concierge field.",
+            "reaction": "We’re sitting down for lunch.",
+            "action": {
+              "type": "type",
+              "text": "Burgers for three under $60 total",
+              "label": "Type the lunch request"
+            },
+            "at": "2026-12-15T19:00:47.645Z",
+            "sha": "0eb15e8816b0b75db8373ed1569a621a9533b8166016e2721aef53b07638dcec",
+            "image": "before-ines-start.jpg"
+          },
+          {
+            "frame": "intent",
+            "label": "Ask",
+            "mood": "Hopeful",
+            "score": 1,
+            "observation": "The field contains the dish, party size and total budget.",
+            "reaction": "I’ll check where the price comes from before I suggest it.",
+            "action": {
+              "type": "press",
+              "key": "Enter",
+              "label": "Submit the request"
+            },
+            "at": "2026-12-15T19:00:48.193Z",
+            "sha": "06f5cbb8ca658178ef9d6f8b9848a9604de4780948fe678f5c53ada495e525c0",
+            "image": "before-ines-intent.jpg"
+          },
+          {
+            "frame": "list",
+            "label": "Shortlist",
+            "mood": "Unsure",
+            "score": -1,
+            "observation": "Four rows say Uber Eats. The $18 Classic Double Smash has no source label.",
+            "reaction": "Is $18 from the restaurant, or is the label just missing?",
+            "action": {
+              "type": "click",
+              "label": "View menu at Burger Bar Crescent"
+            },
+            "at": "2026-12-15T19:00:53.479Z",
+            "sha": "54d5d8fdadffda3eb80b15d6135d4bb14ac7e7b54699b7e99e54a2627d0c91a1",
+            "image": "before-ines-list.jpg"
+          },
+          {
+            "frame": "detail",
+            "label": "Menu",
+            "mood": "Doubtful",
+            "score": -2,
+            "observation": "The menu repeats $18 CAD and credits the photo to Burger Bar Crescent.",
+            "reaction": "The photo has a credit. Where did the price come from?",
+            "action": {
+              "type": "click",
+              "label": "Sources & table"
+            },
+            "actions": [
+              {
+                "type": "click",
+                "label": "Sources & table"
+              },
+              {
+                "type": "click",
+                "label": "Expand Sources & dates"
+              }
+            ],
+            "at": "2026-12-15T19:00:57.978Z",
+            "sha": "6b4c4fa0070e6f9d8ec13cfa505cf793b76cdfc69d8228fd7438d749a0995846",
+            "image": "before-ines-detail.jpg"
+          },
+          {
+            "frame": "panel",
+            "label": "Sources",
+            "mood": "Searching",
+            "score": -1,
+            "observation": "Expanding Sources & dates exposes the price heading at the lower edge of the panel.",
+            "reaction": "The price is here. I still need the line below it.",
+            "action": {
+              "type": "press",
+              "key": "Tab",
+              "label": "Move focus past the price to reveal its caption"
+            },
+            "at": "2026-12-15T19:01:13.497Z",
+            "sha": "a400284f6766fd99456bef9d08dd163369b697bf05d4d68a5aca1434e5241038",
+            "image": "before-ines-panel.jpg"
+          },
+          {
+            "frame": "source",
+            "label": "Verify",
+            "mood": "Relieved",
+            "score": 1,
+            "observation": "The price entry explicitly reads “Restaurant menu snapshot” beneath $18 CAD.",
+            "reaction": "That’s the menu source I needed. I’ll still confirm the current price.",
+            "at": "2026-12-15T19:01:49.362Z",
+            "sha": "2e6e119d97a8ccae994c31cb0648fa376ee53ded91b731e5cfc7c8f0d05b498c",
+            "image": "before-ines-source.jpg"
+          }
+        ],
+        "versions": [
+          "fdfcf357-a60c-4796-b912-b53224359401",
+          "6a3bd23b-94d5-4b05-a5dd-89a1c9db5260",
+          "fa089a2d-9cb8-4271-bf89-0556ba4d15c4",
+          "8dabebb9-ef31-411e-b4ab-10e4ad48b5b3"
+        ],
+        "run": "ece45b8f-d69c-4b08-8e78-0a165d7cd93b"
+      }
+    ]
+  },
+  "after": {
+    "bundle": "b0052c65c6135ad9447f64d9bbcda7944c78ea4930b57875b96d38c762fff8e1",
+    "catalog": "00693b8748772f8b873465d35da0fc91ac396d89fab69c17bb78416291a38534",
+    "request": "Burgers for three under $60 total",
+    "batchId": "246f0ec5-3a01-4c8a-9780-4663dbf9c21a",
+    "entries": [
+      {
+        "id": "lea",
+        "name": "Léa",
+        "segment": "Quick decision",
+        "goal": "Find one burger, its restaurant and its individual price.",
+        "title": "The individual price remains clear",
+        "interpretation": "The group figure sits beside the individual price. The same dish and branch still answer Léa’s question.",
+        "steps": [
+          {
+            "frame": "start",
+            "label": "Map",
+            "mood": "Curious",
+            "score": 0,
+            "observation": "The Centre-ville map opens with an empty concierge field.",
+            "reaction": "I need a quick suggestion between classes.",
+            "action": {
+              "type": "type",
+              "text": "Burgers for three under $60 total",
+              "label": "Type the lunch request"
+            },
+            "at": "2026-12-15T19:05:15.271Z",
+            "sha": "b4501ccd2d7a0aeea0117bfc5dd6a619aa39222829124142c1ffc68a0880c932",
+            "image": "after-lea-start.jpg"
+          },
+          {
+            "frame": "intent",
+            "label": "Ask",
+            "mood": "Hopeful",
+            "score": 1,
+            "observation": "The field contains the dish, party size and total budget.",
+            "reaction": "One answer I can send to my friends would be enough.",
+            "action": {
+              "type": "press",
+              "key": "Enter",
+              "label": "Submit the request"
+            },
+            "at": "2026-12-15T19:05:15.819Z",
+            "sha": "0feac27d5fe4a38b05f1856f20d9738fe3b28da79c8e305704877ac15de87a5c",
+            "image": "after-lea-intent.jpg"
+          },
+          {
+            "frame": "list",
+            "label": "Shortlist",
+            "mood": "Ready",
+            "score": 2,
+            "observation": "Burger Bar Crescent still leads. Its Classic Double Smash now reads $18 each alongside $54 for 3.",
+            "reaction": "I can still send the $18 burger without opening the menu.",
+            "at": "2026-12-15T19:05:20.899Z",
+            "sha": "93d1451f9059e639c8d603abe85da2284a655840771b65d93eb4e549d5c880f1",
+            "image": "after-lea-list.jpg"
+          }
+        ],
+        "versions": [
+          "fdfcf357-a60c-4796-b912-b53224359401",
+          "3bf7ba9b-7406-4d09-9927-7fa1bd2da867",
+          "fa089a2d-9cb8-4271-bf89-0556ba4d15c4",
+          "8dabebb9-ef31-411e-b4ab-10e4ad48b5b3"
+        ],
+        "run": "6dd57efb-0aa9-49b1-ad70-e710e57f2e90"
+      },
+      {
+        "id": "marc",
+        "name": "Marc",
+        "segment": "Group budget",
+        "goal": "Check a subtotal for three, then compare the next choice.",
+        "title": "All five subtotals can be compared at once",
+        "interpretation": "The group can compare both choices without switching the featured dish. Tax, tip and fees remain outside the food budget.",
+        "steps": [
+          {
+            "frame": "start",
+            "label": "Map",
+            "mood": "Curious",
+            "score": 0,
+            "observation": "The Centre-ville map opens with an empty concierge field.",
+            "reaction": "Lunch is on me. What can I cover?",
+            "action": {
+              "type": "type",
+              "text": "Burgers for three under $60 total",
+              "label": "Type the lunch request"
+            },
+            "at": "2026-12-15T19:05:29.292Z",
+            "sha": "66c774d0e5702bd5a75631e34c59bbc751edf1f15151039955a5b92357769f77",
+            "image": "after-marc-start.jpg"
+          },
+          {
+            "frame": "intent",
+            "label": "Ask",
+            "mood": "Hopeful",
+            "score": 1,
+            "observation": "The field contains the dish, party size and total budget.",
+            "reaction": "I’ve given the whole table’s budget. Can I compare two options?",
+            "action": {
+              "type": "press",
+              "key": "Enter",
+              "label": "Submit the request"
+            },
+            "at": "2026-12-15T19:05:29.717Z",
+            "sha": "9523f7fcbb9a58a605e475b34cfaf598b1ef999bad827015c6cf7a6dc13de323",
+            "image": "after-marc-intent.jpg"
+          },
+          {
+            "frame": "list",
+            "label": "Shortlist",
+            "mood": "Confident",
+            "score": 2,
+            "observation": "The first two rows show $54 for 3 and $57.75 for 3. The footer excludes tax, tip and fees.",
+            "reaction": "I can compare both at once. The first leaves more room for extras.",
+            "at": "2026-12-15T19:05:33.797Z",
+            "sha": "b62819372857a01a56363865e81ec7e35f47459d675ce1ac9be9bfef558f74b6",
+            "image": "after-marc-list.jpg"
+          }
+        ],
+        "versions": [
+          "fdfcf357-a60c-4796-b912-b53224359401",
+          "87c133d1-0560-47a7-a876-d5ef36576181",
+          "fa089a2d-9cb8-4271-bf89-0556ba4d15c4",
+          "8dabebb9-ef31-411e-b4ab-10e4ad48b5b3"
+        ],
+        "run": "6ed0e906-bb7b-4b79-b9de-0488ec188caa"
+      },
+      {
+        "id": "ines",
+        "name": "Inès",
+        "segment": "Dine-in evidence",
+        "goal": "Find a restaurant menu price among delivery listings.",
+        "title": "The restaurant price is labeled at the decision point",
+        "interpretation": "The channel is explicit before opening details. Dated evidence is still available in the menu for a closer check.",
+        "steps": [
+          {
+            "frame": "start",
+            "label": "Map",
+            "mood": "Curious",
+            "score": 0,
+            "observation": "The Centre-ville map opens with an empty concierge field.",
+            "reaction": "We’re sitting down for lunch.",
+            "action": {
+              "type": "type",
+              "text": "Burgers for three under $60 total",
+              "label": "Type the lunch request"
+            },
+            "at": "2026-12-15T19:05:39.313Z",
+            "sha": "08078378041da28be5dfb779f63be7e6c5fe64a2f7c6f59c0869bb003fb56989",
+            "image": "after-ines-start.jpg"
+          },
+          {
+            "frame": "intent",
+            "label": "Ask",
+            "mood": "Hopeful",
+            "score": 1,
+            "observation": "The field contains the dish, party size and total budget.",
+            "reaction": "I’ll check where the price comes from before I suggest it.",
+            "action": {
+              "type": "press",
+              "key": "Enter",
+              "label": "Submit the request"
+            },
+            "at": "2026-12-15T19:05:39.740Z",
+            "sha": "29e76095d727e165b3a3e39b06c72e069b134de86c0275c0e14012d2413feb18",
+            "image": "after-ines-intent.jpg"
+          },
+          {
+            "frame": "list",
+            "label": "Shortlist",
+            "mood": "Reassured",
+            "score": 1,
+            "observation": "The $18 burger carries the Restaurant menu label. The other four results say Uber Eats.",
+            "reaction": "I’ll suggest the restaurant listing and check the price when we arrive.",
+            "at": "2026-12-15T19:05:44.869Z",
+            "sha": "ccef27e6829f769db99dce4b8ad6b4ac34b37fd7b1f5f2f2b03e1dd67e75e8de",
+            "image": "after-ines-list.jpg"
+          }
+        ],
+        "versions": [
+          "fdfcf357-a60c-4796-b912-b53224359401",
+          "6a3bd23b-94d5-4b05-a5dd-89a1c9db5260",
+          "fa089a2d-9cb8-4271-bf89-0556ba4d15c4",
+          "8dabebb9-ef31-411e-b4ab-10e4ad48b5b3"
+        ],
+        "run": "b8a811ff-c34d-4461-8005-c02ff5a15043"
+      }
+    ]
+  }
+}

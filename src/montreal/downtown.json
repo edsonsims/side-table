@@ -1,0 +1,4501 @@
+[
+  {
+    "id": "tom-tunnel-espresso",
+    "name": "Tunnel Espresso",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Café",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso",
+    "menuUrl": "https://assets.timeout.com/application/pdf/0a8bfc1ffbfec01748f9ac79d1bc6d60/tunnel_espresso_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Iced Matcha",
+        "cents": null,
+        "copy": ["Matcha over ice.", "Matcha sur glace."],
+        "locator": "Gallery · Iced Matcha",
+        "photo": {
+          "url": "https://media.timeout.com/images/106372806/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso",
+          "credit": "Time Out Market Montreal",
+          "caption": "Iced Matcha"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso"
+      },
+      {
+        "name": "Hot Chocolate",
+        "cents": null,
+        "copy": ["Hot cocoa from the market café.", "Chocolat chaud du comptoir."],
+        "locator": "Gallery · Hot Chocolate",
+        "photo": {
+          "url": "https://media.timeout.com/images/106372805/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso",
+          "credit": "Time Out Market Montreal",
+          "caption": "Hot Chocolate"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso"
+      },
+      {
+        "name": "Latte",
+        "cents": null,
+        "copy": ["Espresso with milk.", "Espresso au lait."],
+        "locator": "Gallery · Latte",
+        "photo": {
+          "url": "https://media.timeout.com/images/106372804/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso",
+          "credit": "Time Out Market Montreal",
+          "caption": "Latte"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso"
+      },
+      {
+        "name": "Cookie box",
+        "cents": null,
+        "copy": ["A mixed box for sharing.", "Assortiment de biscuits à partager."],
+        "locator": "Gallery · Assorted Box of Cookies",
+        "photo": {
+          "url": "https://media.timeout.com/images/106372803/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso",
+          "credit": "Time Out Market Montreal",
+          "caption": "Assorted Box of Cookies"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/tunnel-espresso"
+      }
+    ]
+  },
+  {
+    "id": "tom-marusan",
+    "name": "Marusan",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Japanese",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/marusan",
+    "menuUrl": "https://assets.timeout.com/application/pdf/7ed1debe6e12a8fc59b5dd624672150b/marusan_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Roasted Garlic Ramen",
+        "cents": null,
+        "copy": [
+          "Noodles in pork and dashi broth with garlic chips.",
+          "Nouilles au porc et au dashi, éclats d’ail."
+        ],
+        "page": 2,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372821/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/marusan",
+          "credit": "Time Out Market Montreal",
+          "caption": "Roasted Garlic Ramen"
+        }
+      },
+      {
+        "name": "Beef Curry",
+        "cents": null,
+        "copy": [
+          "Rice with Japanese curry and sliced beef.",
+          "Riz au curry japonais et bœuf émincé."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372819/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/marusan",
+          "credit": "Time Out Market Montreal",
+          "caption": "Beef Curry"
+        }
+      },
+      {
+        "name": "Yuzu Cheesecake",
+        "cents": null,
+        "copy": ["Cheesecake with Japanese citrus.", "Gâteau au fromage et au yuzu."],
+        "locator": "Gallery · Yuzu Cheesecake",
+        "photo": {
+          "url": "https://media.timeout.com/images/106372822/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/marusan",
+          "credit": "Time Out Market Montreal",
+          "caption": "Yuzu Cheesecake"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/marusan"
+      },
+      {
+        "name": "Karaage Curry",
+        "cents": null,
+        "copy": [
+          "Japanese fried chicken over curry rice.",
+          "Poulet frit japonais sur riz au curry."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Veggie Ganmo Curry",
+        "cents": null,
+        "copy": ["Curry rice with fried tofu patties.", "Riz au curry et galettes de tofu frites."],
+        "page": 1
+      },
+      {
+        "name": "Spicy Miso Ramen",
+        "cents": null,
+        "copy": ["Miso ramen with pork and bamboo shoots.", "Ramen au miso épicé, porc et bambou."],
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "tom-le-red-tiger",
+    "name": "Le Red Tiger",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Vietnamese",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/le-red-tiger",
+    "menuUrl": "https://assets.timeout.com/application/pdf/5de9c6e6eea23973959cd5690043805f/red_tiger_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Beef Pho",
+        "cents": 1800,
+        "copy": ["Tonkinese beef noodle soup.", "Soupe tonkinoise au bœuf."],
+        "page": 2,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372835/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-red-tiger",
+          "credit": "Time Out Market Montreal",
+          "caption": "Beef Tonkinese Soup"
+        }
+      },
+      {
+        "name": "Shrimp Crispy Noodles",
+        "cents": 2500,
+        "copy": ["Crisp noodles with shrimp.", "Nouilles croustillantes aux crevettes."],
+        "page": 4,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372834/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-red-tiger",
+          "credit": "Time Out Market Montreal",
+          "caption": "Shrimp Crispy Noodles"
+        }
+      },
+      {
+        "name": "Pork bánh mì",
+        "cents": 1600,
+        "copy": [
+          "Pork sausage sandwich with pho dipping broth.",
+          "Sandwich à la saucisse de porc et bouillon phở."
+        ],
+        "page": 4,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372833/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-red-tiger",
+          "credit": "Time Out Market Montreal",
+          "caption": "Porc Viet Sandwich with Phở Dip"
+        }
+      },
+      {
+        "name": "Chicken and shrimp rolls",
+        "cents": 900,
+        "copy": [
+          "Two fried rolls with chicken and shrimp.",
+          "Deux rouleaux frits au poulet et aux crevettes."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372832/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-red-tiger",
+          "credit": "Time Out Market Montreal",
+          "caption": "Chicken and Shrimp Spring Rolls"
+        }
+      },
+      {
+        "name": "Chicken Pho",
+        "cents": 1800,
+        "copy": ["Vietnamese noodle soup with chicken.", "Soupe vietnamienne au poulet."],
+        "page": 2
+      },
+      {
+        "name": "Tofu vermicelli",
+        "cents": 1800,
+        "copy": [
+          "Vermicelli bowl with sautéed mushrooms and tofu.",
+          "Vermicelles aux champignons et tofu sautés."
+        ],
+        "page": 2
+      },
+      {
+        "name": "Vegetarian crispy noodles",
+        "cents": 2000,
+        "copy": [
+          "The vegetarian version of mì xào giòn.",
+          "Version végétarienne des nouilles croustillantes."
+        ],
+        "diet": "vegetarian",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "tom-le-taj",
+    "name": "Le Taj",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Indian",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/le-taj",
+    "menuUrl": "https://assets.timeout.com/application/pdf/68f0e1c17f8fc0128766a713a8b83f12/le_taj_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Saag Paneer",
+        "cents": null,
+        "copy": ["Fresh cheese in a rich spinach curry.", "Curry d’épinards au fromage frais."],
+        "page": 4,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372846/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-taj",
+          "credit": "Time Out Market Montreal",
+          "caption": "Saag Paneer"
+        }
+      },
+      {
+        "name": "Vegetable Biryani",
+        "cents": null,
+        "copy": ["Spiced vegetable rice with raita.", "Riz épicé aux légumes et raïta."],
+        "page": 3,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372844/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-taj",
+          "credit": "Time Out Market Montreal",
+          "caption": "Vegetable Biryani"
+        }
+      },
+      {
+        "name": "Tandoori Chicken",
+        "cents": null,
+        "copy": ["Tandoori chicken with salad and rice.", "Poulet tandoori, salade et riz."],
+        "page": 3,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372843/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-taj",
+          "credit": "Time Out Market Montreal",
+          "caption": "Tandoori Chicken"
+        }
+      },
+      {
+        "name": "Chana Masala",
+        "cents": null,
+        "copy": ["A curry built around chickpeas.", "Curry de pois chiches."],
+        "page": 4
+      },
+      {
+        "name": "Butter Chicken",
+        "cents": null,
+        "copy": ["Chicken in a butter sauce.", "Poulet au beurre."],
+        "page": 4
+      },
+      {
+        "name": "Lamb Kebab",
+        "cents": null,
+        "copy": ["Grilled lamb with rice and salad.", "Kebab d’agneau avec riz et salade."],
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "tom-paul-toussaint",
+    "name": "Paul Toussaint",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Haitian",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/paul-toussaint",
+    "menuUrl": "https://assets.timeout.com/application/pdf/ea1050c9f09060d90fdfb361abfc5e53/paul_toussaint_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Rum Oxtail",
+        "cents": null,
+        "copy": ["Oxtail with rum.", "Queue de bœuf au rhum."],
+        "locator": "Gallery · Rum Oxtail",
+        "photo": {
+          "url": "https://media.timeout.com/images/106372855/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/paul-toussaint",
+          "credit": "Time Out Market Montreal",
+          "caption": "Rum Oxtail"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/paul-toussaint"
+      },
+      {
+        "name": "Fried Chicken Sandwich",
+        "cents": null,
+        "copy": [
+          "A fried chicken sandwich from the Haitian counter.",
+          "Sandwich au poulet frit du comptoir haïtien."
+        ],
+        "locator": "Gallery · Fried Chicken Sandwich",
+        "photo": {
+          "url": "https://media.timeout.com/images/106372854/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/paul-toussaint",
+          "credit": "Time Out Market Montreal",
+          "caption": "Fried Chicken Sandwich"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/paul-toussaint"
+      },
+      {
+        "name": "The Haitien",
+        "cents": null,
+        "copy": [
+          "A signature dish pictured by the market.",
+          "Plat signature illustré par le marché."
+        ],
+        "locator": "Gallery · The Haitien",
+        "photo": {
+          "url": "https://media.timeout.com/images/106372853/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/paul-toussaint",
+          "credit": "Time Out Market Montreal",
+          "caption": "The Haitien"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/paul-toussaint"
+      }
+    ]
+  },
+  {
+    "id": "tom-la-capital-tacos",
+    "name": "La Capital Tacos",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Mexican",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/la-capital-tacos",
+    "menuUrl": "https://assets.timeout.com/application/pdf/23cbb2b9a357f26311573d425a4e9b5d/la_capital_tacos_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://media.timeout.com/images/106399034/750/422/image.jpg",
+      "source": "https://www.timeout.com/time-out-market-montreal/restaurants/la-capital-tacos",
+      "credit": "Time Out Market",
+      "caption": "La Capital Tacos #2_Website"
+    },
+    "menu": [
+      {
+        "name": "Guacamole",
+        "cents": null,
+        "copy": [
+          "Avocado dip with house tortilla chips.",
+          "Guacamole aux croustilles de maïs maison."
+        ],
+        "page": 2
+      },
+      {
+        "name": "Ensalada Fresca",
+        "cents": null,
+        "copy": [
+          "Watermelon and cucumber with mint and lime.",
+          "Melon d’eau et concombre, menthe et lime."
+        ],
+        "page": 2
+      },
+      {
+        "name": "Frijoles refritos",
+        "cents": null,
+        "copy": [
+          "Black beans cooked with lard and served with cheese.",
+          "Haricots noirs au saindoux garnis de fromage."
+        ],
+        "page": 2
+      },
+      {
+        "name": "Consommé",
+        "cents": null,
+        "copy": ["Beef broth with cilantro and onion.", "Bouillon de bœuf, coriandre et oignons."],
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "tom-dobe-andy",
+    "name": "Dobe & Andy",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Cantonese",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/dobe_-_andy",
+    "menuUrl": "https://assets.timeout.com/application/pdf/c31171d52368002cabfac418ec96d79b/dobe_andy_menu_anglais_sans_prix.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://media.timeout.com/images/106409762/750/422/image.jpg",
+      "source": "https://www.timeout.com/time-out-market-montreal/restaurants/dobe_-_andy",
+      "credit": "Time Out Market",
+      "caption": "Dobe & Andy - Food #2"
+    },
+    "menu": [
+      {
+        "name": "Char siu pork",
+        "cents": null,
+        "copy": [
+          "Cantonese roast pork with rice and greens.",
+          "Porc rôti cantonais avec riz et légumes."
+        ],
+        "page": 2
+      },
+      {
+        "name": "Vegetarian Mapo Tofu",
+        "cents": null,
+        "copy": [
+          "Tofu with shiitake mushrooms and Chinese broccoli.",
+          "Tofu aux shiitakés et brocoli chinois."
+        ],
+        "diet": "vegetarian",
+        "page": 3
+      },
+      {
+        "name": "Glazed duck leg",
+        "cents": null,
+        "copy": ["Lacquered duck served over rice.", "Cuisse de canard laquée sur riz."],
+        "page": 2
+      },
+      {
+        "name": "Crispy pork belly",
+        "cents": null,
+        "copy": [
+          "Crisp pork with a side of rice and vegetables.",
+          "Poitrine de porc croustillante, riz et légumes."
+        ],
+        "page": 2
+      },
+      {
+        "name": "Wonton soup",
+        "cents": null,
+        "copy": ["A starter of dumplings in broth.", "Soupe aux raviolis en entrée."],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "tom-americas-bbq",
+    "name": "Americas BBQ",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Barbecue",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq",
+    "menuUrl": "https://assets.timeout.com/application/pdf/08c1c91644e5a5da11a99656b4a875ea/americas_bbq_english_menu_no_price_.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Smoked Brisket",
+        "cents": null,
+        "copy": ["Slices of smoked beef brisket.", "Poitrine de bœuf fumée."],
+        "locator": "Gallery · Smoked Brisket",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373254/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq",
+          "credit": "Time Out Market Montreal",
+          "caption": "Smoked Brisket"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq"
+      },
+      {
+        "name": "Ribs Poutine",
+        "cents": null,
+        "copy": ["Poutine topped with ribs.", "Poutine aux côtes levées."],
+        "locator": "Gallery · Ribs Poutine",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373255/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq",
+          "credit": "Time Out Market Montreal",
+          "caption": "Ribs Poutine"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq"
+      },
+      {
+        "name": "Ribeye Steak",
+        "cents": null,
+        "copy": ["A rib steak from the barbecue counter.", "Faux-filet du comptoir barbecue."],
+        "locator": "Gallery · Ribeye Steak",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373252/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq",
+          "credit": "Time Out Market Montreal",
+          "caption": "Ribeye Steak"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq"
+      },
+      {
+        "name": "Smoked Meat Sandwich",
+        "cents": null,
+        "copy": ["Sandwich with smoked meat.", "Sandwich à la viande fumée."],
+        "locator": "Gallery · Smoked Meat Sandwich",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373253/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq",
+          "credit": "Time Out Market Montreal",
+          "caption": "Smoked Meat Sandwich"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/americas-bbq"
+      }
+    ]
+  },
+  {
+    "id": "tom-chez-simon",
+    "name": "Chez Simon Cantine Urbaine",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Burgers",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/chezsimoncantineurbaine-time-out-market-montreal",
+    "menuUrl": "https://assets.timeout.com/application/pdf/20b9b6252bd28ca9d175c0f3616969a2/chez_simon_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Big Time Burger",
+        "cents": null,
+        "copy": [
+          "Two beef patties with pickles, cheddar and onion.",
+          "Double galette, cornichons, cheddar et oignons."
+        ],
+        "page": 2,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373292/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/chezsimoncantineurbaine-time-out-market-montreal",
+          "credit": "Time Out Market Montreal",
+          "caption": "Big Time Burger"
+        }
+      },
+      {
+        "name": "Classic Poutine",
+        "cents": null,
+        "copy": ["The signature take on Québec poutine.", "La poutine classique du comptoir."],
+        "locator": "Gallery · Classic Poutine",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373291/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/chezsimoncantineurbaine-time-out-market-montreal",
+          "credit": "Time Out Market Montreal",
+          "caption": "Classic Poutine"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/chezsimoncantineurbaine-time-out-market-montreal"
+      },
+      {
+        "name": "Double Smash Burger",
+        "cents": null,
+        "copy": [
+          "A double burger with capicollo and cheese.",
+          "Hamburger double au capicollo et fromage."
+        ],
+        "page": 3,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373293/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/chezsimoncantineurbaine-time-out-market-montreal",
+          "credit": "Time Out Market Montreal",
+          "caption": "Double Smash Burger"
+        }
+      },
+      {
+        "name": "Chili Cheese Fries",
+        "cents": null,
+        "copy": [
+          "Fries with cheddar, cilantro and house chili.",
+          "Frites au chili maison, cheddar et coriandre."
+        ],
+        "page": 4,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373294/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/chezsimoncantineurbaine-time-out-market-montreal",
+          "credit": "Time Out Market Montreal",
+          "caption": "Chili Cheese Fries"
+        }
+      },
+      {
+        "name": "T-Town Burger",
+        "cents": null,
+        "copy": [
+          "Jalapeño and provolone on a seasoned burger.",
+          "Hamburger épicé, jalapeño et provolone."
+        ],
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "tom-il-miglio",
+    "name": "Il Miglio",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Italian",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/il-miglio",
+    "menuUrl": "https://assets.timeout.com/application/pdf/a3e828bbd4695f246f2215fdac306709/il_miglio_menu_anglais_sans_prix.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Potato Gnocchi",
+        "cents": null,
+        "copy": [
+          "Potato dumplings with tomato, basil and Parmesan.",
+          "Gnocchis de pomme de terre, tomate, basilic et parmesan."
+        ],
+        "page": 3,
+        "photo": {
+          "url": "https://media.timeout.com/images/106370854/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/il-miglio",
+          "credit": "Time Out Market Montreal",
+          "caption": "Gnocchi"
+        }
+      },
+      {
+        "name": "Veal Meatballs",
+        "cents": null,
+        "copy": [
+          "Three meatballs with herbs in tomato sauce.",
+          "Trois boulettes de veau aux herbes et à la tomate."
+        ],
+        "page": 2,
+        "photo": {
+          "url": "https://media.timeout.com/images/106370855/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/il-miglio",
+          "credit": "Time Out Market Montreal",
+          "caption": "Veal Meatballs"
+        }
+      },
+      {
+        "name": "Burrata Salad",
+        "cents": null,
+        "copy": [
+          "Burrata over tomatoes and arugula with focaccia.",
+          "Burrata, tomates, roquette et focaccia."
+        ],
+        "page": 2,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372971/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/il-miglio",
+          "credit": "Time Out Market Montreal",
+          "caption": "Burrata Salad"
+        }
+      },
+      {
+        "name": "Tiramisu",
+        "cents": null,
+        "copy": ["A layered Italian dessert.", "Dessert italien en étages."],
+        "page": 5,
+        "photo": {
+          "url": "https://media.timeout.com/images/106372972/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/il-miglio",
+          "credit": "Time Out Market Montreal",
+          "caption": "Tiramisu"
+        }
+      },
+      {
+        "name": "Rigatoni Bolognese",
+        "cents": null,
+        "copy": ["Pasta with a beef and veal ragù.", "Rigatonis au ragù de bœuf et de veau."],
+        "page": 3
+      },
+      {
+        "name": "Spaghetti Carbonara",
+        "cents": null,
+        "copy": [
+          "Pasta with guanciale, pecorino and egg yolk.",
+          "Spaghettis au guanciale, pecorino et jaune d’œuf."
+        ],
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "tom-moleskine",
+    "name": "Moleskine",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Italian",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/moleskine",
+    "menuUrl": "https://assets.timeout.com/application/pdf/3877b79facaa97a744332c3b047d3003/moleskine_menu_anglais_sans_prix_mai_2026.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Margherita Pizza",
+        "cents": null,
+        "copy": ["A classic Neapolitan-style pizza.", "Pizza classique de style napolitain."],
+        "locator": "Gallery · Margherita Pizza",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373308/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/moleskine",
+          "credit": "Time Out Market Montreal",
+          "caption": "Margherita Pizza"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/moleskine"
+      },
+      {
+        "name": "Burrata Caprese Pizza",
+        "cents": null,
+        "copy": ["A caprese pizza topped with burrata.", "Pizza caprese coiffée de burrata."],
+        "locator": "Gallery · Burrata Caprese Pizza",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373310/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/moleskine",
+          "credit": "Time Out Market Montreal",
+          "caption": "Burrata Caprese Pizza"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/moleskine"
+      },
+      {
+        "name": "Nutella Calzone",
+        "cents": null,
+        "copy": [
+          "Sweet folded pizza with hazelnut spread.",
+          "Calzone sucré à la tartinade de noisettes."
+        ],
+        "locator": "Gallery · Nutella Calzone",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373312/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/moleskine",
+          "credit": "Time Out Market Montreal",
+          "caption": "Nutella Calzone"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/moleskine"
+      }
+    ]
+  },
+  {
+    "id": "tom-campo",
+    "name": "Campo",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Portuguese",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/campo",
+    "menuUrl": "https://assets.timeout.com/application/pdf/aa9c692aa0f14776acfb47d1d083309d/campo_tom_oct26_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Verde Rice Bowl",
+        "cents": 1900,
+        "copy": [
+          "Grilled chicken with rice, edamame, kale and peppers.",
+          "Poulet grillé, riz, edamames, chou frisé et poivrons."
+        ],
+        "page": 2,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373333/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/campo",
+          "credit": "Time Out Market Montreal",
+          "caption": "Verde Rice Bowl"
+        }
+      },
+      {
+        "name": "Half Grilled Chicken",
+        "cents": 2450,
+        "copy": [
+          "Half a Portuguese chicken with salad and a side.",
+          "Demi-poulet portugais, salade et accompagnement."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373325/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/campo",
+          "credit": "Time Out Market Montreal",
+          "caption": "Half Grilled Portuguese Chicken"
+        }
+      },
+      {
+        "name": "Chicken Sandwich",
+        "cents": 1750,
+        "copy": [
+          "Portuguese roll with grilled chicken and Campo sauce.",
+          "Pain portugais, poulet grillé et sauce Campo."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373326/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/campo",
+          "credit": "Time Out Market Montreal",
+          "caption": "Chicken Sandwich"
+        }
+      },
+      {
+        "name": "Grenade Salad",
+        "cents": 2125,
+        "copy": [
+          "Pomegranate, quinoa and chicken with lemon and mint.",
+          "Grenade, quinoa et poulet à la menthe et au citron."
+        ],
+        "page": 2,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373332/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/campo",
+          "credit": "Time Out Market Montreal",
+          "caption": "Pomegranate Salad"
+        }
+      },
+      {
+        "name": "Bifana",
+        "cents": 1750,
+        "copy": [
+          "Grilled pork in a Portuguese bun.",
+          "Escalopes de porc grillées sur pain portugais."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Medi Rice Bowl",
+        "cents": 2125,
+        "copy": [
+          "Chicken bowl with olives, feta and black beans.",
+          "Bol de poulet aux olives, féta et haricots noirs."
+        ],
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "tom-ibericos",
+    "name": "Ibéricos",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Spanish",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/ibericos",
+    "menuUrl": "https://assets.timeout.com/application/pdf/74d029c88a36f60b51da049ab01ef9f8/ibe_ricos_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Vegetable paella",
+        "cents": null,
+        "copy": [
+          "The photo says vegetarian. The menu lists chicken broth with the mushrooms and vegetables.",
+          "La légende indique végétarienne. Le menu mentionne du bouillon de poulet avec les champignons et les légumes."
+        ],
+        "page": 3,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373345/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/ibericos",
+          "credit": "Time Out Market Montreal",
+          "caption": "Vegetarian Paella"
+        },
+        "flag": "broth"
+      },
+      {
+        "name": "Fried Squid Sandwich",
+        "cents": null,
+        "copy": [
+          "Fried squid and pickled peppers with aioli.",
+          "Sandwich aux calmars frits, poivrons marinés et aïoli."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373344/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/ibericos",
+          "credit": "Time Out Market Montreal",
+          "caption": "Fried Squid Sandwich"
+        }
+      },
+      {
+        "name": "Ham and Manchego",
+        "cents": null,
+        "copy": [
+          "Spanish ham and sheep’s cheese sandwich.",
+          "Sandwich au jambon ibérique et au manchego."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373346/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/ibericos",
+          "credit": "Time Out Market Montreal",
+          "caption": "Iberian Ham and Manchego Cheese Sandwich"
+        }
+      },
+      {
+        "name": "Bravas Potatoes",
+        "cents": null,
+        "copy": [
+          "Fried potatoes with aioli and chipotle.",
+          "Pommes de terre frites à l’aïoli et au chipotle."
+        ],
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "tom-bossa",
+    "name": "Bossa",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Italian",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/bossa",
+    "menuUrl": "https://assets.timeout.com/application/pdf/82285d075603178fb471d16409314244/bossa_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Eggplant Parm",
+        "cents": 1700,
+        "copy": [
+          "Fried eggplant, hot peppers and melted mozzarella.",
+          "Aubergine frite, piments forts et mozzarella."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373354/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/bossa",
+          "credit": "Time Out Market Montreal",
+          "caption": "Eggplant Parmigiana Sandwich"
+        }
+      },
+      {
+        "name": "Philly Hoagie",
+        "cents": 1700,
+        "copy": [
+          "An Italian deli sandwich with hot peppers and eggplant.",
+          "Sandwich de charcuterie aux piments forts et à l’aubergine."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373350/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/bossa",
+          "credit": "Time Out Market Montreal",
+          "caption": "Philly Hoagie"
+        }
+      },
+      {
+        "name": "Panzanella (small)",
+        "cents": 800,
+        "copy": [
+          "Tomato and cucumber salad with capers and croutons.",
+          "Salade de tomates et concombres aux câpres et croûtons."
+        ],
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373353/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/bossa",
+          "credit": "Time Out Market Montreal",
+          "caption": "Panzanella Salad"
+        }
+      },
+      {
+        "name": "Chicken Parm",
+        "cents": 1800,
+        "copy": [
+          "Chicken cutlet sandwich with cheese and tomato sauce.",
+          "Sandwich au poulet, au fromage et à la sauce tomate."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Caprese",
+        "cents": 1700,
+        "copy": ["A caprese-style deli sandwich.", "Sandwich façon caprese."],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "tom-le-blossom",
+    "name": "Le Blossom",
+    "address": "705 rue Sainte-Catherine O, Centre Eaton",
+    "cuisine": "Japanese",
+    "group": "Time Out Market Montréal",
+    "position": "building",
+    "point": [-73.57096, 45.50269],
+    "geoSource": "https://www.openstreetmap.org/way/19898072",
+    "locationUrl": "https://www.timeout.com/time-out-market-montreal/restaurants/le-blossom",
+    "menuUrl": "https://assets.timeout.com/application/pdf/8383ed8f13e05aa4a510766b14ee91ea/le_blossom_english_menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Tuna Tataki",
+        "cents": null,
+        "copy": ["Seared tuna on seasoned sushi rice.", "Thon saisi sur riz à sushi assaisonné."],
+        "page": 2,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373821/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-blossom",
+          "credit": "Time Out Market Montréal",
+          "caption": "Tuna Tataki"
+        }
+      },
+      {
+        "name": "Vegetarian Poke Bowl",
+        "cents": null,
+        "copy": [
+          "Rice bowl with avocado, cucumber and mango.",
+          "Bol de riz, avocat, concombre et mangue."
+        ],
+        "diet": "vegetarian",
+        "page": 1,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373819/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-blossom",
+          "credit": "Time Out Market Montréal",
+          "caption": "Vegetarian Poke Bowl"
+        }
+      },
+      {
+        "name": "Vegetarian Gyozas",
+        "cents": null,
+        "copy": ["Six vegetable dumplings with ponzu.", "Six raviolis aux légumes et sauce ponzu."],
+        "diet": "vegetarian",
+        "page": 3,
+        "photo": {
+          "url": "https://media.timeout.com/images/106373822/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-blossom",
+          "credit": "Time Out Market Montréal",
+          "caption": "Vegetarian Gyozas"
+        }
+      },
+      {
+        "name": "Salmon Sashimi",
+        "cents": null,
+        "copy": ["Salmon served sashimi style.", "Saumon façon sashimi."],
+        "locator": "Gallery · Salmon Sashimi",
+        "photo": {
+          "url": "https://media.timeout.com/images/106373823/750/422/image.jpg",
+          "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-blossom",
+          "credit": "Time Out Market Montréal",
+          "caption": "Salmon Sashimi"
+        },
+        "source": "https://www.timeout.com/time-out-market-montreal/restaurants/le-blossom"
+      },
+      {
+        "name": "Shrimp Tempura",
+        "cents": null,
+        "copy": ["Three shrimp in tempura batter.", "Trois crevettes en tempura."],
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "cc-arthurs",
+    "name": "Arthurs",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Jewish",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/arthurs/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/10/cc-arthurs-main-english.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/03/arthur-signature-1.webp",
+    "menu": [
+      {
+        "name": "Latke Smorgasbord",
+        "cents": 2100,
+        "copy": [
+          "Salmon gravlax, potato pancake and scrambled eggs.",
+          "Gravlax, galette de pomme de terre et œufs brouillés."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Syrniki",
+        "cents": 1900,
+        "copy": [
+          "Cottage cheese pancakes finished with maple syrup.",
+          "Galettes de fromage cottage au sirop d’érable."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Arthurs Chopped Salad",
+        "cents": 2600,
+        "copy": [
+          "Chopped greens with chicken, cheddar and chickpeas.",
+          "Salade hachée au poulet, cheddar et pois chiches."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Breakfast Sandwich",
+        "cents": 1600,
+        "copy": ["Egg and beef bacon on challah.", "Œuf et bacon de bœuf sur pain challah."],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-burgers-frites",
+    "name": "Burgers + Frites",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Burgers",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/burgers-frites/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-burgers-frites-menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/05/burger-logo-300x278-1.jpg",
+    "menu": [
+      {
+        "name": "Classic Burger",
+        "cents": null,
+        "copy": [
+          "A cheeseburger with ketchup and pickles.",
+          "Hamburger au fromage avec ketchup et cornichons."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Royal Burger",
+        "cents": null,
+        "copy": ["Bacon, cheese and house sauce.", "Bacon, fromage et sauce maison."],
+        "page": 1
+      },
+      {
+        "name": "That’s Spicy!",
+        "cents": null,
+        "copy": ["A jalapeño burger with spicy sauce.", "Hamburger aux jalapeños et sauce épicée."],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-cafe-veloce",
+    "name": "Café Véloce",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Café",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/cafe-veloce/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-cafe-veloce-menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/05/cafe-veloce-logo-279x300.png",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "cents": null,
+        "copy": ["Matcha with milk.", "Thé matcha au lait."],
+        "page": 1
+      },
+      {
+        "name": "Cold Brew",
+        "cents": null,
+        "copy": ["Cold-infused coffee.", "Café infusé à froid."],
+        "page": 1
+      },
+      {
+        "name": "Chia Pudding",
+        "cents": null,
+        "copy": ["A chia seed pudding.", "Pouding aux graines de chia."],
+        "page": 1
+      },
+      {
+        "name": "Bagel fromage",
+        "cents": null,
+        "copy": ["Bagel with cheese.", "Bagel au fromage."],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-dirty-greens",
+    "name": "Dirty Greens",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Salads",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/dirty-greens/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-dirty-greens-menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/05/dirty-green-logo-278x300.jpg",
+    "menu": [
+      {
+        "name": "DG House Salad",
+        "cents": 1600,
+        "copy": [
+          "Chicken and broccoli greens with Parmesan.",
+          "Salade de poulet et brocoli au parmesan."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Tahini Rancher",
+        "cents": 1600,
+        "copy": [
+          "Avocado, lentils and crunchy chickpeas with tahini ranch.",
+          "Avocat, lentilles et pois chiches au ranch tahini."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Chicken Parm Salad",
+        "cents": 1600,
+        "copy": ["A chicken and Parmesan salad.", "Salade de poulet au parmesan."],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-karma-poke",
+    "name": "Karma Poké",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Poke",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/karma-poke/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-karma-menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/05/karma-logo-278x300.jpg",
+    "menu": [
+      {
+        "name": "Salmon tartare bowl",
+        "cents": null,
+        "copy": [
+          "Build a poké bowl with salmon tartare.",
+          "Bol poké à composer au tartare de saumon."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Teriyaki tofu bowl",
+        "cents": null,
+        "copy": [
+          "Tofu option with a choice of base and vegetables.",
+          "Tofu teriyaki, base et légumes au choix."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Shrimp poké",
+        "cents": null,
+        "copy": [
+          "Shrimp with sambal and lime in a custom bowl.",
+          "Crevettes à la lime et au sambal dans un bol au choix."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Tuna tartare bowl",
+        "cents": null,
+        "copy": [
+          "A build-your-own bowl with red tuna.",
+          "Bol personnalisable au tartare de thon rouge."
+        ],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-omnivore",
+    "name": "Omnivore",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Lebanese",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/omnivore/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-omnivore-menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/05/omnivore-logo-278x300.jpg",
+    "menu": [
+      {
+        "name": "Beirut",
+        "cents": null,
+        "copy": [
+          "Beef, cabbage and sumac onion sandwich.",
+          "Sandwich au bœuf, chou et oignons au sumac."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Djaj",
+        "cents": null,
+        "copy": [
+          "Chicken taouk sandwich with garlic and turnip.",
+          "Sandwich au poulet taouk, ail et navet."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Falafel",
+        "cents": null,
+        "copy": [
+          "Chickpea sandwich with tahini and tomato.",
+          "Sandwich aux pois chiches, tahini et tomate."
+        ],
+        "diet": "vegetarian",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-otto",
+    "name": "OTTO",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Japanese",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/otto/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-otto-menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/05/9290-otto-logo-337x363-1-279x300.jpg",
+    "menu": [
+      {
+        "name": "Truffle Mazemen",
+        "cents": null,
+        "copy": [
+          "Brothless ramen with egg, mushrooms and truffle oil.",
+          "Ramen sans bouillon aux champignons, œuf et huile de truffe."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Spicy Beef",
+        "cents": null,
+        "copy": [
+          "Beef with Japanese chili and pickled eggplant.",
+          "Bœuf au piment japonais et à l’aubergine marinée."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Bento Box",
+        "cents": null,
+        "copy": [
+          "Rice and salad with the day’s protein and starter.",
+          "Riz et salade avec protéine et entrée du jour."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Karaage",
+        "cents": null,
+        "copy": ["Fried chicken with yuzu mayonnaise.", "Poulet frit et mayonnaise au yuzu."],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-pizza-del-fornaio",
+    "name": "Pizza Maria",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Italian",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/pizza-del-fornaio/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-maria-pizza-menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/05/pizza-logo-300x221.png",
+    "menu": [
+      {
+        "name": "Margherita",
+        "cents": null,
+        "copy": [
+          "Tomato pizza with basil and lemon oil.",
+          "Pizza tomate, basilic et huile de citron."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Napoli",
+        "cents": null,
+        "copy": [
+          "Pepperoni pizza on tomato and mozzarella.",
+          "Pizza au pepperoni, tomate et mozzarella."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Calabria",
+        "cents": null,
+        "copy": [
+          "Pizza with nduja, soppressata and roast peppers.",
+          "Pizza à la nduja, soppressata et poivrons rôtis."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Parma",
+        "cents": null,
+        "copy": [
+          "Prosciutto pizza with arugula and dried tomatoes.",
+          "Pizza prosciutto, roquette et tomates séchées."
+        ],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-super-qualite",
+    "name": "Super Qualité",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Indian",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/super-qualite/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-menus-super-q-2sept.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/10/superqualite-logo-e1791213352105-300x298.jpg",
+    "menu": [
+      {
+        "name": "Kerala Beef Thali",
+        "cents": 2200,
+        "copy": [
+          "Braised beef with roasted coconut and curry leaves.",
+          "Bœuf braisé à la noix de coco grillée et feuilles de cari."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Chettinad Chicken",
+        "cents": 2300,
+        "copy": [
+          "Chicken seasoned with black pepper and coriander.",
+          "Poulet au poivre noir et à la coriandre."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Kadala Kari",
+        "cents": 2000,
+        "copy": [
+          "A coconut curry of black chickpeas.",
+          "Curry de pois chiches noirs à la noix de coco."
+        ],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "cc-tulum-taqueria-fr",
+    "name": "Tulum Taqueria",
+    "address": "1 Place Ville Marie, Le Cathcart",
+    "cuisine": "Mexican",
+    "group": "Le Cathcart",
+    "position": "building",
+    "point": [-73.56863, 45.50158],
+    "geoSource": "https://www.openstreetmap.org/node/14099632501",
+    "locationUrl": "https://www.lecathcart.com/en/restaurant/tulum-taqueria-fr/",
+    "menuUrl": "https://www.lecathcart.com/wp-content/uploads/2026/09/cc-tulum-menu.pdf",
+    "channel": "market",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "logo": "https://www.lecathcart.com/wp-content/uploads/2026/05/logo-taqueria-278x300.jpg",
+    "menu": [
+      {
+        "name": "Pork bowl",
+        "cents": null,
+        "copy": ["Pork and roasted pineapple over rice.", "Bol de riz au porc et à l’ananas rôti."],
+        "page": 1
+      },
+      {
+        "name": "Chicken bowl",
+        "cents": null,
+        "copy": [
+          "Chicken rice bowl with corn salsa and feta.",
+          "Bol au poulet, salsa de maïs et féta."
+        ],
+        "page": 1
+      },
+      {
+        "name": "Taco Salad",
+        "cents": null,
+        "copy": [
+          "A crunchy tortilla salad with cheddar.",
+          "Salade aux tortillas croustillantes et au cheddar."
+        ],
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "kinton",
+    "name": "Kinton Ramen (Sainte-Catherine x Guy)",
+    "address": "1624 Rue Sainte-Catherine O",
+    "cuisine": "Japanese",
+    "geoLabel": "Chez Oncle Cheng",
+    "position": "approximate",
+    "point": [-73.57816, 45.49428],
+    "geoSource": "https://www.openstreetmap.org/node/12984418601",
+    "locationUrl": "https://www.ubereats.com/ca/store/kinton-ramen-sainte-catherine-x-guy/TeL3GFdMXX6UAXWt5gKryQ",
+    "menuUrl": "https://www.ubereats.com/ca/store/kinton-ramen-sainte-catherine-x-guy/TeL3GFdMXX6UAXWt5gKryQ",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/d23a756f23e2c82a13d458261a206700/ef1e48c623ce6da1c7f6b6a0829568d0.png",
+      "source": "https://www.ubereats.com/ca/store/kinton-ramen-sainte-catherine-x-guy/TeL3GFdMXX6UAXWt5gKryQ",
+      "credit": "Kinton Ramen (Sainte-Catherine x Guy) · Uber Eats",
+      "caption": "Kinton Ramen (Sainte-Catherine x Guy)"
+    },
+    "menu": [
+      {
+        "name": "Shoyu Brûlé",
+        "cents": 2499,
+        "copy": [
+          "Soy-glazed ramen.",
+          "Shoyu Brûlé · menu de Kinton Ramen (Sainte-Catherine x Guy)."
+        ],
+        "locator": "Uber Eats · Shoyu Brûlé"
+      },
+      {
+        "name": "Original pork ramen",
+        "cents": 1999,
+        "copy": [
+          "Soy ramen with pork.",
+          "Original au porc · menu de Kinton Ramen (Sainte-Catherine x Guy)."
+        ],
+        "locator": "Uber Eats · Original au porc"
+      },
+      {
+        "name": "Veggie miso ramen",
+        "cents": 2099,
+        "copy": [
+          "Beef, chili and garlic in ramen.",
+          "Miso végé · menu de Kinton Ramen (Sainte-Catherine x Guy)."
+        ],
+        "diet": "vegetarian",
+        "locator": "Uber Eats · Miso végé"
+      },
+      {
+        "name": "Spicy garlic beef ramen",
+        "cents": 2199,
+        "copy": [
+          "Garlic and chili pork noodles.",
+          "Ail Épicé Au Boeuf · menu de Kinton Ramen (Sainte-Catherine x Guy)."
+        ],
+        "locator": "Uber Eats · Ail Épicé Au Boeuf"
+      },
+      {
+        "name": "Spicy garlic pork ramen",
+        "cents": 2099,
+        "copy": [
+          "Vegetable miso noodles.",
+          "Ail épicé au porc · menu de Kinton Ramen (Sainte-Catherine x Guy)."
+        ],
+        "locator": "Uber Eats · Ail épicé au porc"
+      }
+    ]
+  },
+  {
+    "id": "boustan",
+    "name": "Boustan (Crescent)",
+    "address": "2020 Rue Crescent",
+    "cuisine": "Lebanese",
+    "geoLabel": "Light Ultraclub",
+    "position": "building",
+    "point": [-73.57792, 45.49809],
+    "geoSource": "https://www.openstreetmap.org/node/1231401107",
+    "locationUrl": "https://www.ubereats.com/ca/store/boustan-crescent/PG1lKj7LTKG54L52ZA-GWA",
+    "menuUrl": "https://www.ubereats.com/ca/store/boustan-crescent/PG1lKj7LTKG54L52ZA-GWA",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/2c227b3bc057f2b07375273b6322d4fa/aa942214cb8ba5dd13c8f8035f4ab522.png",
+      "source": "https://www.ubereats.com/ca/store/boustan-crescent/PG1lKj7LTKG54L52ZA-GWA",
+      "credit": "Boustan (Crescent) · Uber Eats",
+      "caption": "Boustan (Crescent)"
+    },
+    "menu": [
+      {
+        "name": "Large chicken shawarma bowl",
+        "cents": 2599,
+        "copy": [
+          "Large bowl of chicken shawarma.",
+          "Grand Bol Poulet Shawarma · menu de Boustan (Crescent)."
+        ],
+        "locator": "Uber Eats · Grand Bol Poulet Shawarma"
+      },
+      {
+        "name": "Chicken pita",
+        "cents": 1199,
+        "copy": ["Chicken wrapped in pita.", "Classique Pita Poulet · menu de Boustan (Crescent)."],
+        "locator": "Uber Eats · Classique Pita Poulet"
+      },
+      {
+        "name": "Mixed shawarma bowl",
+        "cents": 2735,
+        "copy": [
+          "Mixed shawarma in a large bowl.",
+          "Grand Bol Mixte Shawarma · menu de Boustan (Crescent)."
+        ],
+        "locator": "Uber Eats · Grand Bol Mixte Shawarma"
+      },
+      {
+        "name": "Classic taouk",
+        "cents": 1199,
+        "copy": ["Classic chicken taouk.", "Classique Taouk · menu de Boustan (Crescent)."],
+        "locator": "Uber Eats · Classique Taouk"
+      },
+      {
+        "name": "Mini taouk bowl",
+        "cents": 1249,
+        "copy": ["Small taouk bowl.", "Mini Bol Taouk · menu de Boustan (Crescent)."],
+        "locator": "Uber Eats · Mini Bol Taouk"
+      }
+    ]
+  },
+  {
+    "id": "joes-panini",
+    "name": "Joe's Panini",
+    "address": "1404 Rue Drummond",
+    "cuisine": "Sandwiches",
+    "geoLabel": "Drummond / de Maisonneuve",
+    "position": "approximate",
+    "point": [-73.57632, 45.49967],
+    "geoSource": "https://www.openstreetmap.org/node/13126772073",
+    "locationUrl": "https://www.ubereats.com/ca/store/joes-panini-24hrs/HWKrG_1CSZaUAZAERbr6bQ",
+    "menuUrl": "https://www.ubereats.com/ca/store/joes-panini-24hrs/HWKrG_1CSZaUAZAERbr6bQ",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/3abb15a2f50aa116254019b59d7d0e62/f6deb0afc24fee6f4bd31a35e6bcbd47.jpeg",
+      "source": "https://www.ubereats.com/ca/store/joes-panini-24hrs/HWKrG_1CSZaUAZAERbr6bQ",
+      "credit": "Joe's Panini · Uber Eats",
+      "caption": "Joe's Panini"
+    },
+    "menu": [
+      {
+        "name": "Chicken panini",
+        "cents": 1295,
+        "copy": ["Pressed chicken sandwich.", "Famous Panini Au Poulet · menu de Joe's Panini."],
+        "locator": "Uber Eats · Famous Panini Au Poulet"
+      },
+      {
+        "name": "Spicy sausage panini",
+        "cents": 1295,
+        "copy": [
+          "Panini with spicy sausage.",
+          "Panini aux Saucisses Epicé · menu de Joe's Panini."
+        ],
+        "locator": "Uber Eats · Panini aux Saucisses Epicé"
+      },
+      {
+        "name": "Steak and cheese panini",
+        "cents": 1295,
+        "copy": [
+          "Steak and cheese in a pressed sandwich.",
+          "Panini Steak au Fromage Philly · menu de Joe's Panini."
+        ],
+        "locator": "Uber Eats · Panini Steak au Fromage Philly"
+      },
+      {
+        "name": "Panini trio",
+        "cents": 2200,
+        "copy": ["Panini combo meal.", "Panini Trio · menu de Joe's Panini."],
+        "locator": "Uber Eats · Panini Trio"
+      },
+      {
+        "name": "Fries",
+        "cents": 595,
+        "copy": ["A side of fries.", "Fries · menu de Joe's Panini."],
+        "locator": "Uber Eats · Fries"
+      }
+    ]
+  },
+  {
+    "id": "mandys-crescent",
+    "name": "Mandy's (Crescent)",
+    "address": "2067 Rue Crescent",
+    "cuisine": "Salads",
+    "geoLabel": "Mandy’s Salades Gourmandes M",
+    "position": "restaurant",
+    "point": [-73.57789, 45.49839],
+    "geoSource": "https://www.openstreetmap.org/node/6703902090",
+    "locationUrl": "https://www.ubereats.com/ca/store/mandys-crescent/uxNY76WLTnynRHk6ZjJs8A",
+    "menuUrl": "https://www.ubereats.com/ca/store/mandys-crescent/uxNY76WLTnynRHk6ZjJs8A",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/61900f1e8726bc17d30a354d66a9408f/811141f8f192e16f7ae3ad5ab7d1de57.jpeg",
+      "source": "https://www.ubereats.com/ca/store/mandys-crescent/uxNY76WLTnynRHk6ZjJs8A",
+      "credit": "Mandy's (Crescent) · Uber Eats",
+      "caption": "Mandy's (Crescent)"
+    },
+    "menu": [
+      {
+        "name": "Veggie protein bowl",
+        "cents": 2100,
+        "copy": [
+          "A vegetable protein bowl.",
+          "Bol Bombe De Proteine · menu de Mandy's (Crescent)."
+        ],
+        "diet": "vegetarian",
+        "locator": "Uber Eats · Bol Bombe De Proteine"
+      },
+      {
+        "name": "Crunchy sesame salad",
+        "cents": 1600,
+        "copy": ["Crunchy salad with sesame.", "Salade Sesame · menu de Mandy's (Crescent)."],
+        "locator": "Uber Eats · Salade Sesame"
+      },
+      {
+        "name": "Cobb salad",
+        "cents": 1950,
+        "copy": ["A Cobb-style chopped salad.", "Salade Cobb · menu de Mandy's (Crescent)."],
+        "locator": "Uber Eats · Salade Cobb"
+      },
+      {
+        "name": "Lumberjack salad",
+        "cents": 2500,
+        "copy": ["The Lumberjack salad.", "Salade Bucheron · menu de Mandy's (Crescent)."],
+        "locator": "Uber Eats · Salade Bucheron"
+      },
+      {
+        "name": "Peanut satay",
+        "cents": 2100,
+        "copy": ["Satay with peanuts.", "Satay Aux Arachides · menu de Mandy's (Crescent)."],
+        "locator": "Uber Eats · Satay Aux Arachides"
+      }
+    ]
+  },
+  {
+    "id": "mandys-phillips",
+    "name": "Mandy's (Phillips Square)",
+    "address": "1241 Rue Du Phillips Square",
+    "cuisine": "Salads",
+    "geoLabel": "1 Square Phillips",
+    "position": "approximate",
+    "point": [-73.56701, 45.50422],
+    "geoSource": "https://www.openstreetmap.org/way/1021148543",
+    "locationUrl": "https://www.ubereats.com/ca/store/mandys-phillips-square/7VOSdoMiSPapZYz2tj7dig",
+    "menuUrl": "https://www.ubereats.com/ca/store/mandys-phillips-square/7VOSdoMiSPapZYz2tj7dig",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/61900f1e8726bc17d30a354d66a9408f/811141f8f192e16f7ae3ad5ab7d1de57.jpeg",
+      "source": "https://www.ubereats.com/ca/store/mandys-phillips-square/7VOSdoMiSPapZYz2tj7dig",
+      "credit": "Mandy's (Phillips Square) · Uber Eats",
+      "caption": "Mandy's (Phillips Square)"
+    },
+    "menu": [
+      {
+        "name": "Veggie protein bowl",
+        "cents": 2100,
+        "copy": [
+          "A vegetable protein bowl.",
+          "Bol Bombe De Proteine · menu de Mandy's (Phillips Square)."
+        ],
+        "diet": "vegetarian",
+        "locator": "Uber Eats · Bol Bombe De Proteine"
+      },
+      {
+        "name": "Cobb salad",
+        "cents": 1950,
+        "copy": ["A Cobb-style chopped salad.", "Salade Cobb · menu de Mandy's (Phillips Square)."],
+        "locator": "Uber Eats · Salade Cobb"
+      },
+      {
+        "name": "Crunchy sesame salad",
+        "cents": 1600,
+        "copy": [
+          "Crunchy salad with sesame.",
+          "Salade Sesame · menu de Mandy's (Phillips Square)."
+        ],
+        "locator": "Uber Eats · Salade Sesame"
+      },
+      {
+        "name": "Lumberjack salad",
+        "cents": 2500,
+        "copy": ["The Lumberjack salad.", "Salade Bucheron · menu de Mandy's (Phillips Square)."],
+        "locator": "Uber Eats · Salade Bucheron"
+      },
+      {
+        "name": "Peanut satay",
+        "cents": 2100,
+        "copy": ["Satay with peanuts.", "Satay Aux Arachides · menu de Mandy's (Phillips Square)."],
+        "locator": "Uber Eats · Satay Aux Arachides"
+      }
+    ]
+  },
+  {
+    "id": "k2-bistro",
+    "name": "K2 Bistro",
+    "address": "2045 Rue Crescent",
+    "cuisine": "Sushi",
+    "geoLabel": "Mandy’s Salades Gourmandes M",
+    "position": "approximate",
+    "point": [-73.57789, 45.49839],
+    "geoSource": "https://www.openstreetmap.org/node/6703902090",
+    "locationUrl": "https://www.ubereats.com/ca/store/k2-bistro/4svucZ7gTDKDQX_WZ-OCNA",
+    "menuUrl": "https://www.ubereats.com/ca/store/k2-bistro/4svucZ7gTDKDQX_WZ-OCNA",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/17b56f919afc221790a363acf52c6fbf/dfe73df3a8123af1971eabf3eeff9ac1.jpeg",
+      "source": "https://www.ubereats.com/ca/store/k2-bistro/4svucZ7gTDKDQX_WZ-OCNA",
+      "credit": "K2 Bistro · Uber Eats",
+      "caption": "K2 Bistro"
+    },
+    "menu": [
+      {
+        "name": "K2 salmon combo",
+        "cents": 3995,
+        "copy": ["A salmon sushi assortment.", "K2 Plus Salmon Combo · menu de K2 Bistro."],
+        "locator": "Uber Eats · K2 Plus Salmon Combo"
+      },
+      {
+        "name": "Roasted salmon nigiri",
+        "cents": 1195,
+        "copy": ["Roasted salmon on sushi rice.", "Roasted Salmon Nigiri · menu de K2 Bistro."],
+        "locator": "Uber Eats · Roasted Salmon Nigiri"
+      },
+      {
+        "name": "Mixed sushi combo A",
+        "cents": 3795,
+        "copy": ["An assorted sushi set.", "Mix sushi combo A · menu de K2 Bistro."],
+        "locator": "Uber Eats · Mix sushi combo A"
+      },
+      {
+        "name": "Tiger roll",
+        "cents": 795,
+        "copy": ["The house Tiger maki.", "Tiger Roll · menu de K2 Bistro."],
+        "locator": "Uber Eats · Tiger Roll"
+      },
+      {
+        "name": "Lamb skewer",
+        "cents": 1095,
+        "copy": ["Skewered lamb.", "Lamb skewer · menu de K2 Bistro."],
+        "locator": "Uber Eats · Lamb skewer"
+      }
+    ]
+  },
+  {
+    "id": "rouge-desjardins",
+    "name": "Poulet Rouge (Complexe Desjardins)",
+    "address": "150 Rue Sainte-Catherine Ouest",
+    "cuisine": "Chicken",
+    "geoLabel": "Complexe Desjardins",
+    "position": "building",
+    "point": [-73.56441, 45.50746],
+    "geoSource": "https://www.openstreetmap.org/way/19910695",
+    "locationUrl": "https://www.ubereats.com/ca/store/poulet-rouge-complexe-desjardins/T0mZtrehXTigh3Nd58L-Tg",
+    "menuUrl": "https://www.ubereats.com/ca/store/poulet-rouge-complexe-desjardins/T0mZtrehXTigh3Nd58L-Tg",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/27e80e3b05063e147b2088cc04e0cbb0/19ec62ba51fde35ba0aff5b84321c5af.jpeg",
+      "source": "https://www.ubereats.com/ca/store/poulet-rouge-complexe-desjardins/T0mZtrehXTigh3Nd58L-Tg",
+      "credit": "Poulet Rouge (Complexe Desjardins) · Uber Eats",
+      "caption": "Poulet Rouge (Complexe Desjardins)"
+    },
+    "menu": [
+      {
+        "name": "Rouge bowl · one flavour",
+        "cents": 1749,
+        "copy": [
+          "One flavour of grilled chicken over a bowl.",
+          "Rouge Bol · menu de Poulet Rouge (Complexe Desjardins)."
+        ],
+        "locator": "Uber Eats · Rouge Bol"
+      },
+      {
+        "name": "Rouge bowl · two flavours",
+        "cents": 1969,
+        "copy": [
+          "Two flavours in the same bowl.",
+          "Rouge Bol · menu de Poulet Rouge (Complexe Desjardins)."
+        ],
+        "locator": "Uber Eats · Rouge Bol"
+      },
+      {
+        "name": "Rouge poutine · one flavour",
+        "cents": 1899,
+        "copy": [
+          "Poutine with a single flavour.",
+          "Rouge Poutine · menu de Poulet Rouge (Complexe Desjardins)."
+        ],
+        "locator": "Uber Eats · Rouge Poutine"
+      },
+      {
+        "name": "Rouge poutine · two flavours",
+        "cents": 2119,
+        "copy": [
+          "Choose two flavours for the poutine.",
+          "Rouge Poutine · menu de Poulet Rouge (Complexe Desjardins)."
+        ],
+        "locator": "Uber Eats · Rouge Poutine"
+      },
+      {
+        "name": "Veggie poutine",
+        "cents": 1529,
+        "copy": [
+          "The veggie version of the house poutine.",
+          "Rouge Poutine · menu de Poulet Rouge (Complexe Desjardins)."
+        ],
+        "diet": "vegetarian",
+        "locator": "Uber Eats · Rouge Poutine"
+      }
+    ]
+  },
+  {
+    "id": "rouge-guy",
+    "name": "Poulet Rouge (Sainte-Catherine)",
+    "address": "1623 Rue Saint Catherine",
+    "cuisine": "Chicken",
+    "geoLabel": "Chez Oncle Cheng",
+    "position": "approximate",
+    "point": [-73.57816, 45.49428],
+    "geoSource": "https://www.openstreetmap.org/node/12984418601",
+    "locationUrl": "https://www.ubereats.com/ca/store/poulet-rouge-sainte-catherine/XjWpFOGURnSNKzewA3t9xQ",
+    "menuUrl": "https://www.ubereats.com/ca/store/poulet-rouge-sainte-catherine/XjWpFOGURnSNKzewA3t9xQ",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/d35c5f088bb5ad599dcae106d232b8b1/ef1e48c623ce6da1c7f6b6a0829568d0.png",
+      "source": "https://www.ubereats.com/ca/store/poulet-rouge-sainte-catherine/XjWpFOGURnSNKzewA3t9xQ",
+      "credit": "Poulet Rouge (Sainte-Catherine) · Uber Eats",
+      "caption": "Poulet Rouge (Sainte-Catherine)"
+    },
+    "menu": [
+      {
+        "name": "Rouge bowl · one flavour",
+        "cents": 1749,
+        "copy": [
+          "One flavour of grilled chicken over a bowl.",
+          "Rouge Bol · menu de Poulet Rouge (Sainte-Catherine)."
+        ],
+        "locator": "Uber Eats · Rouge Bol"
+      },
+      {
+        "name": "Rouge bowl · two flavours",
+        "cents": 1969,
+        "copy": [
+          "Two flavours in the same bowl.",
+          "Rouge Bol · menu de Poulet Rouge (Sainte-Catherine)."
+        ],
+        "locator": "Uber Eats · Rouge Bol"
+      },
+      {
+        "name": "Rouge poutine · one flavour",
+        "cents": 1899,
+        "copy": [
+          "Poutine with a single flavour.",
+          "Rouge Poutine · menu de Poulet Rouge (Sainte-Catherine)."
+        ],
+        "locator": "Uber Eats · Rouge Poutine"
+      },
+      {
+        "name": "Rouge poutine · two flavours",
+        "cents": 2119,
+        "copy": [
+          "Choose two flavours for the poutine.",
+          "Rouge Poutine · menu de Poulet Rouge (Sainte-Catherine)."
+        ],
+        "locator": "Uber Eats · Rouge Poutine"
+      },
+      {
+        "name": "Veggie poutine",
+        "cents": 1529,
+        "copy": [
+          "The veggie version of the house poutine.",
+          "Rouge Poutine · menu de Poulet Rouge (Sainte-Catherine)."
+        ],
+        "diet": "vegetarian",
+        "locator": "Uber Eats · Rouge Poutine"
+      }
+    ]
+  },
+  {
+    "id": "brasseurs",
+    "name": "3 Brasseurs (Crescent)",
+    "address": "1356 Rue Sainte-Catherine Ouest",
+    "cuisine": "Brewpub",
+    "geoLabel": "3 Brewers",
+    "position": "restaurant",
+    "point": [-73.57549, 45.49719],
+    "geoSource": "https://www.openstreetmap.org/node/245512739",
+    "locationUrl": "https://www.ubereats.com/ca/store/3-brasseurs-crescent/TviyhcVTQTiQGRlc-04Z5Q",
+    "menuUrl": "https://www.ubereats.com/ca/store/3-brasseurs-crescent/TviyhcVTQTiQGRlc-04Z5Q",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "3 Brasseurs burger",
+        "cents": 2475,
+        "copy": [
+          "The brewpub’s signature burger.",
+          "Burger 3 Brasseurs · menu de 3 Brasseurs (Crescent)."
+        ],
+        "locator": "Uber Eats · Burger 3 Brasseurs",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/1c569ce2c67596b52338b9877b42b5c1/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/3-brasseurs-crescent/TviyhcVTQTiQGRlc-04Z5Q",
+          "credit": "3 Brasseurs (Crescent) · Uber Eats",
+          "caption": "3 Brasseurs burger"
+        }
+      },
+      {
+        "name": "House nachos",
+        "cents": 1695,
+        "copy": ["Nachos to share.", "Nachos 3 Brasseurs · menu de 3 Brasseurs (Crescent)."],
+        "locator": "Uber Eats · Nachos 3 Brasseurs",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/31d74ec93a79527094b273f1b38ad579/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/3-brasseurs-crescent/TviyhcVTQTiQGRlc-04Z5Q",
+          "credit": "3 Brasseurs (Crescent) · Uber Eats",
+          "caption": "House nachos"
+        }
+      },
+      {
+        "name": "Beer-battered fish and chips",
+        "cents": 2295,
+        "copy": [
+          "Fish in beer batter with fries.",
+          "Fish & Chips À La Bière · menu de 3 Brasseurs (Crescent)."
+        ],
+        "locator": "Uber Eats · Fish & Chips À La Bière",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/da2df6e57a214872c92b2001b8741d18/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/3-brasseurs-crescent/TviyhcVTQTiQGRlc-04Z5Q",
+          "credit": "3 Brasseurs (Crescent) · Uber Eats",
+          "caption": "Beer-battered fish and chips"
+        }
+      },
+      {
+        "name": "Beer fries",
+        "cents": 1295,
+        "copy": ["Beer-seasoned fries.", "Frites À La Bière · menu de 3 Brasseurs (Crescent)."],
+        "locator": "Uber Eats · Frites À La Bière",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/d73f4f860f834d76a5305d40dcafcd2e/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/3-brasseurs-crescent/TviyhcVTQTiQGRlc-04Z5Q",
+          "credit": "3 Brasseurs (Crescent) · Uber Eats",
+          "caption": "Beer fries"
+        }
+      },
+      {
+        "name": "Mini burger trio",
+        "cents": 1925,
+        "copy": [
+          "A trio of small burgers.",
+          "Trio de mini burgers · menu de 3 Brasseurs (Crescent)."
+        ],
+        "locator": "Uber Eats · Trio de mini burgers",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/103d871244e21c4c62eed03cb3e514df/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/3-brasseurs-crescent/TviyhcVTQTiQGRlc-04Z5Q",
+          "credit": "3 Brasseurs (Crescent) · Uber Eats",
+          "caption": "Mini burger trio"
+        }
+      },
+      {
+        "name": "Ribs",
+        "cents": 3545,
+        "copy": ["A serving of ribs.", "Côtes Levées · menu de 3 Brasseurs (Crescent)."],
+        "locator": "Uber Eats · Côtes Levées",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/0af307bda3c21de506eb3bb0d85cb9ec/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/3-brasseurs-crescent/TviyhcVTQTiQGRlc-04Z5Q",
+          "credit": "3 Brasseurs (Crescent) · Uber Eats",
+          "caption": "Ribs"
+        }
+      }
+    ]
+  },
+  {
+    "id": "poke-crescent",
+    "name": "Le Poke Station (Crescent)",
+    "address": "2153 Rue Crescent",
+    "cuisine": "Poke",
+    "geoLabel": "Mandy’s Salades Gourmandes M",
+    "position": "approximate",
+    "point": [-73.57789, 45.49839],
+    "geoSource": "https://www.openstreetmap.org/node/6703902090",
+    "locationUrl": "https://www.ubereats.com/ca/store/le-poke-station-crescent/K2fHA8zIT6uB023Co9k-LQ",
+    "menuUrl": "https://www.ubereats.com/ca/store/le-poke-station-crescent/K2fHA8zIT6uB023Co9k-LQ",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/91b24d6038ad630b404dfb3a243ef6f4/811141f8f192e16f7ae3ad5ab7d1de57.jpeg",
+      "source": "https://www.ubereats.com/ca/store/le-poke-station-crescent/K2fHA8zIT6uB023Co9k-LQ",
+      "credit": "Le Poke Station (Crescent) · Uber Eats",
+      "caption": "Le Poke Station (Crescent)"
+    },
+    "menu": [
+      {
+        "name": "Custom salmon bowl",
+        "cents": 2705,
+        "copy": [
+          "Build a salmon poké bowl.",
+          "Custom Saumon · menu de Le Poke Station (Crescent)."
+        ],
+        "locator": "Uber Eats · Custom Saumon"
+      },
+      {
+        "name": "Chef’s salmon bowl",
+        "cents": 2585,
+        "copy": [
+          "The kitchen’s salmon combination.",
+          "Chef Config. Saumon · menu de Le Poke Station (Crescent)."
+        ],
+        "locator": "Uber Eats · Chef Config. Saumon"
+      },
+      {
+        "name": "Custom katsu chicken",
+        "cents": 2585,
+        "copy": [
+          "Build a bowl with chicken katsu.",
+          "Custom Poulet Katsu · menu de Le Poke Station (Crescent)."
+        ],
+        "locator": "Uber Eats · Custom Poulet Katsu"
+      },
+      {
+        "name": "Chef’s katsu chicken",
+        "cents": 2460,
+        "copy": [
+          "The chef’s chicken katsu combination.",
+          "Chef Config. Poulet Katsu · menu de Le Poke Station (Crescent)."
+        ],
+        "locator": "Uber Eats · Chef Config. Poulet Katsu"
+      },
+      {
+        "name": "Custom tuna bowl",
+        "cents": 2705,
+        "copy": ["Build a bowl around tuna.", "Custom Thon · menu de Le Poke Station (Crescent)."],
+        "locator": "Uber Eats · Custom Thon"
+      }
+    ]
+  },
+  {
+    "id": "lola-rosa",
+    "name": "Lola Rosa (Place-des-Arts)",
+    "address": "276 Saint-Catherine St W",
+    "cuisine": "Vegetarian",
+    "geoLabel": "Place-des-Arts",
+    "position": "approximate",
+    "point": [-73.56832, 45.50803],
+    "geoSource": "https://www.openstreetmap.org/node/7052992092",
+    "locationUrl": "https://www.ubereats.com/ca/store/lola-rosa-place-des-arts/6caRVJJ6SSmhvFjCwqFWZw",
+    "menuUrl": "https://www.ubereats.com/ca/store/lola-rosa-place-des-arts/6caRVJJ6SSmhvFjCwqFWZw",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/b05800e8d04a216f5c226845040ea60c/f6deb0afc24fee6f4bd31a35e6bcbd47.jpeg",
+      "source": "https://www.ubereats.com/ca/store/lola-rosa-place-des-arts/6caRVJJ6SSmhvFjCwqFWZw",
+      "credit": "Lola Rosa (Place-des-Arts) · Uber Eats",
+      "caption": "Lola Rosa (Place-des-Arts)"
+    },
+    "menu": [
+      {
+        "name": "Braised tofu and vegetables",
+        "cents": 2300,
+        "copy": [
+          "Braised tofu with sautéed vegetables.",
+          "Tofu Braisé et Légumes Sautés · menu de Lola Rosa (Place-des-Arts)."
+        ],
+        "locator": "Uber Eats · Tofu Braisé et Légumes Sautés"
+      },
+      {
+        "name": "Burrito",
+        "cents": 2100,
+        "copy": [
+          "A burrito from the meatless menu.",
+          "Burrito · menu de Lola Rosa (Place-des-Arts)."
+        ],
+        "locator": "Uber Eats · Burrito"
+      },
+      {
+        "name": "Hempburger",
+        "cents": 2200,
+        "copy": ["A burger made with hemp.", "Hempburger · menu de Lola Rosa (Place-des-Arts)."],
+        "locator": "Uber Eats · Hempburger"
+      },
+      {
+        "name": "Lola’s nachos",
+        "cents": 1500,
+        "copy": ["The kitchen’s nachos.", "Nachos de Lola · menu de Lola Rosa (Place-des-Arts)."],
+        "locator": "Uber Eats · Nachos de Lola"
+      },
+      {
+        "name": "Caesar salad",
+        "cents": 1800,
+        "copy": ["Full-size Caesar salad.", "Salade César · menu de Lola Rosa (Place-des-Arts)."],
+        "locator": "Uber Eats · Salade César"
+      }
+    ]
+  },
+  {
+    "id": "omnivore-mackay",
+    "name": "Omnivore (Mackay)",
+    "address": "2153 Rue Mackay",
+    "cuisine": "Lebanese",
+    "geoLabel": "Drummond / de Maisonneuve",
+    "position": "approximate",
+    "point": [-73.57632, 45.49967],
+    "geoSource": "https://www.openstreetmap.org/node/13126772073",
+    "locationUrl": "https://www.ubereats.com/ca/store/omnivore-mackay/8G8RlyU3TsGAtdgBxxWlwg",
+    "menuUrl": "https://www.ubereats.com/ca/store/omnivore-mackay/8G8RlyU3TsGAtdgBxxWlwg",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/aea0134e0cd46da2bdd0002487f16a68/811141f8f192e16f7ae3ad5ab7d1de57.jpeg",
+      "source": "https://www.ubereats.com/ca/store/omnivore-mackay/8G8RlyU3TsGAtdgBxxWlwg",
+      "credit": "Omnivore (Mackay) · Uber Eats",
+      "caption": "Omnivore (Mackay)"
+    },
+    "menu": [
+      {
+        "name": "Djaj sandwich",
+        "cents": 1500,
+        "copy": ["A Lebanese chicken sandwich.", "Djaj Sandwich · menu de Omnivore (Mackay)."],
+        "locator": "Uber Eats · Djaj Sandwich"
+      },
+      {
+        "name": "Beirut sandwich",
+        "cents": 1350,
+        "copy": ["Beirut-style sandwich.", "Beirut Sandwich · menu de Omnivore (Mackay)."],
+        "locator": "Uber Eats · Beirut Sandwich"
+      },
+      {
+        "name": "Fattouche",
+        "cents": 1000,
+        "copy": ["Levantine bread salad.", "Fattouche · menu de Omnivore (Mackay)."],
+        "locator": "Uber Eats · Fattouche"
+      },
+      {
+        "name": "Herbivore",
+        "cents": 2150,
+        "copy": ["The Herbivore plate.", "Herbivore · menu de Omnivore (Mackay)."],
+        "locator": "Uber Eats · Herbivore"
+      },
+      {
+        "name": "Batata",
+        "cents": 850,
+        "copy": ["Lebanese-style potatoes.", "Batata · menu de Omnivore (Mackay)."],
+        "locator": "Uber Eats · Batata"
+      }
+    ]
+  },
+  {
+    "id": "trope",
+    "name": "Tropé Jus & Snackbar - Mackay",
+    "address": "1464 Mackay St.",
+    "cuisine": "Café",
+    "geoLabel": "Bei",
+    "position": "approximate",
+    "point": [-73.57843, 45.49639],
+    "geoSource": "https://www.openstreetmap.org/node/2439184626",
+    "locationUrl": "https://www.ubereats.com/ca/store/trope-jus-%2526-snackbar-mackay/0_X7YQHkRL-2v1hP9dgc0Q",
+    "menuUrl": "https://www.ubereats.com/ca/store/trope-jus-%2526-snackbar-mackay/0_X7YQHkRL-2v1hP9dgc0Q",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Breakfast sandwich",
+        "cents": 1300,
+        "copy": [
+          "Morning sandwich with boiled egg.",
+          "BREAKFAST SANDWICH · menu de Tropé Jus & Snackbar - Mackay."
+        ],
+        "locator": "Uber Eats · BREAKFAST SANDWICH",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/cd752368dd66d65a0ef5da3649870a76/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/trope-jus-%2526-snackbar-mackay/0_X7YQHkRL-2v1hP9dgc0Q",
+          "credit": "Tropé Jus & Snackbar - Mackay · Uber Eats",
+          "caption": "Breakfast sandwich"
+        }
+      },
+      {
+        "name": "Chicken club",
+        "cents": 1700,
+        "copy": [
+          "A club sandwich with chicken.",
+          "CHICKEN CLUB SANDWICH · menu de Tropé Jus & Snackbar - Mackay."
+        ],
+        "locator": "Uber Eats · CHICKEN CLUB SANDWICH",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/49ff5f713c8b3b37405760a65fffa2dc/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+          "source": "https://www.ubereats.com/ca/store/trope-jus-%2526-snackbar-mackay/0_X7YQHkRL-2v1hP9dgc0Q",
+          "credit": "Tropé Jus & Snackbar - Mackay · Uber Eats",
+          "caption": "Chicken club"
+        }
+      },
+      {
+        "name": "Chicken pesto",
+        "cents": 1800,
+        "copy": [
+          "Chicken paired with pesto.",
+          "Chicken Pesto · menu de Tropé Jus & Snackbar - Mackay."
+        ],
+        "locator": "Uber Eats · Chicken Pesto",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/fb5dd8174cca718febcf7b3cc5797f99/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+          "source": "https://www.ubereats.com/ca/store/trope-jus-%2526-snackbar-mackay/0_X7YQHkRL-2v1hP9dgc0Q",
+          "credit": "Tropé Jus & Snackbar - Mackay · Uber Eats",
+          "caption": "Chicken pesto"
+        }
+      },
+      {
+        "name": "Muscle Up smoothie",
+        "cents": 1450,
+        "copy": [
+          "The Muscle Up blended drink.",
+          "Muscle Up smoothie · menu de Tropé Jus & Snackbar - Mackay."
+        ],
+        "locator": "Uber Eats · Muscle Up smoothie",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/6b3a8670794409091e9649f28631ab56/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+          "source": "https://www.ubereats.com/ca/store/trope-jus-%2526-snackbar-mackay/0_X7YQHkRL-2v1hP9dgc0Q",
+          "credit": "Tropé Jus & Snackbar - Mackay · Uber Eats",
+          "caption": "Muscle Up smoothie"
+        }
+      },
+      {
+        "name": "Iced shaken espresso",
+        "cents": 800,
+        "copy": [
+          "Shaken espresso served over ice.",
+          "ICED SHAKEN ESPRESSO · menu de Tropé Jus & Snackbar - Mackay."
+        ],
+        "locator": "Uber Eats · ICED SHAKEN ESPRESSO",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/63f9236f689d43eafd65374c4546fa04/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/trope-jus-%2526-snackbar-mackay/0_X7YQHkRL-2v1hP9dgc0Q",
+          "credit": "Tropé Jus & Snackbar - Mackay · Uber Eats",
+          "caption": "Iced shaken espresso"
+        }
+      },
+      {
+        "name": "Apple crumble matcha",
+        "cents": 900,
+        "copy": [
+          "Matcha with apple crumble.",
+          "APPLE CRUMBLE MATCHA · menu de Tropé Jus & Snackbar - Mackay."
+        ],
+        "locator": "Uber Eats · APPLE CRUMBLE MATCHA",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/c35b8fe2192ab5283d803abd70192219/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+          "source": "https://www.ubereats.com/ca/store/trope-jus-%2526-snackbar-mackay/0_X7YQHkRL-2v1hP9dgc0Q",
+          "credit": "Tropé Jus & Snackbar - Mackay · Uber Eats",
+          "caption": "Apple crumble matcha"
+        }
+      }
+    ]
+  },
+  {
+    "id": "b12-burger",
+    "name": "B12 Burger",
+    "address": "1826 Rue Sainte-Catherine O",
+    "cuisine": "Burgers",
+    "geoLabel": "Ste-Catherine / St-Mathieu",
+    "position": "approximate",
+    "point": [-73.57908, 45.4939],
+    "geoSource": "https://www.openstreetmap.org/node/11179539620",
+    "locationUrl": "https://www.ubereats.com/ca/store/b12-burger-st-catherine/1uPHQWJ2WjmWeHnBZuQmpA",
+    "menuUrl": "https://www.ubereats.com/ca/store/b12-burger-st-catherine/1uPHQWJ2WjmWeHnBZuQmpA",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/d0b70759d99f99036fcb8cfda0963576/19ec62ba51fde35ba0aff5b84321c5af.jpeg",
+      "source": "https://www.ubereats.com/ca/store/b12-burger-st-catherine/1uPHQWJ2WjmWeHnBZuQmpA",
+      "credit": "B12 Burger · Uber Eats",
+      "caption": "B12 Burger"
+    },
+    "menu": [
+      {
+        "name": "Classic hot dog trio",
+        "cents": 1799,
+        "copy": ["Hot dog combo meal.", "TRIO HOTDOG CLASSIC · menu de B12 Burger."],
+        "locator": "Uber Eats · TRIO HOTDOG CLASSIC"
+      },
+      {
+        "name": "Classic burger trio",
+        "cents": 3199,
+        "copy": ["The classic burger combo.", "#1 TRIO BURGER CLASSIQUE · menu de B12 Burger."],
+        "locator": "Uber Eats · #1 TRIO BURGER CLASSIQUE"
+      },
+      {
+        "name": "Nachos",
+        "cents": 1399,
+        "copy": ["A serving of nachos.", "NACHOS · menu de B12 Burger."],
+        "locator": "Uber Eats · NACHOS"
+      },
+      {
+        "name": "House chips",
+        "cents": 699,
+        "copy": ["House-made potato chips.", "CHIPS MAISON · menu de B12 Burger."],
+        "locator": "Uber Eats · CHIPS MAISON"
+      },
+      {
+        "name": "Curly fries",
+        "cents": 1199,
+        "copy": ["Spiral-cut fries.", "CURLY FRIES · menu de B12 Burger."],
+        "locator": "Uber Eats · CURLY FRIES"
+      }
+    ]
+  },
+  {
+    "id": "reubens",
+    "name": "Reuben’s Deli & Steakhouse",
+    "address": "1116 Rue Sainte-Catherine Ouest",
+    "cuisine": "Deli",
+    "geoLabel": "Reuben’s Deli & Steaks",
+    "position": "restaurant",
+    "point": [-73.57304, 45.49965],
+    "geoSource": "https://www.openstreetmap.org/node/2693806148",
+    "locationUrl": "https://www.ubereats.com/ca/store/reubens-deli-%26-steakhouse/SMq39R-GRrOjS3xoXs6O9Q",
+    "menuUrl": "https://www.ubereats.com/ca/store/reubens-deli-%26-steakhouse/SMq39R-GRrOjS3xoXs6O9Q",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Famous Super Sandwich",
+        "cents": 3100,
+        "copy": [
+          "The deli’s signature sandwich.",
+          "Fameux super sandwich · menu de Reuben’s Deli & Steakhouse."
+        ],
+        "locator": "Uber Eats · Fameux super sandwich",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/40168edc6a81f5fe5594ff623adc3ff4/3093d07d5a810674a6d7adf26679874b.jpeg",
+          "source": "https://www.ubereats.com/ca/store/reubens-deli-%26-steakhouse/SMq39R-GRrOjS3xoXs6O9Q",
+          "credit": "Reuben’s Deli & Steakhouse · Uber Eats",
+          "caption": "Famous Super Sandwich"
+        }
+      },
+      {
+        "name": "Smoked meat sliders",
+        "cents": 3300,
+        "copy": [
+          "Small sandwiches filled with smoked meat.",
+          "MTL · menu de Reuben’s Deli & Steakhouse."
+        ],
+        "locator": "Uber Eats · MTL",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/be7684ea8e1933edc0dbd9cc308f745e/a19bb09692310dfd41e49a96c424b3a6.jpeg",
+          "source": "https://www.ubereats.com/ca/store/reubens-deli-%26-steakhouse/SMq39R-GRrOjS3xoXs6O9Q",
+          "credit": "Reuben’s Deli & Steakhouse · Uber Eats",
+          "caption": "Smoked meat sliders"
+        }
+      },
+      {
+        "name": "French dip",
+        "cents": 3000,
+        "copy": [
+          "A sandwich served with dipping jus.",
+          "Trempette française · menu de Reuben’s Deli & Steakhouse."
+        ],
+        "locator": "Uber Eats · Trempette française",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/97f5555fc92195c881ca2e513d758202/f47cec1eac1d3b43eccf2318d065819a.jpeg",
+          "source": "https://www.ubereats.com/ca/store/reubens-deli-%26-steakhouse/SMq39R-GRrOjS3xoXs6O9Q",
+          "credit": "Reuben’s Deli & Steakhouse · Uber Eats",
+          "caption": "French dip"
+        }
+      },
+      {
+        "name": "Herb chicken",
+        "cents": 3000,
+        "copy": [
+          "Herb-marinated chicken.",
+          "Poulet Mariné Aux Herbes · menu de Reuben’s Deli & Steakhouse."
+        ],
+        "locator": "Uber Eats · Poulet Mariné Aux Herbes",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/05ce84d77bc622bb7f8e8a0084bea728/a19bb09692310dfd41e49a96c424b3a6.jpeg",
+          "source": "https://www.ubereats.com/ca/store/reubens-deli-%26-steakhouse/SMq39R-GRrOjS3xoXs6O9Q",
+          "credit": "Reuben’s Deli & Steakhouse · Uber Eats",
+          "caption": "Herb chicken"
+        }
+      },
+      {
+        "name": "Reuben’s spaghetti",
+        "cents": 2850,
+        "copy": [
+          "Deli-style spaghetti.",
+          "Spaghetti Reubens · menu de Reuben’s Deli & Steakhouse."
+        ],
+        "locator": "Uber Eats · Spaghetti Reubens",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/fd05f68255682260e94e6033e53e38cd/f47cec1eac1d3b43eccf2318d065819a.jpeg",
+          "source": "https://www.ubereats.com/ca/store/reubens-deli-%26-steakhouse/SMq39R-GRrOjS3xoXs6O9Q",
+          "credit": "Reuben’s Deli & Steakhouse · Uber Eats",
+          "caption": "Reuben’s spaghetti"
+        }
+      },
+      {
+        "name": "Ribeye",
+        "cents": 7000,
+        "copy": ["A ribeye steak.", "Ribeye · menu de Reuben’s Deli & Steakhouse."],
+        "locator": "Uber Eats · Ribeye",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/63c14d895f4e1874ad5884af533335c1/a19bb09692310dfd41e49a96c424b3a6.jpeg",
+          "source": "https://www.ubereats.com/ca/store/reubens-deli-%26-steakhouse/SMq39R-GRrOjS3xoXs6O9Q",
+          "credit": "Reuben’s Deli & Steakhouse · Uber Eats",
+          "caption": "Ribeye"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mon-nan",
+    "name": "Mon Nan",
+    "address": "43 Rue De La Gauchetiere E",
+    "cuisine": "Chinese",
+    "geoLabel": "Restaurant Mon Nan",
+    "position": "restaurant",
+    "point": [-73.55975, 45.50854],
+    "geoSource": "https://www.openstreetmap.org/node/2329868501",
+    "locationUrl": "https://www.ubereats.com/ca/store/mon-nan/8fF0hzdHTzGU9HvnPNEhZw",
+    "menuUrl": "https://www.ubereats.com/ca/store/mon-nan/8fF0hzdHTzGU9HvnPNEhZw",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Beef brisket rice noodles",
+        "cents": 2375,
+        "copy": [
+          "Flat rice noodles with stewed beef brisket.",
+          "Beef Brisket Stew Stir Fry Flat Rice Noodle · menu de Mon Nan."
+        ],
+        "locator": "Uber Eats · Beef Brisket Stew Stir Fry Flat Rice Noodle",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/80809d363b6fcf15203679f157a0b301/3093d07d5a810674a6d7adf26679874b.jpeg",
+          "source": "https://www.ubereats.com/ca/store/mon-nan/8fF0hzdHTzGU9HvnPNEhZw",
+          "credit": "Mon Nan · Uber Eats",
+          "caption": "Beef brisket rice noodles"
+        }
+      },
+      {
+        "name": "Fried pork roll",
+        "cents": 380,
+        "copy": ["One fried spring roll with pork.", "Pork Fried Spring Rolls · menu de Mon Nan."],
+        "locator": "Uber Eats · Pork Fried Spring Rolls"
+      },
+      {
+        "name": "Vegetarian spring roll",
+        "cents": 270,
+        "copy": ["One vegetable spring roll.", "Vegetarian Fried Spring Rolls · menu de Mon Nan."],
+        "diet": "vegetarian",
+        "locator": "Uber Eats · Vegetarian Fried Spring Rolls"
+      },
+      {
+        "name": "Pan-fried pork dumplings",
+        "cents": 1615,
+        "copy": ["Pan-fried dumplings with pork.", "Pan-Fried Pork Dumplings · menu de Mon Nan."],
+        "locator": "Uber Eats · Pan-Fried Pork Dumplings"
+      },
+      {
+        "name": "Vegetarian dumplings",
+        "cents": 1725,
+        "copy": [
+          "Mixed vegetables wrapped in dumpling dough.",
+          "Vegetarian Dumplings · menu de Mon Nan."
+        ],
+        "diet": "vegetarian",
+        "locator": "Uber Eats · Vegetarian Dumplings"
+      }
+    ]
+  },
+  {
+    "id": "dobe-andy",
+    "name": "Restaurant Dobe and Andy",
+    "address": "1071 Rue St-Urbain",
+    "cuisine": "Chinese",
+    "geoLabel": "St-Urbain / de la Gauchetière",
+    "position": "approximate",
+    "point": [-73.5614, 45.50708],
+    "geoSource": "https://www.openstreetmap.org/node/11817492406",
+    "locationUrl": "https://www.ubereats.com/ca/store/restaurant-dobe-and-andy/W9vQVAgpQjSq7KTPoOgWZg",
+    "menuUrl": "https://www.ubereats.com/ca/store/restaurant-dobe-and-andy/W9vQVAgpQjSq7KTPoOgWZg",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/365f4a477f42723d71294e1e62155a88/f6deb0afc24fee6f4bd31a35e6bcbd47.jpeg",
+      "source": "https://www.ubereats.com/ca/store/restaurant-dobe-and-andy/W9vQVAgpQjSq7KTPoOgWZg",
+      "credit": "Restaurant Dobe and Andy · Uber Eats",
+      "caption": "Restaurant Dobe and Andy"
+    },
+    "menu": [
+      {
+        "name": "Two-meat barbecue",
+        "cents": 1900,
+        "copy": [
+          "Choose two barbecue meats.",
+          "Barbecue de deux viandes · menu de Restaurant Dobe and Andy."
+        ],
+        "locator": "Uber Eats · Barbecue de deux viandes"
+      },
+      {
+        "name": "Guilin noodles",
+        "cents": 2000,
+        "copy": ["Guilin-style noodles.", "Nouilles de Guilin · menu de Restaurant Dobe and Andy."],
+        "locator": "Uber Eats · Nouilles de Guilin"
+      },
+      {
+        "name": "Mapo tofu on rice",
+        "cents": 2000,
+        "copy": [
+          "Sichuan-style tofu over rice.",
+          "Mapo tofu sur riz · menu de Restaurant Dobe and Andy."
+        ],
+        "locator": "Uber Eats · Mapo tofu sur riz"
+      },
+      {
+        "name": "Cantonese chow mein",
+        "cents": 2000,
+        "copy": [
+          "Cantonese fried noodles.",
+          "Chowmein à la cantonaise · menu de Restaurant Dobe and Andy."
+        ],
+        "locator": "Uber Eats · Chowmein à la cantonaise"
+      },
+      {
+        "name": "Chicken fried rice",
+        "cents": 2000,
+        "copy": [
+          "Chicken with wok-fried rice.",
+          "Riz frit au poulet · menu de Restaurant Dobe and Andy."
+        ],
+        "locator": "Uber Eats · Riz frit au poulet"
+      }
+    ]
+  },
+  {
+    "id": "capital-tacos",
+    "name": "La Capital Tacos",
+    "address": "1096 Boul St-Laurent",
+    "cuisine": "Mexican",
+    "geoLabel": "North Chinatown Gate",
+    "position": "approximate",
+    "point": [-73.55972, 45.50845],
+    "geoSource": "https://www.openstreetmap.org/way/632315311",
+    "locationUrl": "https://www.ubereats.com/ca/store/la-capital-tacos/cyUwQhe3RrOkPH-l7qXxnA",
+    "menuUrl": "https://www.ubereats.com/ca/store/la-capital-tacos/cyUwQhe3RrOkPH-l7qXxnA",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Quesadilla Gringa",
+        "cents": 1170,
+        "copy": ["A gringa-style quesadilla.", "Quesadilla Gringa · menu de La Capital Tacos."],
+        "locator": "Uber Eats · Quesadilla Gringa",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/21ca7380525ac57ca21e169925f93c2e/a19bb09692310dfd41e49a96c424b3a6.jpeg",
+          "source": "https://www.ubereats.com/ca/store/la-capital-tacos/cyUwQhe3RrOkPH-l7qXxnA",
+          "credit": "La Capital Tacos · Uber Eats",
+          "caption": "Quesadilla Gringa"
+        }
+      },
+      {
+        "name": "Birria tacos",
+        "cents": 2340,
+        "copy": ["Tacos with braised meat.", "Taco Birria · menu de La Capital Tacos."],
+        "locator": "Uber Eats · Taco Birria",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/763680a19ff59e95c58bb0d5a0ba4559/5954bcb006b10dbfd0bc160f6370faf3.jpeg",
+          "source": "https://www.ubereats.com/ca/store/la-capital-tacos/cyUwQhe3RrOkPH-l7qXxnA",
+          "credit": "La Capital Tacos · Uber Eats",
+          "caption": "Birria tacos"
+        }
+      },
+      {
+        "name": "Tacos al pastor",
+        "cents": 1950,
+        "copy": ["Pastor-style tacos.", "Taco Al Pastor · menu de La Capital Tacos."],
+        "locator": "Uber Eats · Taco Al Pastor",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/6c6ac564a5a6536855ad871f6b70f299/a19bb09692310dfd41e49a96c424b3a6.jpeg",
+          "source": "https://www.ubereats.com/ca/store/la-capital-tacos/cyUwQhe3RrOkPH-l7qXxnA",
+          "credit": "La Capital Tacos · Uber Eats",
+          "caption": "Tacos al pastor"
+        }
+      },
+      {
+        "name": "Carnitas tacos",
+        "cents": 1920,
+        "copy": ["Slow-cooked pork tacos.", "Taco Carnitas · menu de La Capital Tacos."],
+        "locator": "Uber Eats · Taco Carnitas",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/2276ca6db0ab7c34c49d4fb087cf2b4d/5954bcb006b10dbfd0bc160f6370faf3.jpeg",
+          "source": "https://www.ubereats.com/ca/store/la-capital-tacos/cyUwQhe3RrOkPH-l7qXxnA",
+          "credit": "La Capital Tacos · Uber Eats",
+          "caption": "Carnitas tacos"
+        }
+      },
+      {
+        "name": "Quesabirria",
+        "cents": 1430,
+        "copy": ["Birria with melted cheese.", "Quesabirria · menu de La Capital Tacos."],
+        "locator": "Uber Eats · Quesabirria",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/a34bc8207605a59481761c14fb0cda4d/5954bcb006b10dbfd0bc160f6370faf3.jpeg",
+          "source": "https://www.ubereats.com/ca/store/la-capital-tacos/cyUwQhe3RrOkPH-l7qXxnA",
+          "credit": "La Capital Tacos · Uber Eats",
+          "caption": "Quesabirria"
+        }
+      },
+      {
+        "name": "Guacamole",
+        "cents": 1430,
+        "copy": ["A medium portion of avocado dip.", "Guacamole Moyen · menu de La Capital Tacos."],
+        "locator": "Uber Eats · Guacamole Moyen",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/1cd228dea8b52f54c22fd6868f39eb79/5954bcb006b10dbfd0bc160f6370faf3.jpeg",
+          "source": "https://www.ubereats.com/ca/store/la-capital-tacos/cyUwQhe3RrOkPH-l7qXxnA",
+          "credit": "La Capital Tacos · Uber Eats",
+          "caption": "Guacamole"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sammi",
+    "name": "Sammi & Soupe Dumpling",
+    "address": "1909 Rue Sainte-Catherine O",
+    "cuisine": "Dumplings",
+    "geoLabel": "Ste-Catherine / St-Mathieu",
+    "position": "approximate",
+    "point": [-73.57908, 45.4939],
+    "geoSource": "https://www.openstreetmap.org/node/11179539620",
+    "locationUrl": "https://www.ubereats.com/ca/store/sammi-%26-soupe-dumpling-1909-rue-ste-catherine-o/91thXo3HTPqB1GSJZFoe8A",
+    "menuUrl": "https://www.ubereats.com/ca/store/sammi-%26-soupe-dumpling-1909-rue-ste-catherine-o/91thXo3HTPqB1GSJZFoe8A",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Shrimp and coriander dumplings",
+        "cents": 1899,
+        "copy": [
+          "Dumplings with shrimp and fresh coriander.",
+          "Shrimp & Coriander Dumpling · menu de Sammi & Soupe Dumpling."
+        ],
+        "locator": "Uber Eats · Shrimp & Coriander Dumpling",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/d00b0a007bad14e1e5ccf0e4ef59b171/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sammi-%26-soupe-dumpling-1909-rue-ste-catherine-o/91thXo3HTPqB1GSJZFoe8A",
+          "credit": "Sammi & Soupe Dumpling · Uber Eats",
+          "caption": "Shrimp and coriander dumplings"
+        }
+      },
+      {
+        "name": "Pork and chive dumplings",
+        "cents": 1599,
+        "copy": [
+          "Pork dumplings with chives.",
+          "Juicy Pork & Chive Dumpling · menu de Sammi & Soupe Dumpling."
+        ],
+        "locator": "Uber Eats · Juicy Pork & Chive Dumpling",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/8d67910ef17c4697adb5c7ea0df7a287/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sammi-%26-soupe-dumpling-1909-rue-ste-catherine-o/91thXo3HTPqB1GSJZFoe8A",
+          "credit": "Sammi & Soupe Dumpling · Uber Eats",
+          "caption": "Pork and chive dumplings"
+        }
+      },
+      {
+        "name": "Lamb and coriander dumplings",
+        "cents": 1799,
+        "copy": [
+          "Lamb and coriander in dumpling wrappers.",
+          "Juicy Lamb & Coriander Dumpling · menu de Sammi & Soupe Dumpling."
+        ],
+        "locator": "Uber Eats · Juicy Lamb & Coriander Dumpling",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/4197011ed2972ca9184d825d8cf9107b/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sammi-%26-soupe-dumpling-1909-rue-ste-catherine-o/91thXo3HTPqB1GSJZFoe8A",
+          "credit": "Sammi & Soupe Dumpling · Uber Eats",
+          "caption": "Lamb and coriander dumplings"
+        }
+      },
+      {
+        "name": "Hot and sour cucumber",
+        "cents": 899,
+        "copy": [
+          "A spicy, tangy cucumber side.",
+          "Hot and Sour Cucumber · menu de Sammi & Soupe Dumpling."
+        ],
+        "locator": "Uber Eats · Hot and Sour Cucumber",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/0b7cf9e509e9791fb6f2bece80799fc7/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sammi-%26-soupe-dumpling-1909-rue-ste-catherine-o/91thXo3HTPqB1GSJZFoe8A",
+          "credit": "Sammi & Soupe Dumpling · Uber Eats",
+          "caption": "Hot and sour cucumber"
+        }
+      },
+      {
+        "name": "Pork and coriander dumplings",
+        "cents": 1599,
+        "copy": [
+          "Pork dumplings with coriander.",
+          "Juicy Pork & Coriander Dumpling · menu de Sammi & Soupe Dumpling."
+        ],
+        "locator": "Uber Eats · Juicy Pork & Coriander Dumpling",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/d7317355162bcd22281d5beb04d5433a/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sammi-%26-soupe-dumpling-1909-rue-ste-catherine-o/91thXo3HTPqB1GSJZFoe8A",
+          "credit": "Sammi & Soupe Dumpling · Uber Eats",
+          "caption": "Pork and coriander dumplings"
+        }
+      },
+      {
+        "name": "Peanut butter dumplings",
+        "cents": 899,
+        "copy": [
+          "Dumplings in peanut sauce.",
+          "Peanut Butter Dumplings · menu de Sammi & Soupe Dumpling."
+        ],
+        "locator": "Uber Eats · Peanut Butter Dumplings",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/885a2ea2d244b1d6b24b319f8a5b5258/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sammi-%26-soupe-dumpling-1909-rue-ste-catherine-o/91thXo3HTPqB1GSJZFoe8A",
+          "credit": "Sammi & Soupe Dumpling · Uber Eats",
+          "caption": "Peanut butter dumplings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "otto-yakitori",
+    "name": "Otto Yakitori Izakaya",
+    "address": "1441 Rue Saint-Mathieu",
+    "cuisine": "Japanese",
+    "geoLabel": "Ste-Catherine / St-Mathieu",
+    "position": "approximate",
+    "point": [-73.57908, 45.4939],
+    "geoSource": "https://www.openstreetmap.org/node/11179539620",
+    "locationUrl": "https://www.ubereats.com/ca/store/otto-yakitori-izakaya/KVV18n9mSMSje2M1R8JksQ",
+    "menuUrl": "https://www.ubereats.com/ca/store/otto-yakitori-izakaya/KVV18n9mSMSje2M1R8JksQ",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/48ea7f8a986233ffcaa54a86098d23e6/f6deb0afc24fee6f4bd31a35e6bcbd47.jpeg",
+      "source": "https://www.ubereats.com/ca/store/otto-yakitori-izakaya/KVV18n9mSMSje2M1R8JksQ",
+      "credit": "Otto Yakitori Izakaya · Uber Eats",
+      "caption": "Otto Yakitori Izakaya"
+    },
+    "menu": [
+      {
+        "name": "Onigiri pair",
+        "cents": 600,
+        "copy": ["Two Japanese rice balls.", "Onigiri · menu de Otto Yakitori Izakaya."],
+        "locator": "Uber Eats · Onigiri"
+      },
+      {
+        "name": "Fried Brussels sprouts",
+        "cents": 800,
+        "copy": [
+          "Fried Brussels sprouts.",
+          "Choux de Bruxelles Frits · menu de Otto Yakitori Izakaya."
+        ],
+        "locator": "Uber Eats · Choux de Bruxelles Frits"
+      },
+      {
+        "name": "Pork belly skewers",
+        "cents": 1200,
+        "copy": ["Octopus with wasabi.", "Butabara · menu de Otto Yakitori Izakaya."],
+        "locator": "Uber Eats · Butabara"
+      },
+      {
+        "name": "Takowasabi",
+        "cents": 600,
+        "copy": ["Steamed soybeans.", "Takowasabi · menu de Otto Yakitori Izakaya."],
+        "locator": "Uber Eats · Takowasabi"
+      },
+      {
+        "name": "Edamame",
+        "cents": 600,
+        "copy": ["Three pork belly skewers.", "Edamame · menu de Otto Yakitori Izakaya."],
+        "locator": "Uber Eats · Edamame"
+      }
+    ]
+  },
+  {
+    "id": "ganadara",
+    "name": "GANADARA (Mackay)",
+    "address": "1417 Rue Mackay",
+    "cuisine": "Korean",
+    "geoLabel": "Bei",
+    "position": "approximate",
+    "point": [-73.57843, 45.49639],
+    "geoSource": "https://www.openstreetmap.org/node/2439184626",
+    "locationUrl": "https://www.ubereats.com/ca/store/ganadara-mackay/M5sRzGMaUaqvldM3fPIVFA",
+    "menuUrl": "https://www.ubereats.com/ca/store/ganadara-mackay/M5sRzGMaUaqvldM3fPIVFA",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/fdaad6e0b4837fec06eb63fbaef06fcc/ec1689ae3a25695f1b8e25c59bec5034.webp",
+      "source": "https://www.ubereats.com/ca/store/ganadara-mackay/M5sRzGMaUaqvldM3fPIVFA",
+      "credit": "GANADARA (Mackay) · Uber Eats",
+      "caption": "GANADARA (Mackay)"
+    },
+    "menu": [
+      {
+        "name": "Bulgogi ramyun",
+        "cents": 1750,
+        "copy": ["Korean noodles with bulgogi.", "Ramyun au Bulgogi · menu de GANADARA (Mackay)."],
+        "locator": "Uber Eats · Ramyun au Bulgogi"
+      },
+      {
+        "name": "Rosé tteokbokki with sausage",
+        "cents": 1550,
+        "copy": [
+          "Rice cakes in rosé sauce with sausage.",
+          "Rosé Tteokbokki avec Saucisse · menu de GANADARA (Mackay)."
+        ],
+        "locator": "Uber Eats · Rosé Tteokbokki avec Saucisse"
+      },
+      {
+        "name": "Bibimbap",
+        "cents": 1700,
+        "copy": ["A mixed Korean rice bowl.", "Bibimbab · menu de GANADARA (Mackay)."],
+        "locator": "Uber Eats · Bibimbab"
+      },
+      {
+        "name": "Tonkatsu",
+        "cents": 1750,
+        "copy": ["Breaded pork cutlet.", "Tonkatsu · menu de GANADARA (Mackay)."],
+        "locator": "Uber Eats · Tonkatsu"
+      },
+      {
+        "name": "Dak balls",
+        "cents": 1190,
+        "copy": ["Korean chicken bites.", "Dak Balls · menu de GANADARA (Mackay)."],
+        "locator": "Uber Eats · Dak Balls"
+      }
+    ]
+  },
+  {
+    "id": "chimaek",
+    "name": "Chimaek Gana",
+    "address": "2080 St Mathieu St",
+    "cuisine": "Korean",
+    "geoLabel": "Ste-Catherine / St-Mathieu",
+    "position": "approximate",
+    "point": [-73.57908, 45.4939],
+    "geoSource": "https://www.openstreetmap.org/node/11179539620",
+    "locationUrl": "https://www.ubereats.com/ca/store/chimaek-gana/frEE9CkAVZm2yqPTEcTbDw",
+    "menuUrl": "https://www.ubereats.com/ca/store/chimaek-gana/frEE9CkAVZm2yqPTEcTbDw",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/b5b20895ad570ee7371db61adfa2b891/8b3912aeb4ddaf35be933b04d2d337ad.webp",
+      "source": "https://www.ubereats.com/ca/store/chimaek-gana/frEE9CkAVZm2yqPTEcTbDw",
+      "credit": "Chimaek Gana · Uber Eats",
+      "caption": "Chimaek Gana"
+    },
+    "menu": [
+      {
+        "name": "Honey butter chicken",
+        "cents": 3300,
+        "copy": ["Chicken with honey butter.", "Honey butter chicken · menu de Chimaek Gana."],
+        "locator": "Uber Eats · Honey butter chicken"
+      },
+      {
+        "name": "Supreme chicken",
+        "cents": 3300,
+        "copy": ["Supreme-style Korean chicken.", "Supreme chicken · menu de Chimaek Gana."],
+        "locator": "Uber Eats · Supreme chicken"
+      },
+      {
+        "name": "Angel onion chicken",
+        "cents": 3600,
+        "copy": ["Chicken topped with onion.", "Angel onion chicken · menu de Chimaek Gana."],
+        "locator": "Uber Eats · Angel onion chicken"
+      },
+      {
+        "name": "Soy chicken",
+        "cents": 3300,
+        "copy": ["Soy-seasoned chicken.", "Soy chicken · menu de Chimaek Gana."],
+        "locator": "Uber Eats · Soy chicken"
+      },
+      {
+        "name": "French fries",
+        "cents": 1200,
+        "copy": ["A side of fries.", "French fries · menu de Chimaek Gana."],
+        "locator": "Uber Eats · French fries"
+      }
+    ]
+  },
+  {
+    "id": "aunja",
+    "name": "Cafe Aunja",
+    "address": "1448 Rue Sherbrooke Ouest",
+    "cuisine": "Persian",
+    "geoLabel": "Cafe Aunja",
+    "position": "restaurant",
+    "point": [-73.58031, 45.49779],
+    "geoSource": "https://www.openstreetmap.org/node/3142727651",
+    "locationUrl": "https://www.ubereats.com/ca/store/cafe-aunja-montreal/9uFE6AIzTgStLgmtRHPDDg",
+    "menuUrl": "https://www.ubereats.com/ca/store/cafe-aunja-montreal/9uFE6AIzTgStLgmtRHPDDg",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/fc14db6c27f8c40d099eda6847f88fcb/f6deb0afc24fee6f4bd31a35e6bcbd47.jpeg",
+      "source": "https://www.ubereats.com/ca/store/cafe-aunja-montreal/9uFE6AIzTgStLgmtRHPDDg",
+      "credit": "Cafe Aunja · Uber Eats",
+      "caption": "Cafe Aunja"
+    },
+    "menu": [
+      {
+        "name": "Chicken koukou",
+        "cents": 2230,
+        "copy": ["Persian egg dish with chicken.", "Koukou au Poulet · menu de Cafe Aunja."],
+        "locator": "Uber Eats · Koukou au Poulet"
+      },
+      {
+        "name": "Potato koukou",
+        "cents": 2010,
+        "copy": [
+          "Potato-based Persian egg dish.",
+          "Koukou de pommes de terre · menu de Cafe Aunja."
+        ],
+        "locator": "Uber Eats · Koukou de pommes de terre"
+      },
+      {
+        "name": "Spinach koukou",
+        "cents": 2035,
+        "copy": [
+          "Spinach folded into a Persian egg dish.",
+          "Koukou aux épinards · menu de Cafe Aunja."
+        ],
+        "locator": "Uber Eats · Koukou aux épinards"
+      },
+      {
+        "name": "Falafel sandwich",
+        "cents": 2085,
+        "copy": ["A sandwich filled with falafel.", "Sandwich aux falafels · menu de Cafe Aunja."],
+        "locator": "Uber Eats · Sandwich aux falafels"
+      },
+      {
+        "name": "Bean koukou",
+        "cents": 2035,
+        "copy": ["Bean-based Persian egg dish.", "Koukou aux fèves · menu de Cafe Aunja."],
+        "locator": "Uber Eats · Koukou aux fèves"
+      }
+    ]
+  },
+  {
+    "id": "taj-stanley",
+    "name": "Le Taj Restaurant",
+    "address": "2077 Rue Stanley",
+    "cuisine": "Indian",
+    "geoLabel": "Métro Peel (de Maisonneuve / Sta",
+    "position": "approximate",
+    "point": [-73.57516, 45.50027],
+    "geoSource": "https://www.openstreetmap.org/node/11179533580",
+    "locationUrl": "https://www.ubereats.com/ca/store/le-taj-restaurant/PTlJ9_SiTNmhzmYmOqO9Nw",
+    "menuUrl": "https://www.ubereats.com/ca/store/le-taj-restaurant/PTlJ9_SiTNmhzmYmOqO9Nw",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Tandoori chicken",
+        "cents": 2500,
+        "copy": ["Tandoori-style chicken.", "Poulet Tandouri · menu de Le Taj Restaurant."],
+        "locator": "Uber Eats · Poulet Tandouri",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/9234908ff05ce5a267dcfa7992055626/3093d07d5a810674a6d7adf26679874b.jpeg",
+          "source": "https://www.ubereats.com/ca/store/le-taj-restaurant/PTlJ9_SiTNmhzmYmOqO9Nw",
+          "credit": "Le Taj Restaurant · Uber Eats",
+          "caption": "Tandoori chicken"
+        }
+      },
+      {
+        "name": "Bhindi masala",
+        "cents": 1900,
+        "copy": ["Okra cooked with spices.", "Bhindi Masala · menu de Le Taj Restaurant."],
+        "locator": "Uber Eats · Bhindi Masala",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/624203f8c229b96867b1b1a81b8337ee/3093d07d5a810674a6d7adf26679874b.jpeg",
+          "source": "https://www.ubereats.com/ca/store/le-taj-restaurant/PTlJ9_SiTNmhzmYmOqO9Nw",
+          "credit": "Le Taj Restaurant · Uber Eats",
+          "caption": "Bhindi masala"
+        }
+      },
+      {
+        "name": "Chana masala",
+        "cents": 1800,
+        "copy": ["A chickpea curry.", "Channa Masala · menu de Le Taj Restaurant."],
+        "locator": "Uber Eats · Channa Masala",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/fab9553be5666e5ce7d7f629f8c20326/f47cec1eac1d3b43eccf2318d065819a.jpeg",
+          "source": "https://www.ubereats.com/ca/store/le-taj-restaurant/PTlJ9_SiTNmhzmYmOqO9Nw",
+          "credit": "Le Taj Restaurant · Uber Eats",
+          "caption": "Chana masala"
+        }
+      },
+      {
+        "name": "Biryani",
+        "cents": 2400,
+        "copy": ["A fragrant spiced rice dish.", "Biryani · menu de Le Taj Restaurant."],
+        "locator": "Uber Eats · Biryani",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/190c0ab583db07742595ed746f4d2097/f47cec1eac1d3b43eccf2318d065819a.jpeg",
+          "source": "https://www.ubereats.com/ca/store/le-taj-restaurant/PTlJ9_SiTNmhzmYmOqO9Nw",
+          "credit": "Le Taj Restaurant · Uber Eats",
+          "caption": "Biryani"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sakura",
+    "name": "Sakura",
+    "address": "1216 Rue Stanley",
+    "cuisine": "Japanese",
+    "geoLabel": "René-Lévesque / Stanley",
+    "position": "approximate",
+    "point": [-73.57102, 45.49824],
+    "geoSource": "https://www.openstreetmap.org/node/6010974550",
+    "locationUrl": "https://www.ubereats.com/ca/store/sakura/782Ev6lEQP-x62jInS4Bew",
+    "menuUrl": "https://www.ubereats.com/ca/store/sakura/782Ev6lEQP-x62jInS4Bew",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/42f8899d3148a1db7ffb47213f2f6063/f6deb0afc24fee6f4bd31a35e6bcbd47.jpeg",
+      "source": "https://www.ubereats.com/ca/store/sakura/782Ev6lEQP-x62jInS4Bew",
+      "credit": "Sakura · Uber Eats",
+      "caption": "Sakura"
+    },
+    "menu": [
+      {
+        "name": "Agedashi tofu",
+        "cents": 1250,
+        "copy": ["Fried tofu in Japanese broth.", "Agedashi Dōfu · menu de Sakura."],
+        "locator": "Uber Eats · Agedashi Dōfu"
+      },
+      {
+        "name": "Shrimp tempura",
+        "cents": 1400,
+        "copy": ["Shrimp in tempura batter.", "Ebi Tempura · menu de Sakura."],
+        "locator": "Uber Eats · Ebi Tempura"
+      },
+      {
+        "name": "Vegetable tempura",
+        "cents": 1250,
+        "copy": ["An assortment of vegetable tempura.", "Yasai Tempura · menu de Sakura."],
+        "locator": "Uber Eats · Yasai Tempura"
+      },
+      {
+        "name": "Edamame",
+        "cents": 800,
+        "copy": ["A serving of soft-shell crab.", "Edamame · menu de Sakura."],
+        "locator": "Uber Eats · Edamame"
+      },
+      {
+        "name": "Soft shell crab",
+        "cents": 1900,
+        "copy": ["Soybeans served in the pod.", "Soft Shell Crab · menu de Sakura."],
+        "locator": "Uber Eats · Soft Shell Crab"
+      }
+    ]
+  },
+  {
+    "id": "no900",
+    "name": "Pizzéria No. 900 (Peel)",
+    "address": "2049 Rue Peel",
+    "cuisine": "Italian",
+    "geoLabel": "Métro Peel (de Maisonneuve / Sta",
+    "position": "approximate",
+    "point": [-73.57516, 45.50027],
+    "geoSource": "https://www.openstreetmap.org/node/11179533580",
+    "locationUrl": "https://www.ubereats.com/ca/store/pizzeria-no-900-peel/GG0azTIhRauzw1VtUxv7_Q",
+    "menuUrl": "https://www.ubereats.com/ca/store/pizzeria-no-900-peel/GG0azTIhRauzw1VtUxv7_Q",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/b0933828c188376407df76c49eaa5a6e/e00617ce8176680d1c4c1a6fb65963e2.png",
+      "source": "https://www.ubereats.com/ca/store/pizzeria-no-900-peel/GG0azTIhRauzw1VtUxv7_Q",
+      "credit": "Pizzéria No. 900 (Peel) · Uber Eats",
+      "caption": "Pizzéria No. 900 (Peel)"
+    },
+    "menu": [
+      {
+        "name": "Margherita pizza",
+        "cents": 1800,
+        "copy": ["A Neapolitan-style margherita.", "MARGHERITA · menu de Pizzéria No. 900 (Peel)."],
+        "locator": "Uber Eats · MARGHERITA"
+      },
+      {
+        "name": "Mild Italian sausage pizza",
+        "cents": 2200,
+        "copy": [
+          "Pizza with mild Italian sausage.",
+          "SAUCISSE ITALIENNE DOUCE · menu de Pizzéria No. 900 (Peel)."
+        ],
+        "locator": "Uber Eats · SAUCISSE ITALIENNE DOUCE"
+      },
+      {
+        "name": "Organic mushroom pizza",
+        "cents": 2500,
+        "copy": [
+          "Pizza topped with organic mushrooms.",
+          "CHAMPIGNONS BIO · menu de Pizzéria No. 900 (Peel)."
+        ],
+        "locator": "Uber Eats · CHAMPIGNONS BIO"
+      },
+      {
+        "name": "Capricciosa pizza",
+        "cents": 2400,
+        "copy": [
+          "A capricciosa from the pizza menu.",
+          "CAPRICCIOSA · menu de Pizzéria No. 900 (Peel)."
+        ],
+        "locator": "Uber Eats · CAPRICCIOSA"
+      },
+      {
+        "name": "Prosciutto pizza",
+        "cents": 2400,
+        "copy": ["Pizza with cured ham.", "PROSCIUTTO · menu de Pizzéria No. 900 (Peel)."],
+        "locator": "Uber Eats · PROSCIUTTO"
+      }
+    ]
+  },
+  {
+    "id": "campo",
+    "name": "Campo Poulet Portugais",
+    "address": "1108 Boulevard De Maisonneuve O",
+    "cuisine": "Portuguese",
+    "geoLabel": "Métro Peel (de Maisonneuve / Sta",
+    "position": "approximate",
+    "point": [-73.57516, 45.50027],
+    "geoSource": "https://www.openstreetmap.org/node/11179533580",
+    "locationUrl": "https://www.ubereats.com/ca/store/campo-poulet-portugais/QncDo7AQSNectV4rtH0DVQ",
+    "menuUrl": "https://www.ubereats.com/ca/store/campo-poulet-portugais/QncDo7AQSNectV4rtH0DVQ",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/52357634335a2a873932d2a643e5d631/e08b0b609562fdad757d8c76c3b20f19.jpeg",
+      "source": "https://www.ubereats.com/ca/store/campo-poulet-portugais/QncDo7AQSNectV4rtH0DVQ",
+      "credit": "Campo Poulet Portugais · Uber Eats",
+      "caption": "Campo Poulet Portugais"
+    },
+    "menu": [
+      {
+        "name": "Half chicken combo",
+        "cents": 2700,
+        "copy": [
+          "Half a Portuguese chicken as a meal.",
+          "Half chicken combo · menu de Campo Poulet Portugais."
+        ],
+        "locator": "Uber Eats · Half chicken combo"
+      },
+      {
+        "name": "Chicken sandwich combo",
+        "cents": 2000,
+        "copy": [
+          "Grilled chicken sandwich combo.",
+          "Sandwich au poulet en combo · menu de Campo Poulet Portugais."
+        ],
+        "locator": "Uber Eats · Sandwich au poulet en combo"
+      },
+      {
+        "name": "Verde rice bowl",
+        "cents": 2150,
+        "copy": ["The green rice bowl.", "Bol de riz Verde · menu de Campo Poulet Portugais."],
+        "locator": "Uber Eats · Bol de riz Verde"
+      },
+      {
+        "name": "Caesar salad",
+        "cents": 2150,
+        "copy": [
+          "A Caesar salad from the chicken counter.",
+          "Salade César · menu de Campo Poulet Portugais."
+        ],
+        "locator": "Uber Eats · Salade César"
+      },
+      {
+        "name": "Pomegranate salad",
+        "cents": 2375,
+        "copy": ["A salad with pomegranate.", "Salade Grenade · menu de Campo Poulet Portugais."],
+        "locator": "Uber Eats · Salade Grenade"
+      }
+    ]
+  },
+  {
+    "id": "burger-bar",
+    "name": "Burger Bar Crescent",
+    "address": "1465 Rue Crescent",
+    "cuisine": "Burgers",
+    "position": "restaurant",
+    "point": [-73.57711, 45.498],
+    "geoSource": "https://www.openstreetmap.org/node/4664652690",
+    "locationUrl": "https://burgerbarcrescent.com/menu/",
+    "menuUrl": "https://burgerbarcrescent.com/menu/",
+    "channel": "restaurant",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Classic Double Smash",
+        "cents": 1800,
+        "copy": [
+          "Two beef patties, American cheese and pickles on a potato roll.",
+          "Deux galettes de bœuf, fromage américain et cornichons sur pain de pomme de terre."
+        ],
+        "photo": {
+          "url": "https://burgerbarcrescent.com/assets/photos/smash-double.jpg",
+          "source": "https://burgerbarcrescent.com/menu/",
+          "credit": "Burger Bar Crescent",
+          "caption": "Classic Double Smash"
+        }
+      },
+      {
+        "name": "Classic Poutine",
+        "cents": 1000,
+        "copy": [
+          "Fries under gravy and cheese curds.",
+          "Frites, sauce brune et fromage en grains."
+        ],
+        "photo": {
+          "url": "https://burgerbarcrescent.com/assets/photos/poutine.jpg",
+          "source": "https://burgerbarcrescent.com/menu/",
+          "credit": "Burger Bar Crescent",
+          "caption": "Classic Poutine"
+        }
+      },
+      {
+        "name": "Mac n' Cheese",
+        "cents": 1600,
+        "copy": ["Baked macaroni and cheese.", "Macaroni au fromage gratiné."],
+        "photo": {
+          "url": "https://burgerbarcrescent.com/assets/photos/mac-n-cheese.jpg",
+          "source": "https://burgerbarcrescent.com/menu/",
+          "credit": "Burger Bar Crescent",
+          "caption": "Mac n' Cheese"
+        }
+      },
+      {
+        "name": "Beer Battered Onion Rings",
+        "cents": 800,
+        "copy": [
+          "A side of crisp onion rings in beer batter.",
+          "Rondelles d’oignon en pâte à la bière."
+        ],
+        "photo": {
+          "url": "https://burgerbarcrescent.com/assets/photos/onion-rings.jpg",
+          "source": "https://burgerbarcrescent.com/menu/",
+          "credit": "Burger Bar Crescent",
+          "caption": "Beer Battered Onion Rings"
+        }
+      },
+      {
+        "name": "Vegetarian Nachos",
+        "cents": 2100,
+        "copy": [
+          "Corn chips with avocado, cheese and jalapeños.",
+          "Nachos à l’avocat, au fromage et aux jalapeños."
+        ],
+        "diet": "vegetarian"
+      },
+      {
+        "name": "Crispy Crunch Chicken",
+        "cents": 1800,
+        "copy": [
+          "Chicken sandwich with slaw and spicy mayo.",
+          "Sandwich au poulet, salade de chou et mayo épicée."
+        ]
+      },
+      {
+        "name": "Spicy Double Smash",
+        "cents": 1900,
+        "copy": [
+          "A double beef burger with jalapeño Havarti, hot peppers and spicy mayo.",
+          "Deux galettes de bœuf, havarti au jalapeño, piments forts et mayonnaise épicée."
+        ],
+        "method": "reviewed",
+        "checked": "2026-12-14",
+        "source": "https://burgerbarcrescent.com/menu/"
+      },
+      {
+        "name": "Firestorm",
+        "cents": 2200,
+        "copy": [
+          "A beef burger with two hot sauces, jalapeño relish and Havarti.",
+          "Burger de bœuf au havarti, relish de jalapeño, piments et mayonnaise épicée."
+        ],
+        "method": "reviewed",
+        "checked": "2026-12-14",
+        "source": "https://burgerbarcrescent.com/menu/"
+      },
+      {
+        "name": "Buffalo Chicken Poutine",
+        "cents": 1900,
+        "copy": [
+          "Popcorn chicken, ranch and Buffalo Blue sauce over poutine.",
+          "Poutine au poulet popcorn avec sauce Buffalo Blue et ranch."
+        ],
+        "method": "reviewed",
+        "checked": "2026-12-14",
+        "source": "https://burgerbarcrescent.com/menu/"
+      },
+      {
+        "name": "Smoked Meat Poutine",
+        "cents": 2100,
+        "copy": [
+          "Montréal smoked meat, Swiss cheese and pickles over poutine.",
+          "Poutine à la viande fumée de Montréal, fromage suisse et cornichons."
+        ],
+        "method": "reviewed",
+        "checked": "2026-12-14",
+        "source": "https://burgerbarcrescent.com/menu/"
+      },
+      {
+        "name": "Pesto Mac n' Cheese",
+        "cents": 2100,
+        "copy": [
+          "Baked macaroni finished with pesto and Padano.",
+          "Macaroni au fromage gratiné avec pesto et padano."
+        ],
+        "method": "reviewed",
+        "checked": "2026-12-14",
+        "source": "https://burgerbarcrescent.com/menu/"
+      },
+      {
+        "name": "Mozzarella Cheese Sticks",
+        "cents": 1300,
+        "copy": [
+          "Mozzarella sticks served with marinara.",
+          "Bâtonnets de mozzarella et sauce marinara."
+        ],
+        "method": "reviewed",
+        "checked": "2026-12-14",
+        "source": "https://burgerbarcrescent.com/menu/"
+      },
+      {
+        "name": "Chocolate Chip Cookies & Ice Cream",
+        "cents": 1000,
+        "copy": [
+          "Three chocolate chip cookies with vanilla ice cream and chocolate syrup.",
+          "Trois biscuits aux pépites de chocolat avec glace à la vanille et sirop de chocolat."
+        ],
+        "method": "reviewed",
+        "checked": "2026-12-14",
+        "source": "https://burgerbarcrescent.com/menu/",
+        "photo": {
+          "url": "https://burgerbarcrescent.com/assets/photos/dessert-cookies.jpg",
+          "source": "https://burgerbarcrescent.com/menu/",
+          "credit": "Burger Bar Crescent",
+          "caption": "Warm chocolate chip cookies with vanilla ice cream, caramel and chocolate sauce",
+          "checked": "2026-12-14"
+        }
+      }
+    ],
+    "geoChecked": "2026-12-14"
+  },
+  {
+    "id": "warehouse",
+    "name": "Le Warehouse (Crescent St)",
+    "address": "1446 Rue Crescent",
+    "cuisine": "Burgers",
+    "geoLabel": "3 Brewers",
+    "position": "approximate",
+    "point": [-73.57549, 45.49719],
+    "geoSource": "https://www.openstreetmap.org/node/245512739",
+    "locationUrl": "https://www.ubereats.com/ca/store/le-warehouse-crescent-st/-UTHfkL0X_-vbPoHyACWzQ",
+    "menuUrl": "https://www.ubereats.com/ca/store/le-warehouse-crescent-st/-UTHfkL0X_-vbPoHyACWzQ",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/3fdb411d3fc88af2d56e442df27aa755/08829600257ed8168dd856cafb7446c8.jpeg",
+      "source": "https://www.ubereats.com/ca/store/le-warehouse-crescent-st/-UTHfkL0X_-vbPoHyACWzQ",
+      "credit": "Le Warehouse (Crescent St) · Uber Eats",
+      "caption": "Le Warehouse (Crescent St)"
+    },
+    "menu": [
+      {
+        "name": "Build-your-own smash burger",
+        "cents": 1625,
+        "copy": [
+          "A custom smash burger.",
+          "Constructeur 2.0 · menu de Le Warehouse (Crescent St)."
+        ],
+        "locator": "Uber Eats · Constructeur 2.0"
+      },
+      {
+        "name": "Mac and cheese",
+        "cents": 1525,
+        "copy": [
+          "A bowl of macaroni and cheese.",
+          "Macaroni au Fromage du Bureau · menu de Le Warehouse (Crescent St)."
+        ],
+        "locator": "Uber Eats · Macaroni au Fromage du Bureau"
+      },
+      {
+        "name": "Chicken Caesar wrap",
+        "cents": 1545,
+        "copy": [
+          "Chicken Caesar in a wrap.",
+          "Wrap césar au poulet · menu de Le Warehouse (Crescent St)."
+        ],
+        "locator": "Uber Eats · Wrap césar au poulet"
+      },
+      {
+        "name": "Crispy chicken wings",
+        "cents": 1595,
+        "copy": [
+          "Crisp chicken wings.",
+          "Ailes de Poulet Croustillantes · menu de Le Warehouse (Crescent St)."
+        ],
+        "locator": "Uber Eats · Ailes de Poulet Croustillantes"
+      },
+      {
+        "name": "General Tao bowl",
+        "cents": 1595,
+        "copy": [
+          "General Tao served as a bowl.",
+          "Bol Général Tao · menu de Le Warehouse (Crescent St)."
+        ],
+        "locator": "Uber Eats · Bol Général Tao"
+      }
+    ]
+  },
+  {
+    "id": "mango-bay",
+    "name": "Mango Bay",
+    "address": "1236 Rue Mackay #201",
+    "cuisine": "Caribbean",
+    "geoLabel": "Bei",
+    "position": "approximate",
+    "point": [-73.57843, 45.49639],
+    "geoSource": "https://www.openstreetmap.org/node/2439184626",
+    "locationUrl": "https://www.ubereats.com/ca/store/mango-bay/QMzCvolvTBalfOUOLGIHuA",
+    "menuUrl": "https://www.ubereats.com/ca/store/mango-bay/QMzCvolvTBalfOUOLGIHuA",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/db5ee7d9a93d6f2129eeb5342ea1a4a9/f6deb0afc24fee6f4bd31a35e6bcbd47.jpeg",
+      "source": "https://www.ubereats.com/ca/store/mango-bay/QMzCvolvTBalfOUOLGIHuA",
+      "credit": "Mango Bay · Uber Eats",
+      "caption": "Mango Bay"
+    },
+    "menu": [
+      {
+        "name": "Oxtail",
+        "cents": 2600,
+        "copy": ["Jamaican oxtail.", "Queue de boeuf · menu de Mango Bay."],
+        "locator": "Uber Eats · Queue de boeuf"
+      },
+      {
+        "name": "Curried goat",
+        "cents": 2500,
+        "copy": ["Goat in a spiced curry.", "Chèvre au cari · menu de Mango Bay."],
+        "locator": "Uber Eats · Chèvre au cari"
+      },
+      {
+        "name": "Fishcakes",
+        "cents": 750,
+        "copy": ["Caribbean fish cakes.", "Fishcakes · menu de Mango Bay."],
+        "locator": "Uber Eats · Fishcakes"
+      },
+      {
+        "name": "Chicken stew",
+        "cents": 1700,
+        "copy": ["A serving of chicken stew.", "Ragoût de poulet · menu de Mango Bay."],
+        "locator": "Uber Eats · Ragoût de poulet"
+      },
+      {
+        "name": "Mango cheesecake",
+        "cents": 800,
+        "copy": ["Mango with cheesecake.", "Mango Cheesecake · menu de Mango Bay."],
+        "locator": "Uber Eats · Mango Cheesecake"
+      }
+    ]
+  },
+  {
+    "id": "brigade",
+    "name": "Brigade Pizza Montreal",
+    "address": "1428 Rue Stanley",
+    "cuisine": "Italian",
+    "geoLabel": "Métro Peel (de Maisonneuve / Sta",
+    "position": "approximate",
+    "point": [-73.57516, 45.50027],
+    "geoSource": "https://www.openstreetmap.org/node/11179533580",
+    "locationUrl": "https://www.ubereats.com/ca/store/brigade-pizza-montreal/balCprgPQ1Whut8SH4PvIA",
+    "menuUrl": "https://www.ubereats.com/ca/store/brigade-pizza-montreal/balCprgPQ1Whut8SH4PvIA",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Margherita pizza",
+        "cents": 1595,
+        "copy": ["A classic margherita.", "Margherita · menu de Brigade Pizza Montreal."],
+        "locator": "Uber Eats · Margherita",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/370beaf3e6d79d8a68059027831acd4d/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/brigade-pizza-montreal/balCprgPQ1Whut8SH4PvIA",
+          "credit": "Brigade Pizza Montreal · Uber Eats",
+          "caption": "Margherita pizza"
+        }
+      },
+      {
+        "name": "Sausage and honey pizza",
+        "cents": 2095,
+        "copy": [
+          "Pizza with honey and sausage.",
+          "Saucisse & miel · menu de Brigade Pizza Montreal."
+        ],
+        "locator": "Uber Eats · Saucisse & miel",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/d8977f90b1ef447ed5f69f21d5b520bb/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/brigade-pizza-montreal/balCprgPQ1Whut8SH4PvIA",
+          "credit": "Brigade Pizza Montreal · Uber Eats",
+          "caption": "Sausage and honey pizza"
+        }
+      },
+      {
+        "name": "Barbara pizza",
+        "cents": 2095,
+        "copy": ["The Barbara house pizza.", "Barbara · menu de Brigade Pizza Montreal."],
+        "locator": "Uber Eats · Barbara",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/8a4f6cea892a934e88dff59974d53f7d/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/brigade-pizza-montreal/balCprgPQ1Whut8SH4PvIA",
+          "credit": "Brigade Pizza Montreal · Uber Eats",
+          "caption": "Barbara pizza"
+        }
+      },
+      {
+        "name": "Luigi pizza",
+        "cents": 1795,
+        "copy": ["The Luigi house pizza.", "Luigi · menu de Brigade Pizza Montreal."],
+        "locator": "Uber Eats · Luigi",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/1278cc297f8ffeb69e2e89017e4a0e91/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/brigade-pizza-montreal/balCprgPQ1Whut8SH4PvIA",
+          "credit": "Brigade Pizza Montreal · Uber Eats",
+          "caption": "Luigi pizza"
+        }
+      },
+      {
+        "name": "Boucher pizza",
+        "cents": 2195,
+        "copy": ["The butcher’s pizza.", "Boucher · menu de Brigade Pizza Montreal."],
+        "locator": "Uber Eats · Boucher",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/cd124c9eb365742f801ed0ba7061041e/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/brigade-pizza-montreal/balCprgPQ1Whut8SH4PvIA",
+          "credit": "Brigade Pizza Montreal · Uber Eats",
+          "caption": "Boucher pizza"
+        }
+      },
+      {
+        "name": "Diavola pizza",
+        "cents": 2095,
+        "copy": ["A spicy diavola.", "Diavola · menu de Brigade Pizza Montreal."],
+        "locator": "Uber Eats · Diavola",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/09b66a33003b9b6332e8d454119302f6/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+          "source": "https://www.ubereats.com/ca/store/brigade-pizza-montreal/balCprgPQ1Whut8SH4PvIA",
+          "credit": "Brigade Pizza Montreal · Uber Eats",
+          "caption": "Diavola pizza"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sushi-catherine",
+    "name": "Sushi Sainte-Catherine",
+    "address": "1801 Rue Sainte-Catherine Ouest",
+    "cuisine": "Sushi",
+    "geoLabel": "Ste-Catherine / St-Mathieu",
+    "position": "approximate",
+    "point": [-73.57908, 45.4939],
+    "geoSource": "https://www.openstreetmap.org/node/11179539620",
+    "locationUrl": "https://www.ubereats.com/ca/store/sushi-sainte-catherine/j3hjY_TAQxqG-WD_3ZzwEw",
+    "menuUrl": "https://www.ubereats.com/ca/store/sushi-sainte-catherine/j3hjY_TAQxqG-WD_3ZzwEw",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Salmon bento",
+        "cents": 2075,
+        "copy": [
+          "Japanese lunch box with salmon.",
+          "Salmon Bento · menu de Sushi Sainte-Catherine."
+        ],
+        "locator": "Uber Eats · Salmon Bento",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/454cf28023df843af32c5d5748d01c0c/0fb376d1da56c05644450062d25c5c84.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sushi-sainte-catherine/j3hjY_TAQxqG-WD_3ZzwEw",
+          "credit": "Sushi Sainte-Catherine · Uber Eats",
+          "caption": "Salmon bento"
+        }
+      },
+      {
+        "name": "Spicy salmon nigiri",
+        "cents": 475,
+        "copy": [
+          "Sushi rice topped with spicy salmon.",
+          "Spicy Salmon Nigir · menu de Sushi Sainte-Catherine."
+        ],
+        "locator": "Uber Eats · Spicy Salmon Nigir",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/e4c4725cfe91d523e95a9f48f701286c/0fb376d1da56c05644450062d25c5c84.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sushi-sainte-catherine/j3hjY_TAQxqG-WD_3ZzwEw",
+          "credit": "Sushi Sainte-Catherine · Uber Eats",
+          "caption": "Spicy salmon nigiri"
+        }
+      },
+      {
+        "name": "A2 sushi · 18 pieces",
+        "cents": 1950,
+        "copy": [
+          "An eighteen-piece sushi selection.",
+          "A2 sushi · 18 pieces · menu de Sushi Sainte-Catherine."
+        ],
+        "locator": "Uber Eats · A2 sushi · 18 pieces",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/94c70a30f325d6d127aa53b87f1405c6/0fb376d1da56c05644450062d25c5c84.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sushi-sainte-catherine/j3hjY_TAQxqG-WD_3ZzwEw",
+          "credit": "Sushi Sainte-Catherine · Uber Eats",
+          "caption": "A2 sushi · 18 pieces"
+        }
+      },
+      {
+        "name": "A4 sushi · 40 pieces",
+        "cents": 4500,
+        "copy": [
+          "A forty-piece sushi selection.",
+          "A4 sushi · 40 pieces · menu de Sushi Sainte-Catherine."
+        ],
+        "locator": "Uber Eats · A4 sushi · 40 pieces",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/b1edbd316ff4c39a5b6179d619058da9/0fb376d1da56c05644450062d25c5c84.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sushi-sainte-catherine/j3hjY_TAQxqG-WD_3ZzwEw",
+          "credit": "Sushi Sainte-Catherine · Uber Eats",
+          "caption": "A4 sushi · 40 pieces"
+        }
+      },
+      {
+        "name": "A3 sushi · 28 pieces",
+        "cents": 3225,
+        "copy": [
+          "An assortment of twenty-eight pieces.",
+          "A3 sushi · 28 pieces · menu de Sushi Sainte-Catherine."
+        ],
+        "locator": "Uber Eats · A3 sushi · 28 pieces",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/db0cfac33d75f2f45979bd4335219b86/0fb376d1da56c05644450062d25c5c84.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sushi-sainte-catherine/j3hjY_TAQxqG-WD_3ZzwEw",
+          "credit": "Sushi Sainte-Catherine · Uber Eats",
+          "caption": "A3 sushi · 28 pieces"
+        }
+      },
+      {
+        "name": "Miso soup",
+        "cents": 450,
+        "copy": ["A bowl of miso soup.", "[Miso] · menu de Sushi Sainte-Catherine."],
+        "locator": "Uber Eats · [Miso]",
+        "photo": {
+          "url": "https://tb-static.uber.com/prod/image-proc/processed_images/bc9a57f7797adbe7f4f9fb58e6dbd2c3/0fb376d1da56c05644450062d25c5c84.jpeg",
+          "source": "https://www.ubereats.com/ca/store/sushi-sainte-catherine/j3hjY_TAQxqG-WD_3ZzwEw",
+          "credit": "Sushi Sainte-Catherine · Uber Eats",
+          "caption": "Miso soup"
+        }
+      }
+    ]
+  },
+  {
+    "id": "belle-boeuf",
+    "name": "La Belle et La Boeuf (Sainte-Catherine O)",
+    "address": "1620 Saint-Catherine St W",
+    "cuisine": "Burgers",
+    "geoLabel": "Chez Oncle Cheng",
+    "position": "approximate",
+    "point": [-73.57816, 45.49428],
+    "geoSource": "https://www.openstreetmap.org/node/12984418601",
+    "locationUrl": "https://www.ubereats.com/ca/store/la-belle-et-la-boeuf-sainte-catherine-o/LGLIxjMaSIqMSNnjEduVBQ",
+    "menuUrl": "https://www.ubereats.com/ca/store/la-belle-et-la-boeuf-sainte-catherine-o/LGLIxjMaSIqMSNnjEduVBQ",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/c12e182089233f8fb674f3b61018b62e/e00617ce8176680d1c4c1a6fb65963e2.png",
+      "source": "https://www.ubereats.com/ca/store/la-belle-et-la-boeuf-sainte-catherine-o/LGLIxjMaSIqMSNnjEduVBQ",
+      "credit": "La Belle et La Boeuf (Sainte-Catherine O) · Uber Eats",
+      "caption": "La Belle et La Boeuf (Sainte-Catherine O)"
+    },
+    "menu": [
+      {
+        "name": "Bacon cheeseburger",
+        "cents": 2625,
+        "copy": [
+          "A burger with cheese and bacon.",
+          "Burger Classique Fromage et Bacon · menu de La Belle et La Boeuf (Sainte-Catherine O)."
+        ],
+        "locator": "Uber Eats · Burger Classique Fromage et Bacon"
+      },
+      {
+        "name": "Mushroom burger",
+        "cents": 2750,
+        "copy": [
+          "A burger topped with mushrooms.",
+          "Burger Champignons · menu de La Belle et La Boeuf (Sainte-Catherine O)."
+        ],
+        "locator": "Uber Eats · Burger Champignons"
+      },
+      {
+        "name": "Big Jack burger",
+        "cents": 2750,
+        "copy": [
+          "The Big Jack house burger.",
+          "Burger Gros Jacques · menu de La Belle et La Boeuf (Sainte-Catherine O)."
+        ],
+        "locator": "Uber Eats · Burger Gros Jacques"
+      },
+      {
+        "name": "Classic smash burger",
+        "cents": 2525,
+        "copy": [
+          "A classic griddle-smashed burger.",
+          "Smash Classique · menu de La Belle et La Boeuf (Sainte-Catherine O)."
+        ],
+        "locator": "Uber Eats · Smash Classique"
+      },
+      {
+        "name": "Classic poutine",
+        "cents": 1825,
+        "copy": [
+          "Traditional poutine.",
+          "Poutine régulière · menu de La Belle et La Boeuf (Sainte-Catherine O)."
+        ],
+        "locator": "Uber Eats · Poutine régulière"
+      }
+    ]
+  },
+  {
+    "id": "allo-coco",
+    "name": "Allô mon Coco (Sainte-Catherine E)",
+    "address": "70 Rue Sainte-Catherine E",
+    "cuisine": "Brunch",
+    "geoLabel": "Quartier des spectacles · approximate",
+    "position": "approximate",
+    "point": [-73.56441, 45.50746],
+    "geoSource": "https://www.openstreetmap.org/way/19910695",
+    "locationUrl": "https://www.ubereats.com/ca/store/allo-mon-coco-sainte-catherine-e/dJ3d19aFT_2VM0ZQ3Ai5iA",
+    "menuUrl": "https://www.ubereats.com/ca/store/allo-mon-coco-sainte-catherine-e/dJ3d19aFT_2VM0ZQ3Ai5iA",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/1232d4d7ba0945be8ab1fb25003527e7/7d9011fd8e36c5a7ce512c5a2f2d7fe5.jpeg",
+      "source": "https://www.ubereats.com/ca/store/allo-mon-coco-sainte-catherine-e/dJ3d19aFT_2VM0ZQ3Ai5iA",
+      "credit": "Allô mon Coco (Sainte-Catherine E) · Uber Eats",
+      "caption": "Allô mon Coco (Sainte-Catherine E)"
+    },
+    "menu": [
+      {
+        "name": "Choco Coco Deluxe",
+        "cents": 2480,
+        "copy": [
+          "The deluxe chocolate breakfast.",
+          "Choco Coco De Luxe · menu de Allô mon Coco (Sainte-Catherine E)."
+        ],
+        "locator": "Uber Eats · Choco Coco De Luxe"
+      },
+      {
+        "name": "Deluxe waffle",
+        "cents": 2570,
+        "copy": [
+          "A deluxe breakfast waffle.",
+          "Gaufre de Luxe · menu de Allô mon Coco (Sainte-Catherine E)."
+        ],
+        "locator": "Uber Eats · Gaufre de Luxe"
+      },
+      {
+        "name": "House omelette",
+        "cents": 2440,
+        "copy": [
+          "The house omelette.",
+          "Omelette Allô Mon Coco · menu de Allô mon Coco (Sainte-Catherine E)."
+        ],
+        "locator": "Uber Eats · Omelette Allô Mon Coco"
+      },
+      {
+        "name": "Allô Mon Coco Special",
+        "cents": 2360,
+        "copy": [
+          "The signature breakfast special.",
+          "Spécial Allô Mon Coco · menu de Allô mon Coco (Sainte-Catherine E)."
+        ],
+        "locator": "Uber Eats · Spécial Allô Mon Coco"
+      },
+      {
+        "name": "Choco Coco",
+        "cents": 2250,
+        "copy": [
+          "The original Choco Coco.",
+          "Choco Coco · menu de Allô mon Coco (Sainte-Catherine E)."
+        ],
+        "locator": "Uber Eats · Choco Coco"
+      }
+    ]
+  },
+  {
+    "id": "copper-desjardins",
+    "name": "Copper Branch (Complexe Desjardins)",
+    "address": "150 Rue Sainte-Catherine O",
+    "cuisine": "Vegan",
+    "geoLabel": "Complexe Desjardins",
+    "position": "building",
+    "point": [-73.56441, 45.50746],
+    "geoSource": "https://www.openstreetmap.org/way/19910695",
+    "locationUrl": "https://www.ubereats.com/ca/store/copper-branch-complexe-desjardins/FKeqgjILQH-LAUzjxCfB_w",
+    "menuUrl": "https://www.ubereats.com/ca/store/copper-branch-complexe-desjardins/FKeqgjILQH-LAUzjxCfB_w",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/781427bcf0fb451153791a4acf254704/e39556ef1e4c4565bc6c7dbd8b90869c.jpeg",
+      "source": "https://www.ubereats.com/ca/store/copper-branch-complexe-desjardins/FKeqgjILQH-LAUzjxCfB_w",
+      "credit": "Copper Branch (Complexe Desjardins) · Uber Eats",
+      "caption": "Copper Branch (Complexe Desjardins)"
+    },
+    "menu": [
+      {
+        "name": "General Copper bowl",
+        "cents": 2069,
+        "copy": [
+          "A plant-based General Copper bowl.",
+          "Bol General Copper · menu de Copper Branch (Complexe Desjardins)."
+        ],
+        "locator": "Uber Eats · Bol General Copper"
+      },
+      {
+        "name": "Aztec bowl",
+        "cents": 1939,
+        "copy": [
+          "An Aztec-style grain bowl.",
+          "Bol Azteque · menu de Copper Branch (Complexe Desjardins)."
+        ],
+        "locator": "Uber Eats · Bol Azteque"
+      },
+      {
+        "name": "Shiitake burger",
+        "cents": 1379,
+        "copy": [
+          "Shiitake mushrooms and tamari with a crunchy sriracha slaw.",
+          "Champignons shiitakés et tamari avec salade de chou à la sriracha."
+        ],
+        "locator": "Copper Branch · Our Vegan Menu · Shiitake Teriyaki Burger",
+        "source": "https://eatcopperbranch.com/menu/",
+        "checked": "2026-12-14",
+        "method": "reviewed",
+        "priceSource": "https://www.ubereats.com/ca/store/copper-branch-complexe-desjardins/FKeqgjILQH-LAUzjxCfB_w",
+        "priceChecked": "2026-12-14",
+        "diet": "vegan",
+        "photo": {
+          "url": "https://eatcopperbranch.com/wp-content/uploads/2023/07/BURGER-SHIITAKE-600x600-1.png",
+          "source": "https://eatcopperbranch.com/menu/",
+          "credit": "Copper Branch · brand menu",
+          "caption": "Shiitake Teriyaki Burger",
+          "checked": "2026-12-14"
+        }
+      },
+      {
+        "name": "Buffalo wings",
+        "cents": 1249,
+        "copy": [
+          "Buffalo-style plant-based wings.",
+          "Ailes buffalo épicées · menu de Copper Branch (Complexe Desjardins)."
+        ],
+        "locator": "Uber Eats · Ailes buffalo épicées"
+      },
+      {
+        "name": "Tempeh and JUST Egg bagel",
+        "cents": 1250,
+        "copy": [
+          "A breakfast bagel with tempeh and egg substitute.",
+          "Tempeh Bacon + JUST Egg Bagel · menu de Copper Branch (Complexe Desjardins)."
+        ],
+        "locator": "Uber Eats · Tempeh Bacon + JUST Egg Bagel"
+      }
+    ]
+  },
+  {
+    "id": "copper-stanley",
+    "name": "Copper Branch (Stanley)",
+    "address": "1180 boul. de Maisonneuve Ouest",
+    "cuisine": "Vegan",
+    "geoLabel": "Métro Peel (de Maisonneuve / Sta",
+    "position": "approximate",
+    "point": [-73.57516, 45.50027],
+    "geoSource": "https://www.openstreetmap.org/node/11179533580",
+    "locationUrl": "https://www.ubereats.com/ca/store/copper-branch-stanley/XBqW2gTCRTWviTWbz6toSg",
+    "menuUrl": "https://www.ubereats.com/ca/store/copper-branch-stanley/XBqW2gTCRTWviTWbz6toSg",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/781427bcf0fb451153791a4acf254704/e39556ef1e4c4565bc6c7dbd8b90869c.jpeg",
+      "source": "https://www.ubereats.com/ca/store/copper-branch-stanley/XBqW2gTCRTWviTWbz6toSg",
+      "credit": "Copper Branch (Stanley) · Uber Eats",
+      "caption": "Copper Branch (Stanley)"
+    },
+    "menu": [
+      {
+        "name": "General Copper bowl",
+        "cents": 2069,
+        "copy": [
+          "A plant-based General Copper bowl.",
+          "General Copper Bowl · menu de Copper Branch (Stanley)."
+        ],
+        "locator": "Uber Eats · General Copper Bowl"
+      },
+      {
+        "name": "Aztec bowl",
+        "cents": 1939,
+        "copy": ["An Aztec-style grain bowl.", "Aztec Bowl · menu de Copper Branch (Stanley)."],
+        "locator": "Uber Eats · Aztec Bowl"
+      },
+      {
+        "name": "Galaxy burger",
+        "cents": 1379,
+        "copy": [
+          "Portobello and zucchini with caramelized onions and garlic aïoli.",
+          "Portobello et courgette avec oignons caramélisés et aïoli à l’ail."
+        ],
+        "locator": "Copper Branch · Our Vegan Menu · Galaxy Burger",
+        "source": "https://eatcopperbranch.com/menu/",
+        "checked": "2026-12-14",
+        "method": "reviewed",
+        "priceSource": "https://www.ubereats.com/ca/store/copper-branch-stanley/XBqW2gTCRTWviTWbz6toSg",
+        "priceChecked": "2026-12-14",
+        "diet": "vegan",
+        "photo": {
+          "url": "https://eatcopperbranch.com/wp-content/uploads/2023/07/BURGER-GALAXY-600x600-1.png",
+          "source": "https://eatcopperbranch.com/menu/",
+          "credit": "Copper Branch · brand menu",
+          "caption": "Galaxy Burger",
+          "checked": "2026-12-14"
+        }
+      },
+      {
+        "name": "Field Roast breakfast muffin",
+        "cents": 1049,
+        "copy": [
+          "An English muffin with Field Roast.",
+          "Field Roast + JUST Egg English Muffin · menu de Copper Branch (Stanley)."
+        ],
+        "locator": "Uber Eats · Field Roast + JUST Egg English Muffin"
+      },
+      {
+        "name": "Gandhi",
+        "cents": 999,
+        "copy": ["The Gandhi drink.", "Gandhi · menu de Copper Branch (Stanley)."],
+        "locator": "Uber Eats · Gandhi"
+      }
+    ]
+  },
+  {
+    "id": "japote",
+    "name": "Japote",
+    "address": "1000 Rue Sherbrooke Ouest Niveau C",
+    "cuisine": "Japanese",
+    "geoLabel": "Consulate General of Belgium",
+    "position": "building",
+    "point": [-73.57513, 45.50289],
+    "geoSource": "https://www.openstreetmap.org/node/7508424280",
+    "locationUrl": "https://www.ubereats.com/ca/store/japote/Jrz4ECOrQ2Cqq8vFRs9FPg",
+    "menuUrl": "https://www.ubereats.com/ca/store/japote/Jrz4ECOrQ2Cqq8vFRs9FPg",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "menu": [
+      {
+        "name": "Chicken cutlet curry",
+        "cents": 1199,
+        "copy": [
+          "Japanese curry rice with breaded chicken.",
+          "Japanese Chicken Cutlet Curry Rice · menu de Japote."
+        ],
+        "locator": "Uber Eats · Japanese Chicken Cutlet Curry Rice",
+        "photo": {
+          "url": "https://d1ralsognjng37.cloudfront.net/0df7ce80-5587-4975-9c83-ca362541af04.jpeg",
+          "source": "https://www.ubereats.com/ca/store/japote/Jrz4ECOrQ2Cqq8vFRs9FPg",
+          "credit": "Japote · Uber Eats",
+          "caption": "Chicken cutlet curry"
+        }
+      },
+      {
+        "name": "Tori-don",
+        "cents": 999,
+        "copy": ["Caramelized teriyaki chicken over rice.", "Tori-Don · menu de Japote."],
+        "locator": "Uber Eats · Tori-Don",
+        "photo": {
+          "url": "https://d1ralsognjng37.cloudfront.net/b317cf57-8a6a-41d3-9bca-161a465d8127.jpeg",
+          "source": "https://www.ubereats.com/ca/store/japote/Jrz4ECOrQ2Cqq8vFRs9FPg",
+          "credit": "Japote · Uber Eats",
+          "caption": "Tori-don"
+        }
+      },
+      {
+        "name": "Katsu-don",
+        "cents": 1199,
+        "copy": ["A rice bowl with breaded chicken and egg.", "Katsu-Don · menu de Japote."],
+        "locator": "Uber Eats · Katsu-Don",
+        "photo": {
+          "url": "https://d1ralsognjng37.cloudfront.net/6241d146-7f14-498d-aa93-8efaf071dfed.jpeg",
+          "source": "https://www.ubereats.com/ca/store/japote/Jrz4ECOrQ2Cqq8vFRs9FPg",
+          "credit": "Japote · Uber Eats",
+          "caption": "Katsu-don"
+        }
+      },
+      {
+        "name": "Unagi toji-don",
+        "cents": 1499,
+        "copy": ["Eel with egg on rice.", "Unagi Toji-Don · menu de Japote."],
+        "locator": "Uber Eats · Unagi Toji-Don",
+        "photo": {
+          "url": "https://d1ralsognjng37.cloudfront.net/ae14ea50-b0cf-4f12-9d2d-2a9ff53921b6.jpeg",
+          "source": "https://www.ubereats.com/ca/store/japote/Jrz4ECOrQ2Cqq8vFRs9FPg",
+          "credit": "Japote · Uber Eats",
+          "caption": "Unagi toji-don"
+        }
+      },
+      {
+        "name": "Una-jyu",
+        "cents": 2799,
+        "copy": ["Japanese eel rice.", "Una-Jyu · menu de Japote."],
+        "locator": "Uber Eats · Una-Jyu",
+        "photo": {
+          "url": "https://d1ralsognjng37.cloudfront.net/f0b7588f-503f-4403-b470-d87052eb7f36.jpeg",
+          "source": "https://www.ubereats.com/ca/store/japote/Jrz4ECOrQ2Cqq8vFRs9FPg",
+          "credit": "Japote · Uber Eats",
+          "caption": "Una-jyu"
+        }
+      }
+    ]
+  },
+  {
+    "id": "japote-guy",
+    "name": "Japote Guy-Faubourg",
+    "address": "1616 Rue Sainte-Catherine O",
+    "cuisine": "Japanese",
+    "geoLabel": "Chez Oncle Cheng",
+    "position": "building",
+    "point": [-73.57816, 45.49428],
+    "geoSource": "https://www.openstreetmap.org/node/12984418601",
+    "locationUrl": "https://www.ubereats.com/ca/store/japote-guy-faubourg/HTMe6ftzRMOkrZ_86nIf8g",
+    "menuUrl": "https://www.ubereats.com/ca/store/japote-guy-faubourg/HTMe6ftzRMOkrZ_86nIf8g",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/ea1b607592849cbf10953a61064cfc52/bb3c0a72d9475b425c5ee9e6ea716d2f.webp",
+      "source": "https://www.ubereats.com/ca/store/japote-guy-faubourg/HTMe6ftzRMOkrZ_86nIf8g",
+      "credit": "Japote Guy-Faubourg · Uber Eats",
+      "caption": "Japote Guy-Faubourg"
+    },
+    "menu": [
+      {
+        "name": "Chicken cutlet curry",
+        "cents": 1199,
+        "copy": [
+          "Japanese curry rice with breaded chicken.",
+          "Curry Japonais Avec Poulet Pané · menu de Japote Guy-Faubourg."
+        ],
+        "locator": "Uber Eats · Curry Japonais Avec Poulet Pané"
+      },
+      {
+        "name": "Katsu-don",
+        "cents": 1199,
+        "copy": [
+          "A rice bowl with breaded chicken and egg.",
+          "Katsu-Don · menu de Japote Guy-Faubourg."
+        ],
+        "locator": "Uber Eats · Katsu-Don"
+      },
+      {
+        "name": "Tori-don",
+        "cents": 999,
+        "copy": ["A chicken rice bowl.", "Tori-Don · menu de Japote Guy-Faubourg."],
+        "locator": "Uber Eats · Tori-Don"
+      },
+      {
+        "name": "Unagi toji-don",
+        "cents": 1499,
+        "copy": ["A rice bowl with eel and egg.", "Unagi Toji -Don · menu de Japote Guy-Faubourg."],
+        "locator": "Uber Eats · Unagi Toji -Don"
+      },
+      {
+        "name": "Vegetable croquette",
+        "cents": 299,
+        "copy": ["A vegetable croquette.", "Croquette De Légumes · menu de Japote Guy-Faubourg."],
+        "locator": "Uber Eats · Croquette De Légumes"
+      }
+    ]
+  },
+  {
+    "id": "cafe-parvis",
+    "name": "Café Parvis",
+    "address": "433 Rue Mayor",
+    "cuisine": "Pizza",
+    "position": "restaurant",
+    "point": [-73.56928, 45.50582],
+    "geoSource": "https://www.openstreetmap.org/node/4484306192",
+    "locationUrl": "https://www.cafeparvis.com/",
+    "menuUrl": "https://www.cafeparvis.com/menu",
+    "channel": "restaurant",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://images.squarespace-cdn.com/content/v1/58bdcbd61e5b6ce56640f5a8/1743082321187-DJXI6TJUSFTHR37VDU7W/PARVIS_pizza_%C2%A9JustineLatour_8871.jpg",
+      "source": "https://www.cafeparvis.com/",
+      "credit": "Justine Latour · Café Parvis",
+      "caption": "Parvis pizza"
+    },
+    "menu": [
+      {
+        "name": "Red Margherita",
+        "cents": 1800,
+        "copy": [
+          "Tomato pizza with bocconcini and basil.",
+          "Pizza à la tomate, au bocconcini et au basilic."
+        ],
+        "locator": "Pizzas · Red Margherita"
+      },
+      {
+        "name": "White margherita",
+        "cents": 2100,
+        "copy": [
+          "White pizza with confit tomatoes, oregano and buffalo mozzarella.",
+          "Pizza blanche aux tomates confites, à l’origan et à la mozzarella de bufflonne."
+        ],
+        "locator": "Pizzas · White margherita"
+      },
+      {
+        "name": "Watercress",
+        "cents": 2200,
+        "copy": [
+          "Feta and avocado on pizza with a jalapeño dressing.",
+          "Pizza à l’avocat et à la feta, relevée au jalapeño."
+        ],
+        "locator": "Pizzas · Watercress"
+      },
+      {
+        "name": "Whelk",
+        "cents": 2400,
+        "copy": [
+          "A pizza pairing whelk with garlic butter, bacon and gruyère.",
+          "Pizza au buccin, garnie de bacon, de gruyère et de beurre à l’ail."
+        ],
+        "locator": "Pizzas · Whelk"
+      },
+      {
+        "name": "Pork loin",
+        "cents": 2600,
+        "copy": [
+          "Pork pizza finished with pistachio, stracciatella and pesto.",
+          "Pizza au porc, à la pistache, à la stracciatella et au pesto."
+        ],
+        "locator": "Pizzas · Pork loin"
+      },
+      {
+        "name": "Ground sausage",
+        "cents": 2400,
+        "copy": [
+          "Sausage pizza with pickled hot peppers and cheddar.",
+          "Pizza à la saucisse et au cheddar avec piments marinés."
+        ],
+        "locator": "Pizzas · Ground sausage"
+      },
+      {
+        "name": "Maitake",
+        "cents": 2700,
+        "copy": [
+          "Mushroom pizza with sunchoke sauce and marinated onions.",
+          "Pizza aux champignons, sauce au topinambour et petits oignons marinés."
+        ],
+        "locator": "Pizzas · Maitake"
+      }
+    ],
+    "geoChecked": "2026-12-14"
+  },
+  {
+    "id": "wienstein",
+    "name": "Wienstein & Gavino’s",
+    "address": "1434 Rue Crescent",
+    "cuisine": "Italian",
+    "geoLabel": "3 Brewers",
+    "position": "approximate",
+    "point": [-73.57549, 45.49719],
+    "geoSource": "https://www.openstreetmap.org/node/245512739",
+    "locationUrl": "https://www.ubereats.com/ca/store/wienstein-and-gavinos/QkVAdy3-RUyakf0Yr2t1Jw",
+    "menuUrl": "https://www.ubereats.com/ca/store/wienstein-and-gavinos/QkVAdy3-RUyakf0Yr2t1Jw",
+    "channel": "delivery",
+    "checked": "2026-12-13",
+    "method": "reviewed",
+    "gallery": {
+      "url": "https://tb-static.uber.com/prod/image-proc/processed_images/e1710fc3fdb260416e9de16fbcb7696c/f6deb0afc24fee6f4bd31a35e6bcbd47.jpeg",
+      "source": "https://www.ubereats.com/ca/store/wienstein-and-gavinos/QkVAdy3-RUyakf0Yr2t1Jw",
+      "credit": "Wienstein and Gavino's · Uber Eats",
+      "caption": "Wienstein and Gavino's"
+    },
+    "menu": [
+      {
+        "name": "Insalata Mediterranea",
+        "cents": 2000,
+        "copy": [
+          "Cucumber, goat cheese and Kalamata olives in a Mediterranean salad.",
+          "Concombre, chèvre et olives Kalamata en salade."
+        ],
+        "locator": "Uber Eats · Insalata Mediterranea"
+      },
+      {
+        "name": "Polpette",
+        "cents": 2000,
+        "copy": [
+          "Meatballs in tomato sauce with a Parmesan finish.",
+          "Boulettes à la tomate garnies de parmesan."
+        ],
+        "locator": "Uber Eats · Polpette"
+      },
+      {
+        "name": "Bolognese",
+        "cents": 2500,
+        "copy": [
+          "Pasta with basil and a meat sauce.",
+          "Pâtes au basilic et à la sauce à la viande."
+        ],
+        "locator": "Uber Eats · Bolognese"
+      },
+      {
+        "name": "Pollo alla Parmigiana",
+        "cents": 3000,
+        "copy": [
+          "Breaded chicken baked under two cheeses.",
+          "Poulet pané gratiné aux deux fromages."
+        ],
+        "locator": "Uber Eats · Pollo alla Parmigiana"
+      },
+      {
+        "name": "Pizza Pollo Pesto",
+        "cents": 2600,
+        "copy": [
+          "Roast chicken and pesto pizza with smoked provolone and jalapeño.",
+          "Pizza au poulet rôti et au pesto, provolone fumé et jalapeño."
+        ],
+        "locator": "Uber Eats · Pizza Pollo Pesto"
+      },
+      {
+        "name": "Insalata Caprese",
+        "cents": 2000,
+        "copy": [
+          "Tomatoes and buffalo mozzarella dressed with basil pesto.",
+          "Tomates et mozzarella de bufflonne au pesto."
+        ],
+        "locator": "Uber Eats · Insalata Caprese"
+      },
+      {
+        "name": "Minestrone Con Fagioli",
+        "cents": 900,
+        "copy": [
+          "A tomato broth filled with beans and vegetables.",
+          "Soupe aux légumes et aux haricots sur une base de tomate."
+        ],
+        "locator": "Uber Eats · Minestrone Con Fagioli"
+      }
+    ]
+  }
+]

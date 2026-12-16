@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#11141b" />
+    <meta name="referrer" content="no-referrer" />
+    <title>JourneyLab · Side Table Montréal</title>
+    <link rel="stylesheet" href="./study.css" />
+    <script type="module" src="./study.js"></script>
+  </head>
+  <body>
+    <nav aria-label="Side Table">
+      <a href="/montreal?area=centre" class="home">side table<span>.</span></a>
+      <a href="/knowledge/">Knowledge base</a><a href="/architecture/">Architecture</a>
+      <a aria-current="page" href="./">JourneyLab</a>
+      <a data-lab="experience" class="lab">Insights ↗</a>
+    </nav>
+    <main>
+      <header>
+        <div>
+          <div class="eyebrow">Centre-ville · Montréal &nbsp; / &nbsp; 15 Dec 2026</div>
+          <h1>“Burgers for three <em>under $60 total</em>”</h1>
+        </div>
+        <p>
+          Three profiles · Six guided Chrome journeys<br />
+          Real screenshots · Simulated reactions
+        </p>
+      </header>
+      <div class="profiles" role="group" aria-label="Choose a diner profile"></div>
+      <div class="question">
+        <h2 id="goal">Loading the study…</h2>
+        <button type="button" id="play" disabled>▶ &nbsp;Replay both</button>
+      </div>
+      <div id="lanes"></div>
+      <section class="change">
+        <div>
+          <div class="eyebrow">What changed</div>
+          <h2 id="finding"></h2>
+        </div>
+        <p id="reason"></p>
+      </section>
+      <details>
+        <summary>Study design &amp; evidence</summary>
+        <div class="method">
+          <div>
+            <h3>Matched visits</h3>
+            <p>
+              Codex guided each profile through the same typed request in Chrome at 1360 × 850. Each
+              visit started with a fresh map and no active plan, using the same browser profile and
+              catalog. The clock and map imagery can vary. Voice and checkout were outside scope.
+            </p>
+          </div>
+          <div>
+            <h3>Decision rule</h3>
+            <p>
+              Stop when the requested evidence is visible. Marc could already confirm the first
+              subtotal. His additional step tests the second option. Inès opened the menu, selected
+              Sources &amp; table, expanded Sources &amp; dates and moved focus to reveal the
+              citation.
+            </p>
+          </div>
+          <div>
+            <h3>Interpretation</h3>
+            <p>
+              JourneyLab ran in review mode. The reactions and five-level arcs are authored
+              hypotheses. No human participants or autonomous Muse runs were involved. Replays hold
+              each frame for three seconds. Prices reflect catalog snapshots.
+            </p>
+          </div>
+        </div>
+        <div class="proof">
+          <span id="builds"></span><a href="./study.json" download>Evidence manifest ↓</a
+          ><a data-lab="runs">Six local journeys ↗</a>
+        </div>
+      </details>
+    </main>
+    <template id="lane">
+      <article>
+        <div class="bar">
+          <h3></h3>
+          <span class="route"></span><a class="run">JourneyLab ↗</a>
+        </div>
+        <button type="button" class="capture">
+          <img alt="" /><span>⤢ &nbsp; Full screen</span>
+        </button>
+        <p class="fact"></p>
+        <div class="mood"><span>Simulated emotional arc</span><strong></strong></div>
+        <div class="arc" role="group"></div>
+        <blockquote></blockquote>
+      </article>
+    </template>
+    <dialog aria-labelledby="photo-title">
+      <div class="bar">
+        <strong id="photo-title"></strong><button type="button" id="dismiss">Close ×</button>
+      </div>
+      <img alt="" />
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,254 @@
+{
+  "goma": {
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/06629651fb5a2c904172e15d04532045/7f4ae9ca0446cbc23e71d8d395a98428.jpeg",
+    "source": "https://www.ubereats.com/ca/store/tsukuyomi-ramen-mile-end/hAc3nuxARYKy839xtuHfyQ",
+    "picturedAt": "Tsukuyomi · Mile End",
+    "listing": "Goma Vegan Ramen"
+  },
+  "tonkotsu": {
+    "url": "https://static.wixstatic.com/media/90c524_5ad13ec7c9604b7e9252ebd3df65b2f7~mv2.jpg/v1/fill/w_1386%2Ch_924%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_auto/90c524_5ad13ec7c9604b7e9252ebd3df65b2f7~mv2.jpg",
+    "source": "https://www.tsukuyomi.ca/"
+  },
+  "magpie": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5b1984b455b02c20b56ace00/73523571-ca59-40f4-ad63-9e123e649fa8/RCheng-8331.jpg?format=500w",
+    "source": "https://www.pizzeriamagpie.com/"
+  },
+  "burger": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5bf1ede5365f02bd2bfbfe3e/1746202018691-XVS3HH89G8665MH5GYYE/Veggie%2Bburger.png?format=2500w",
+    "source": "https://www.auxvivres.com/notre-menu"
+  },
+  "mezze": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5b6368175417fc0e21622358/1541615216369-NZ19X9RUVLALNGDJN15H/mezze%2Band%2Bchapati.png",
+    "source": "https://en.auxvivres.com/our-menu"
+  },
+  "butter": {
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/40ae821561f767638e4ba83c10245bb1/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+    "source": "https://www.ubereats.com/ca/store/india-rosa-dix30%2A%2A%2A/-D6TNSHZW4a5gAlO_wpCUQ",
+    "picturedAt": "India Rosa DIX30",
+    "listing": "Poulet au Beurre Signature (Signature Butter Chicken)"
+  },
+  "dragon": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5bf1ede5365f02bd2bfbfe3e/1614100693020-OL6X67WQ7SJ0I5AV6NNQ/dragon%2Bsquare.jpg",
+    "source": "https://www.auxvivres.com/bols-wraps"
+  },
+  "pastor": {
+    "url": "https://guiderestosquebec.com/fiche/images/6406/b3b7f6deb3df8164456b21e48978d9fe-escondite-montreal-rue-union-tacos.jpg",
+    "source": "https://guiderestosquebec.com/fiche/restaurant/escondite-montreal-rue-union/",
+    "picturedAt": "Escondite · Union"
+  },
+  "gema": {
+    "url": "https://514eats.com/img/spots/gema_pizzeria_pizzas.jpg",
+    "source": "https://514eats.com/GEMA_Pizzeria_The_More_the_Merrier__r1065.asp"
+  },
+  "risotto": {
+    "url": "https://lov.ca/workspace/uploads/menus/pat02846-risotto-web-fr-1729664373.jpg",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "ravioli": {
+    "url": "https://lov.ca/workspace/uploads/menus/pat02762-ravioli-top-down-web-fr-1729665640.jpg",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "carbonara": {
+    "url": "https://lov.ca/workspace/uploads/menus/pat02541-carbonara-web-fr-1729665982.jpg",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "chevre": {
+    "url": "https://lov.ca/workspace/uploads/menus/pat02570-burger-chevre-web-fr-1729665107.jpg",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "deesse": {
+    "url": "https://lov.ca/workspace/uploads/menus/de-esse-ve-ge-tale_pat2065-1-fr-1742903511.jpg",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "vriso": {
+    "url": "https://lov.ca/workspace/uploads/menus/pat02846-risotto-web-fr-1729664456.jpg",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "california": {
+    "url": "https://lov.ca/workspace/uploads/menus/bol-californien-1500-fr-1682530487.jpg",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "coco": {
+    "url": "https://lov.ca/workspace/uploads/menus/creation-sans-titre-56-fr-1744809204.png",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "fish": {
+    "url": "https://lov.ca/workspace/uploads/menus/tacospoisson1920-fr-1697655616.jpg",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "biglov": {
+    "url": "https://lov.ca/workspace/uploads/menus/creation-sans-titre-57-fr-1744809947.png",
+    "source": "https://lov.ca/fr/restaurants/lov-mcgill/Menuprincipal-2024/"
+  },
+  "poutine": {
+    "url": "https://media.cntraveler.com/photos/5b6dab0c5ca9420b3d672426/16%3A9/w_2560%2Cc_limit/Ma-Poule-Mouille%25CC%2581e_Alison-Slattery__2018_Ma-Poule-Mouillee-0016.jpg",
+    "source": "https://www.cntraveler.com/restaurants/montreal/ma-poule-mouillee"
+  },
+  "ilpizza": {
+    "url": "https://514eats.com/img/spots/514_pizza_crawl_il_focolaio_margherita_s.jpg",
+    "source": "https://514eats.com/Il_Focolaio__s380.asp"
+  },
+  "buddha": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5bf1ede5365f02bd2bfbfe3e/1614100807648-JV0EXCZLQRTCDAN7O0AB/bouddha%2Bsquare.jpg?format=2500w",
+    "source": "https://www.auxvivres.com/bols-wraps"
+  },
+  "salmon": {
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/2e3036b36f603c9193ee3f56b09faab0/7f4ae9ca0446cbc23e71d8d395a98428.jpeg",
+    "source": "https://www.ubereats.com/ca/store/tsukuyomi-ramen-mile-end/hAc3nuxARYKy839xtuHfyQ",
+    "picturedAt": "Tsukuyomi · Mile End",
+    "listing": "Big Salmon Zuke Don"
+  },
+  "chashu": {
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/bd03ee8f4aad212a802257be57454283/7f4ae9ca0446cbc23e71d8d395a98428.jpeg",
+    "source": "https://www.ubereats.com/ca/store/tsukuyomi-ramen-mile-end/hAc3nuxARYKy839xtuHfyQ",
+    "picturedAt": "Tsukuyomi · Mile End",
+    "listing": "Big Chashu Don"
+  },
+  "karaage": {
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/46da4aad82d3dbeae290f3b4489fb6ec/7f4ae9ca0446cbc23e71d8d395a98428.jpeg",
+    "source": "https://www.ubereats.com/ca/store/tsukuyomi-ramen-mile-end/hAc3nuxARYKy839xtuHfyQ",
+    "picturedAt": "Tsukuyomi · Mile End",
+    "listing": "Big Kara-age Don"
+  },
+  "vindaloo": {
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/a7319cc2aafea364674ed8fe214f778a/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+    "source": "https://www.ubereats.com/ca/store/india-rosa-dix30%2A%2A%2A/-D6TNSHZW4a5gAlO_wpCUQ",
+    "picturedAt": "India Rosa DIX30",
+    "listing": "Agneau Vindaloo (Vindaloo Lamb)"
+  },
+  "saag": {
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/e7b94ea4ad51f087e1ad2ddef79acba7/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+    "source": "https://www.ubereats.com/ca/store/india-rosa-dix30%2A%2A%2A/-D6TNSHZW4a5gAlO_wpCUQ",
+    "picturedAt": "India Rosa DIX30",
+    "listing": "Saag Paneer (Saag Paneer)"
+  },
+  "paneer": {
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/1909d9291ea53b01c1a30e08332f1be7/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+    "source": "https://www.ubereats.com/ca/store/india-rosa-dix30%2A%2A%2A/-D6TNSHZW4a5gAlO_wpCUQ",
+    "picturedAt": "India Rosa DIX30",
+    "listing": "Paneer Tikka (Paneer Tikka)"
+  },
+  "dragonSandwich": {
+    "source": "https://www.ubereats.com/ca/store/aux-vivres-blvd-saint-laurent/_W6C72lbRBWN-Z_e9HT7Sg",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/9b4acd04e9fdbc50592b360dcc5caf44/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+    "picturedAt": "Aux Vivres · Le Plateau",
+    "listing": "Sandwich Dragon / Dragon Sandwich",
+    "checked": "2026-12-12"
+  },
+  "mumbai": {
+    "source": "https://www.ubereats.com/ca/store/aux-vivres-blvd-saint-laurent/_W6C72lbRBWN-Z_e9HT7Sg",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/6c42319c944b9a4e97578c6bc54c25b1/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+    "picturedAt": "Aux Vivres · Le Plateau",
+    "listing": "Bol Mumbaï / Mumbai Bowl",
+    "checked": "2026-12-12"
+  },
+  "thaiBowl": {
+    "source": "https://www.ubereats.com/ca/store/aux-vivres-blvd-saint-laurent/_W6C72lbRBWN-Z_e9HT7Sg",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/86a593cd3f60fe7137e6b4c64c94941f/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+    "picturedAt": "Aux Vivres · Le Plateau",
+    "listing": "Bol Thaï (sans gluten) / Thai bowl",
+    "checked": "2026-12-12"
+  },
+  "blt": {
+    "source": "https://www.ubereats.com/ca/store/aux-vivres-blvd-saint-laurent/_W6C72lbRBWN-Z_e9HT7Sg",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/7497de8c6a5b219ab69d48f942189504/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+    "picturedAt": "Aux Vivres · Le Plateau",
+    "listing": "Sandwich BLT / BLT sandwich",
+    "checked": "2026-12-12"
+  },
+  "mekong": {
+    "source": "https://www.ubereats.com/ca/store/aux-vivres-blvd-saint-laurent/_W6C72lbRBWN-Z_e9HT7Sg",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/19c7be92f5149e4afa13d5536d18c4c3/c67fc65e9b4e16a553eb7574fba090f1.jpeg",
+    "picturedAt": "Aux Vivres · Le Plateau",
+    "listing": "Sandwich Mekong / Mekong Sandwich",
+    "checked": "2026-12-12"
+  },
+  "mexicali": {
+    "source": "https://www.ubereats.com/ca/store/aux-vivres-blvd-saint-laurent/_W6C72lbRBWN-Z_e9HT7Sg",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/dadc306861c4b8a97d6a866d2ebfea5c/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+    "picturedAt": "Aux Vivres · Le Plateau",
+    "listing": "Assiette burrito Mexicali / Mexicali Burrito Plate",
+    "checked": "2026-12-12"
+  },
+  "chickenMaze": {
+    "source": "https://www.ubereats.com/ca/store/tsukuyomi-ramen-mile-end/hAc3nuxARYKy839xtuHfyQ",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/9163d79a87e20d3c1a5d31bf9733d706/70aa2a4db7f990373ca9c376323e3dea.jpeg",
+    "picturedAt": "Tsukuyomi · Mile End",
+    "listing": "Chicken Maze Men",
+    "checked": "2026-12-12"
+  },
+  "kofta": {
+    "source": "https://www.ubereats.com/ca/store/india-rosa-dix30%2A%2A%2A/-D6TNSHZW4a5gAlO_wpCUQ",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/bbd54e70c95dc41df9519c8dae4b464e/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+    "picturedAt": "India Rosa DIX30",
+    "listing": "Malai Kofta (Malai Kofta)",
+    "checked": "2026-12-12"
+  },
+  "gobi": {
+    "source": "https://www.ubereats.com/ca/store/india-rosa-dix30%2A%2A%2A/-D6TNSHZW4a5gAlO_wpCUQ",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/1f5705db68a82f98414afec7eebf3663/d03e52b3c8af19d8fa8222e23efd9cfa.jpeg",
+    "picturedAt": "India Rosa DIX30",
+    "listing": "Aloo Gobi (Aloo Gobi)",
+    "checked": "2026-12-12"
+  },
+  "spana": {
+    "source": "https://www.ubereats.com/ca/store/pizzeria-magpie-mile-end/54ZfG-W4SziXWVbfj9fq9w",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/e2fb75129500a5498b4b8ad621f717b5/a19bb09692310dfd41e49a96c424b3a6.jpeg",
+    "picturedAt": "Pizzeria Magpie · Mile End",
+    "listing": "Spanakopizza",
+    "checked": "2026-12-12"
+  },
+  "alPastor": {
+    "source": "https://www.ubereats.com/ca/store/escondite-centre-ville/bK3oRd5PXq-gf3SBoXBN-w",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/25d6d2a3debee5c768fcf267871ee4d7/70aa2a4db7f990373ca9c376323e3dea.jpeg",
+    "picturedAt": "Escondite · Drummond",
+    "listing": "Tacos Al Pastor",
+    "checked": "2026-12-12"
+  },
+  "koreano": {
+    "source": "https://www.ubereats.com/ca/store/escondite-centre-ville/bK3oRd5PXq-gf3SBoXBN-w",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/d8dbdce1393406435dc397c34b3949cc/70aa2a4db7f990373ca9c376323e3dea.jpeg",
+    "picturedAt": "Escondite · Drummond",
+    "listing": "Tacos E' Steak Koreano & Nopal",
+    "checked": "2026-12-12"
+  },
+  "pollos": {
+    "source": "https://www.ubereats.com/ca/store/escondite-centre-ville/bK3oRd5PXq-gf3SBoXBN-w",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/55999e18c2d51d5f1b1ec064e71780d7/70aa2a4db7f990373ca9c376323e3dea.jpeg",
+    "picturedAt": "Escondite · Drummond",
+    "listing": "Tacos Pollos Hermanos",
+    "checked": "2026-12-12"
+  },
+  "baja": {
+    "source": "https://www.ubereats.com/ca/store/escondite-centre-ville/bK3oRd5PXq-gf3SBoXBN-w",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/f8c025b1452095785e0a6bd46e84cc17/70aa2a4db7f990373ca9c376323e3dea.jpeg",
+    "picturedAt": "Escondite · Drummond",
+    "listing": "Tacos Baja",
+    "checked": "2026-12-12"
+  },
+  "camarones": {
+    "source": "https://www.ubereats.com/ca/store/escondite-centre-ville/bK3oRd5PXq-gf3SBoXBN-w",
+    "url": "https://tb-static.uber.com/prod/image-proc/processed_images/18a831536ffa8c8703c7a8576f4c4f50/70aa2a4db7f990373ca9c376323e3dea.jpeg",
+    "picturedAt": "Escondite · Drummond",
+    "listing": "Tacos Camarones Y Queso",
+    "checked": "2026-12-12"
+  },
+  "gema1889": {
+    "source": "https://montreal.eater.com/2016/2/10/10960232/chuck-hughes-pizza-gema",
+    "url": "https://platform.montreal.eater.com/wp-content/uploads/sites/5/chorus/uploads/chorus_asset/file/15694215/gemapizza.0.0.1499806402.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=1440",
+    "credit": "Gema · Eater Montréal",
+    "caption": "Pizzeria Gema’s 1889",
+    "picturedAt": "Pizzeria Gema · Petite Italie",
+    "published": "2016-02-10",
+    "checked": "2026-12-12"
+  },
+  "gemaYann": {
+    "source": "https://montrealfoofoodie.wordpress.com/2015/09/27/pizzeria-gema/",
+    "url": "https://montrealfoofoodie.wordpress.com/wp-content/uploads/2015/09/pizzeria-gema-005.jpg?w=450",
+    "credit": "Montreal Foo-Foodie",
+    "caption": "Yann Pizza",
+    "picturedAt": "Pizzeria Gema · Petite Italie",
+    "published": "2015-09-27",
+    "checked": "2026-12-12"
+  }
+}

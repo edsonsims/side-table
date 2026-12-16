@@ -1,0 +1,539 @@
+/* Map coordinates remain in the same projection as the dining room pins. */
+.world .open-tasting span {
+  max-width: 112px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.world .map-actions .open-tasting:has(.lucide-leaf) {
+  color: #d6ffe1;
+  background: linear-gradient(130deg, #1b453bed, #102324ef);
+  border-color: #a5f9be63;
+}
+.world[data-diet] .kitchen .map-brand {
+  box-shadow:
+    0 0 0 1.5px #bbf4bb,
+    0 0 16px #64ed9c69,
+    0 5px 10px #070c15ba;
+}
+.world[data-diet] .kitchen .map-brand:after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border: 1px solid #c2ffbf;
+  border-radius: 50%;
+  animation: scope-bloom 1.35s ease-out both;
+  pointer-events: none;
+}
+@keyframes scope-bloom {
+  from {
+    opacity: 0.85;
+    scale: 0.75;
+  }
+  to {
+    opacity: 0;
+    scale: 1.85;
+  }
+}
+.metro-rays {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  color: #9ef9da;
+  filter: drop-shadow(0 1px 2px #062820);
+}
+.metro-rays line {
+  stroke: currentColor;
+  stroke-width: 1.6;
+  opacity: 0.81;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  animation: station-draw 0.9s cubic-bezier(0.3, 0, 0.22, 1) both;
+}
+.metro-rays circle {
+  fill: currentColor;
+  stroke: #07241e;
+  stroke-width: 1.2;
+}
+.metro-rays [data-active] line {
+  stroke: #ffe6a4;
+  stroke-width: 3;
+  opacity: 1;
+}
+.world[data-light="day"] .metro-rays {
+  color: #007357;
+  filter: drop-shadow(0 1px 1px #ffffffe5);
+}
+.world[data-light="day"] .metro-rays [data-active] line {
+  stroke: #ae4817;
+}
+@keyframes station-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.focus-station {
+  position: absolute;
+  translate: -50% -50%;
+  z-index: 4;
+  border-radius: 50%;
+  height: 29px;
+  width: 29px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  background: #134543;
+  color: #edfff2;
+  font: 800 14px system-ui;
+  border: 2px solid #baffda;
+  box-shadow:
+    0 0 0 5px #58fbbe36,
+    0 0 23px #60ffa7aa;
+  pointer-events: auto;
+  transition: scale 0.2s;
+}
+.focus-station span {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  white-space: nowrap;
+  pointer-events: none;
+  font: 620 11px system-ui;
+  border-radius: 12px;
+  padding: 3px 7px;
+  background: #0c2e2bee;
+}
+.focus-station:is(:hover, :focus-visible) {
+  z-index: 6;
+  scale: 1.12;
+  background: #007452;
+}
+.station-bar {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: 24px;
+  translate: -50% 0;
+  background: linear-gradient(120deg, #122c2bec, #111b24f2);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 6px 22px #0005;
+  border: 1px solid #96e6cf57;
+  color: #d3f7de;
+  padding: 5px 13px 7px;
+  border-radius: 21px;
+  text-align: center;
+  white-space: nowrap;
+}
+.station-picker {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.station-picker select {
+  border: 0;
+  background: transparent;
+  outline-offset: 1px;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 3px 0;
+  width: auto;
+  height: 26px;
+  font: 600 13px system-ui;
+}
+.station-picker i {
+  height: 12px;
+  border-right: 1px solid #dbffe14d;
+}
+.station-bar span {
+  display: block;
+  font: 11px system-ui;
+  color: #e2e4d4;
+}
+.world[data-scene="tasting"] :is(.core-context, .off-map-restaurant, .maptools, .map-actions) {
+  visibility: hidden;
+}
+.world[data-scene="tasting"] .wayfinding {
+  opacity: 0.45;
+  transition: opacity 0.48s 0.56s;
+}
+.plate-showcase {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  isolation: isolate;
+  container-type: size;
+  --cream: #fff0d6;
+  --brass: #ffc584;
+  color: var(--cream);
+}
+.plate-showcase .veil {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  padding: 0;
+  background: radial-gradient(
+    ellipse closest-side,
+    #472418da,
+    #20151fca 51%,
+    #17132685 90%,
+    #13142572 119%,
+    transparent 157%
+  );
+  backdrop-filter: blur(1.6px) saturate(0.91);
+  mask-image: radial-gradient(ellipse 70% 70%, black 51%, #0008 79%, transparent);
+  cursor: zoom-out;
+  animation: reveal-scene 0.58s 0.38s both;
+}
+@keyframes reveal-scene {
+  from {
+    opacity: 0;
+  }
+}
+.plate-orbit {
+  position: absolute;
+  translate: -50% -50%;
+  width: calc(1.42 * var(--dish-size));
+  aspect-ratio: 1;
+  pointer-events: none;
+  border-radius: 50%;
+  border: 1px solid #f4bc7636;
+  background: radial-gradient(closest-side, #ffad5d63 34%, transparent 96%);
+  box-shadow:
+    inset 0 0 35px #ffba6a0a,
+    0 0 0 19px #ffc56807;
+  animation: reveal-scene 0.9s 0.5s both;
+}
+.plate-orbit:before,
+.plate-orbit:after {
+  content: "";
+  position: absolute;
+  inset: 7%;
+  border-radius: 50%;
+  border: 1px dashed #ffd18850;
+  animation: orbit-spin 100s linear infinite;
+}
+.plate-orbit:after {
+  inset: -1%;
+  border: 1.5px solid transparent;
+  border-top-color: #ffc076a6;
+  animation-duration: 26s;
+}
+@keyframes orbit-spin {
+  to {
+    rotate: 360deg;
+  }
+}
+.plate-trails {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  fill: #ffdf9e;
+  filter: drop-shadow(0 0 4px #ffb266);
+}
+.plate-trails path {
+  fill: none;
+  stroke: #ffcd88;
+  stroke-width: 1.65;
+  stroke-dasharray: 1;
+  stroke-linecap: round;
+  animation: plate-stream 1s 0.47s both;
+}
+.plate-trails circle {
+  animation: plate-stream 1s 0.47s both;
+}
+@keyframes plate-stream {
+  0% {
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  88%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.38;
+  }
+}
+.plate-trails circle {
+  stroke: #ffe1a7;
+  stroke-width: 1.7;
+  fill: #231c20;
+  animation: reveal-scene 0.7s both;
+}
+.flying-plate {
+  --diameter: var(--dish-size);
+  position: absolute;
+  translate: -50% -50%;
+  width: var(--diameter);
+  height: var(--diameter);
+  padding: 0;
+  border-radius: 50%;
+  display: block;
+  transition:
+    width 0.56s,
+    height 0.56s,
+    left 0.56s,
+    top 0.56s;
+  animation: serve 0.85s cubic-bezier(0.24, 0.76, 0.18, 1) calc(0.48s + var(--lag)) both;
+}
+.flying-plate.principal {
+  z-index: 2;
+}
+.flying-plate.satellite {
+  --diameter: calc(0.53 * var(--dish-size));
+}
+@keyframes serve {
+  0% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) scale(0.11) rotate(-16deg);
+  }
+  14% {
+    opacity: 1;
+  }
+  50% {
+    transform: translate(calc(0.5 * var(--dx)), calc(0.5 * var(--dy) - 0.25 * var(--dish-size)))
+      scale(0.66) rotate(-6deg);
+  }
+  84% {
+    transform: scale(1.03) rotate(1deg);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+.plate-rim {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: clamp(3px, calc(0.032 * var(--diameter)), 9px);
+  border: 1px solid #ffe2ae;
+  border-radius: 50%;
+  box-shadow:
+    0 13px 36px #100710b0,
+    0 0 0 4px #ffe0ad2b,
+    inset 0 0 3px #fff;
+  background: conic-gradient(
+    from 135deg,
+    #eaad6c,
+    #fff4db,
+    #b1704a,
+    #ffedbf,
+    #b57232,
+    #ffdfaa,
+    #eaad6c
+  );
+  transition:
+    scale 0.35s,
+    filter 0.35s;
+}
+.plate-rim .photo {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 0 0 1.5px #4e2d1b;
+}
+.plate-rim .photo img {
+  transition: scale 1s;
+}
+.flying-plate:is(:hover, :focus-visible) .plate-rim {
+  scale: 1.045;
+  filter: brightness(1.07);
+}
+.flying-plate:is(:hover, :focus-visible) img {
+  scale: 1.065;
+}
+.tasting-caption,
+.satellite-label {
+  position: absolute;
+  display: grid;
+  justify-items: center;
+  left: 50%;
+  translate: -50% 0;
+  top: calc(100% - 13px);
+  text-align: center;
+  animation: reveal-scene 0.36s 1.04s both;
+  text-shadow: 0 2px 7px #000;
+}
+.tasting-caption {
+  width: max-content;
+  max-width: min(80cqw, 430px);
+  gap: 4px;
+  padding: 10px 21px 13px;
+  border-radius: 25px;
+  background: linear-gradient(155deg, #342226f7, #1e171ef7);
+  border: 1px solid #ffd49264;
+  box-shadow: 0 10px 26px #13081166;
+}
+.tasting-caption > span {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  color: #ffddb3;
+  font: 550 13px system-ui;
+}
+.tasting-caption strong {
+  color: var(--brass);
+  white-space: nowrap;
+}
+.tasting-caption b {
+  font: italic 500 clamp(20px, 3.6cqw, 31px)/1.08 var(--serif);
+  text-wrap: balance;
+}
+.tasting-caption b svg {
+  color: var(--brass);
+  vertical-align: middle;
+}
+.tasting-caption small {
+  color: #c9fad5;
+  font-size: 11px;
+}
+.satellite-label {
+  top: auto;
+  bottom: calc(100% + 9px);
+  width: min(23cqw, 170px);
+  font-size: 13px;
+  gap: 3px;
+  padding: 4px;
+  line-height: 1.15;
+  filter: drop-shadow(0 2px 4px #130717);
+}
+.satellite-label b,
+.satellite-label small {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.satellite-label b {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  white-space: normal;
+}
+.satellite-label small {
+  color: var(--brass);
+  font-size: 12px;
+}
+.end-tasting,
+.taste-step {
+  position: absolute;
+  z-index: 3;
+  border-radius: 999px;
+  border: 1px solid #ffdcac65;
+  box-shadow: 0 4px 20px #0806197a;
+  backdrop-filter: blur(14px);
+  background: #19141ede;
+  color: #ffe3c0;
+}
+.end-tasting,
+.taste-step button {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border-radius: 50%;
+}
+.end-tasting {
+  right: 13px;
+  top: 12px;
+}
+.taste-step {
+  left: 50%;
+  bottom: 18px;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.end-tasting:hover,
+.taste-step button:hover {
+  background: #68443a;
+}
+.plate-showcase.petite .satellite-label {
+  display: none;
+}
+.plate-showcase.petite .tasting-caption {
+  padding: 7px 14px 9px;
+  top: calc(100% + 4px);
+  gap: 2px;
+}
+.plate-showcase.petite .tasting-caption > span {
+  font-size: 11px;
+}
+@container (height < 435px) {
+  .taste-step {
+    bottom: auto;
+    top: 5px;
+  }
+  .taste-step button {
+    width: 30px;
+    height: 30px;
+  }
+  .tasting-caption b {
+    font-size: 18px;
+  }
+  .tasting-caption {
+    padding: 5px 12px 7px;
+  }
+}
+@container (height < 265px) {
+  .tasting-caption {
+    top: 80% !important;
+  }
+  .tasting-caption small {
+    display: none;
+  }
+}
+@media (max-width: 900px) {
+  .world .map-actions .open-tasting span {
+    display: none;
+  }
+  .world .map-actions .open-tasting {
+    padding-inline: 9px;
+  }
+  .focus-station span {
+    font-size: 9px;
+    padding: 2px 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world .plate-showcase,
+  .world .plate-showcase *,
+  .world .plate-showcase *:before,
+  .world .plate-showcase *:after,
+  .world .metro-rays line,
+  .world[data-diet] .kitchen .map-brand:after {
+    animation: none;
+    transition: none;
+  }
+  .plate-trails {
+    display: none;
+  }
+}
+.plate-rim .emblem {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.plate-showcase[data-browsing] .flying-plate {
+  animation: reveal-scene 0.32s both;
+}
+.plate-showcase[data-browsing] :is(.satellite-label, .tasting-caption) {
+  animation-delay: 0.16s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .world .plate-showcase[data-browsing] .flying-plate {
+    animation: none;
+  }
+}

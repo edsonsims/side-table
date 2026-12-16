@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; connect-src 'self' wss://*.livekit.cloud https://*.livekit.cloud; worker-src 'self' blob:; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Side Table · Voice connection</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        display: grid;
+        place-items: center;
+        min-height: 100svh;
+        background: radial-gradient(ellipse at 50% 0, #4a302a, transparent 61%), #10131f;
+        color: #fff1dd;
+        font: 15px/1.55 system-ui;
+        padding: 1rem;
+      }
+      main {
+        max-width: 29rem;
+        padding: clamp(1.4rem, 6vw, 2.5rem);
+        border: 1px solid #ffdb9c32;
+        border-radius: 26px;
+        background: #181823eb;
+        box-shadow: 0 24px 80px #0a0c1899;
+      }
+      small {
+        letter-spacing: 0.18em;
+        color: #ffc98c;
+        text-transform: uppercase;
+        font-size: 11px;
+      }
+      h1 {
+        font:
+          normal 2.2rem/1.15 Georgia,
+          serif;
+        margin: 15px 0;
+      }
+      p {
+        color: #d1c6c0;
+      }
+      dl {
+        margin: 1.5rem 0;
+      }
+      dl div {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 13px 0;
+        border-top: 1px solid #f5cc9a24;
+      }
+      dd {
+        margin: 0;
+        color: #ffc58b;
+        text-align: right;
+      }
+      dd[data-ok="true"] {
+        color: #acd8b9;
+      }
+      button {
+        background: linear-gradient(145deg, #ffe4b3, #ffab77);
+        padding: 14px 20px;
+        border: none;
+        border-radius: 2rem;
+        font: 600 14px system-ui;
+        cursor: pointer;
+        color: #261b18;
+      }
+      button:disabled {
+        opacity: 0.6;
+      }
+      a {
+        color: #ffd4a7;
+      }
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      #notice {
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <small>Side Table · Montréal</small>
+      <h1>Voice connection</h1>
+      <section id="realtime" hidden>
+        <small id="model"></small>
+        <p>
+          Choose <strong>Run voice test</strong> on the map. Two generated requests check speech,
+          menu filters and 3D zoom. Replies are muted. This uses LiveKit inference quota and keeps
+          your microphone off.
+        </p>
+        <a href="/montreal?voice=test">Open Realtime test ↗</a>
+        <p id="guided" hidden>
+          <a href="/montreal?area=centre&amp;voice=tour">Test the greeting and menu ↗</a>
+          · Muted for up to 65 seconds. Uses LiveKit quota with the microphone off.
+        </p>
+      </section>
+      <section id="device" hidden>
+        <small>Whisper large-v3 · On this Mac</small>
+        <p>
+          Two recorded requests check speech recognition, menu filters, spoken replies and 3D zoom.
+          The microphone stays off. No LiveKit credits are used.
+        </p>
+        <a href="/montreal?voice=test">Open local voice test ↗</a>
+      </section>
+      <section id="setup" hidden>
+        <p>
+          This server has no live voice connection. In Finder, double-click
+          <strong>Open-Montreal.command</strong> in the Side Table project. Leave Terminal open and
+          use the new map tab. It may use a different port.
+        </p>
+      </section>
+      <dl aria-live="polite">
+        <div>
+          <dt>Server credentials</dt>
+          <dd id="keys">Checking…</dd>
+        </div>
+        <div>
+          <dt>LiveKit room</dt>
+          <dd id="room">Untested</dd>
+        </div>
+        <div>
+          <dt>Voice concierge</dt>
+          <dd id="worker">Checking…</dd>
+        </div>
+      </dl>
+      <p id="probe">
+        The optional room check connects to an empty WebRTC room. It uses room quota and skips the
+        concierge.
+      </p>
+      <footer>
+        <button id="check" disabled>Test room</button><a href="/montreal">Open the map ↗</a>
+      </footer>
+      <p id="notice" role="status"></p>
+    </main>
+    <script src="/table/livekit.js"></script>
+    <script src="/montreal-voice.js"></script>
+  </body>
+</html>
