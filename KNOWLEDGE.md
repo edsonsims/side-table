@@ -15,6 +15,19 @@ A menu entry represents **one dish at one restaurant address**. The same dish at
 
 For a walkthrough, start with [Full topology](http://127.0.0.1:4173/architecture/?version=compare&flow=topology). **Filtering** follows one ZIP query down to SQL and a vegetarian burger request through `rank()`. Switch to **Components** to see the actual modules. **Evidence** compares the original confidence and freshness model with field-specific sources for prices and photos. **Voice** shows how a transcript becomes a map edit. Select any node to inspect the corresponding version. The PR inspector links to files at the submitted commit.
 
+### Compare a feature across both designs
+
+Each diagram shows the original directory on the left and Side Table on the right. The systems view follows requests across services. The component view follows the code that handles each step.
+
+| Feature      | Systems                                                             | Components                                                           | Follow the changes                               |
+| ------------ | ------------------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------ |
+| Filtering    | [Systems](public/architecture/evolution-filtering-architecture.svg) | [Components](public/architecture/evolution-filtering-components.svg) | How a budget or cuisine changes the map          |
+| Voice        | [Systems](public/architecture/evolution-voice-architecture.svg)     | [Components](public/architecture/evolution-voice-components.svg)     | How a spoken request changes the visible results |
+| Shared plans | [Systems](public/architecture/evolution-sharing-architecture.svg)   | [Components](public/architecture/evolution-sharing-components.svg)   | How two guests edit the same dinner plan         |
+| Routing      | [Systems](public/architecture/evolution-routing-architecture.svg)   | [Components](public/architecture/evolution-routing-components.svg)   | How travel times affect a shortlist              |
+| Collection   | [Systems](public/architecture/evolution-ingestion-architecture.svg) | [Components](public/architecture/evolution-ingestion-components.svg) | How the crawler checks and publishes a menu      |
+| Evidence     | [Systems](public/architecture/evolution-evidence-architecture.svg)  | [Components](public/architecture/evolution-evidence-components.svg)  | How to trace a price or photograph to its source |
+
 ## System architecture
 
 The browser owns the active dinner state and computes meal eligibility. Express coordinates access and shared edits. Local voice connects to LiveKit Inference through a WebSocket relay in Node. Room mode uses a separate agent worker. A batch job publishes menu snapshots independently, so a dinner can continue when a publisher is unavailable.

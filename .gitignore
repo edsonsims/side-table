@@ -17,6 +17,3 @@ public/knowledge/index.html
 public/architecture/index.html
 public/montreal-updates.json
 public/montreal-collection.json
-public/architecture/evolution-*.svg
-!public/architecture/evolution-overview-*.svg
-!public/architecture/evolution-topology-*.svg
